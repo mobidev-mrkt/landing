@@ -440,8 +440,8 @@ h2{font-size:var(--h2);line-height:1.15;font-weight:800}
       '<rect x="'+(-18/k).toFixed(2)+'" y="'+((slotT-hy)/k).toFixed(2)+'" width="'+(36/k).toFixed(2)+'" height="'+((slotB-slotT)/k).toFixed(2)+'"/></clipPath></defs>';
     var g='<g transform="translate('+x0.toFixed(1)+' '+y0+') rotate('+ang.toFixed(3)+')">';
     g+='<rect x="0" y="'+(-sw/2)+'" width="'+(L+2).toFixed(1)+'" height="'+sw+'" fill="url(#weave)"/><rect x="0" y="'+(-sw/2)+'" width="'+(L+2).toFixed(1)+'" height="'+sw+'" fill="url(#band)"/>';
-    var mh=sw*.42,mw=mh*147.7/102.3,gap=mw*3.2;
-    for(var d=L-crL-mw*1.2;d>-mw;d-=gap)g+='<path d="'+MP+'" fill="#fff" opacity=".55" transform="translate('+(d-mw/2).toFixed(1)+' '+(-mh/2).toFixed(1)+') scale('+(mh/102.3).toFixed(4)+') translate(0 -66.42)"/>';
+    var mh=sw*.42,mw=mh*96/57,gap=mw*3.2;
+    for(var d=L-crL-mw*1.2;d>-mw;d-=gap)g+='<g fill="#fff" opacity=".55" transform="translate('+(d-mw/2).toFixed(1)+' '+(-mh/2).toFixed(1)+') scale('+(mh/57).toFixed(4)+')"><path d="'+MP+'" transform="translate(0 16.5) scale(.406) translate(0 -66.42)"/><path d="M62 57H77.5L98 0H82.5Z"/></g>';
     o+='<g filter="url(#sh)">'+g+'</g></g>';
     var cw=sw+4*k;
     o+='<g transform="translate('+ex.toFixed(1)+' '+ey.toFixed(1)+') rotate('+(ang-90).toFixed(3)+')" filter="url(#sh)">'+
