@@ -48,7 +48,7 @@ a{color:inherit}
 
 /* laptops/desktops: full-screen pages moved with a GPU transform (no document scrolling, no scroll jank) */
 html.paged,html.paged body{height:100%;overflow:hidden;overscroll-behavior:none}
-html.paged main{transform:translate3d(0,calc(var(--i,0) * -100vh),0);transition:transform .4s cubic-bezier(.22,.61,.36,1);will-change:transform}
+html.paged main{transform:translate3d(0,calc(var(--i,0) * -100vh),0);transition:transform .32s cubic-bezier(.25,.8,.3,1);will-change:transform}
 @media (prefers-reduced-motion:reduce){html.paged main{transition:none}}
 /* screen dots */
 .dots{position:fixed;right:20px;top:50%;transform:translateY(-50%);display:none;flex-direction:column;gap:14px;z-index:5}
@@ -477,10 +477,10 @@ h2{font-size:var(--h2);line-height:1.15;font-weight:800}
   addEventListener('scroll',function(){var k=cur();dots.forEach(function(d,j){d.classList.toggle('on',j===k)})},{passive:true});
   // ---- laptops/desktops: one gesture = one screen, moved by a compositor transform ----
   var pq=matchMedia('(min-width:1024px) and (min-height:680px)'),root=document.documentElement,mainEl=document.querySelector('main'),
-      idx=0,busy=false,hist=[],lastT=0,DUR=reduce?0:400;
+      idx=0,busy=false,hist=[],lastT=0,lastS=0,DUR=reduce?0:320;
   function mark(){dots.forEach(function(d,j){d.classList.toggle('on',j===idx)});ss[idx].classList.add('in')}
   function go(n){n=Math.max(0,Math.min(ss.length-1,n));if(n===idx||busy)return;idx=n;busy=true;root.style.setProperty('--i',idx);mark();
-    setTimeout(function(){busy=false},DUR+80)}
+    setTimeout(function(){busy=false},DUR+40)}
   function setMode(){
     if(pq.matches&&!root.classList.contains('paged')){idx=Math.max(0,Math.min(ss.length-1,Math.round(scrollY/innerHeight)));root.classList.add('paged');
       mainEl.style.transition='none';root.style.setProperty('--i',idx);scrollTo(0,0);void mainEl.offsetHeight;mainEl.style.transition='';mark()}
@@ -489,10 +489,10 @@ h2{font-size:var(--h2);line-height:1.15;font-weight:800}
   function avg(a){var t=0;for(var i=0;i<a.length;i++)t+=a[i];return a.length?t/a.length:0}
   addEventListener('wheel',function(e){if(!root.classList.contains('paged')||e.ctrlKey)return;e.preventDefault();
     if(Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
-    var now=performance.now(),d=Math.abs(e.deltaY)*(e.deltaMode===1?33:1);if(now-lastT>200)hist=[];lastT=now;hist.push(d);if(hist.length>150)hist.shift();
+    var now=performance.now(),d=Math.abs(e.deltaY)*(e.deltaMode===1?33:1);var s=e.deltaY>0?1:-1;if(now-lastT>150||s!==lastS)hist=[];lastT=now;lastS=s;hist.push(d);if(hist.length>150)hist.shift();
     if(busy||d<1)return;
     // trackpad inertia decays; a new swipe or a wheel notch accelerates
-    var fresh=hist.length===1,acc=hist.length>=8&&avg(hist.slice(-3))>avg(hist.slice(-15,-3))*1.6+2;
+    var fresh=hist.length===1,acc=hist.length>=5&&avg(hist.slice(-2))>avg(hist.slice(-10,-2))*1.4+2;
     if(fresh||acc)go(idx+(e.deltaY>0?1:-1))},{passive:false});
   addEventListener('keydown',function(e){if(!root.classList.contains('paged')||e.altKey||e.ctrlKey||e.metaKey)return;var t=e.target;if(t&&(t.isContentEditable||/INPUT|TEXTAREA|SELECT/.test(t.tagName)))return;
     var k=e.key,n=null;if(k==='ArrowDown'||k==='PageDown'||(k===' '&&!e.shiftKey))n=idx+1;else if(k==='ArrowUp'||k==='PageUp'||(k===' '&&e.shiftKey))n=idx-1;else if(k==='Home')n=0;else if(k==='End')n=ss.length-1;
