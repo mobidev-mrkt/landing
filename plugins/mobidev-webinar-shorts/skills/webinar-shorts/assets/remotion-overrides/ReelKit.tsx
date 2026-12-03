@@ -43,6 +43,8 @@ export type ReelKitProps = {
   // (+0.02–0.06); whip — a 7-frame move from the previous shot with a light motion blur instead of a cut
   camera?: Shot[] | null;
   hook?: { text: string; until: number } | null;
+  // local (Shorts memo): a question to the viewer over the last seconds instead of an end card, drawn like the hook
+  outro?: { text: string; from: number } | null;
   corner?: boolean; // brand mark in the corner
   endCard?: { line1?: string; line2?: string; seconds?: number } | null; // no line1: a logo sting (logo with the tagline)
   scenes?: SceneSpec[] | null; // designed scenes (visual_plan.py export --props → scenes); absent — the video renders as before
@@ -246,7 +248,28 @@ const Hook: React.FC<{ p: ReelKitProps; look: Look; font: string }> = ({ p, look
     <div style={{ position: "absolute", left: g ? g.area.x : 60, top: g ? g.area.y + 10 : 300, opacity: out }}>
       {lines.map((l, k) => (
         <div key={k}>
-          <Mark look={look} font={font} size={size} p={interpolate(frame, [3 + 5 * k, 12 + 5 * k], [0, 1], { ...clamp, easing: easeOut })}>{l}</Mark>
+          <Mark look={look} font={font} size={size} p={1 /* local: on screen from frame 0 (Shorts memo) */}>{l}</Mark>
+        </div>
+      ))}
+    </div>
+  );
+};
+
+/** local (Shorts memo): the closing question to the viewer, in the hook's place, from outro.from to the end. */
+const Outro: React.FC<{ p: ReelKitProps; look: Look; font: string }> = ({ p, look, font }) => {
+  const frame = useCurrentFrame();
+  const ready = useFontsReady([font]);
+  if (!p.outro || frame < p.outro.from * KIT_FPS) return null;
+  const f0 = p.outro.from * KIT_FPS;
+  const lines = breakLines(p.outro.text, 16);
+  const g = p.framed ? framedGeometry(p.framed) : null;
+  const maxW = g ? g.area.w : 900;
+  const size = Math.min(84, ...lines.map((l) => fitSize({ text: l, size: 84, font, weight: 800, maxWidth: maxW, padEm: 0.2, ready })));
+  return (
+    <div style={{ position: "absolute", left: g ? g.area.x : 60, top: g ? g.area.y + 10 : 300 }}>
+      {lines.map((l, k) => (
+        <div key={k}>
+          <Mark look={look} font={font} size={size} p={interpolate(frame, [f0 + 2 + 4 * k, f0 + 10 + 4 * k], [0, 1], { ...clamp, easing: easeOut })}>{l}</Mark>
         </div>
       ))}
     </div>
@@ -351,6 +374,7 @@ export const ReelKit: React.FC<ReelKitProps> = (p) => {
       <KitSubtitles captions={p.subtitleCaptions ?? p.captions} brand={p.brand} font={fonts.body} mode={p.subtitles} hide={hide}
         top={p.subtitlesTop ?? 1290} look={look} shade={p.subtitlesShade ?? 0.35} part="shade" tail={tail} {...subArea} />
       <Hook p={p} look={look} font={fonts.heading} />
+      <Outro p={p} look={look} font={fonts.heading} />
       <Corner p={p} />
       <SceneLayer scenes={p.scenes} brand={p.brand} look={look} words={p.captions.words} scenesOnly={!p.video} sceneTone={p.sceneTone}
         framed={g ? sceneBox(g) : null} />

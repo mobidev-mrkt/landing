@@ -1,7 +1,7 @@
 #!/bin/bash
 # Video settings, face measurement and empty visual plans for every clip of one webinar.
 # usage: bash setup_videos.sh <w>     (after build_cuts.py)
-# Layout: "framed", window [25,600,1030,900], no label (the field above the window holds the hook, then the scenes),
+# Layout: "framed", window [0,560,1080,960] full width with no rounded corners (render.sh), no label (the field above the window holds the hook, then the scenes),
 # style Brand, subtitles Accent, scene tone calm, only designed scenes as inserts.
 source "$(dirname "$0")/env.sh"; cd "$REELS" || exit 1
 w=$1
@@ -12,7 +12,7 @@ while IFS=$'\t' read -r id a b who <&3; do  # fd 3: ffmpeg inside faces.py reads
     use_broll=false use_scenes=true use_memes=false use_generated_footage=false >/dev/null
   python3 - "edit/$id/reel.json" "$who" <<'PY'
 import json, sys
-p = sys.argv[1]; d = json.load(open(p)); d.pop("label", None); d["speaker"] = sys.argv[2]; d["window"] = [25, 600, 1030, 900]
+p = sys.argv[1]; d = json.load(open(p)); d.pop("label", None); d["speaker"] = sys.argv[2]; d["window"] = [0, 560, 1080, 960]  # edge-to-edge band (Shorts memo: no Zoom window)
 json.dump(d, open(p, "w"), indent=1, ensure_ascii=False)
 PY
   python3 "$S/faces.py" scan "edit/$id" >/dev/null 2>&1

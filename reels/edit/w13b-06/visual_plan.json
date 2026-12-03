@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "w13b-06",
- "created": "2026-11-20T10:39",
+ "created": "2026-12-03T11:09",
  "duration": 31.5,
  "segments": [
   {
@@ -134,7 +134,7 @@
    "variant": null,
    "segment": "s03",
    "start": 11.2,
-   "dur": 19.9,
+   "dur": 17.3,
    "at": "word:changes#1",
    "offset": -0.4,
    "tone": null,
@@ -174,15 +174,15 @@
     60,
     240,
     900,
-    340
+    300
    ],
    "side": null,
    "source": {
     "kind": "speech",
     "ref": "41:09-41:34"
    },
-   "what": "the expectations list",
-   "why": "the four points of the answer",
+   "what": "the expectations",
+   "why": "the four points",
    "transition_in": "fade",
    "transition_out": "fade",
    "sound": null,
@@ -231,10 +231,10 @@
   "format": "framed",
   "speaker": "IEVGEN ZADOROZHNYI",
   "window": [
-   25,
-   600,
-   1030,
-   900
+   0,
+   560,
+   1080,
+   960
   ],
   "brand_tone": {
    "label": "Expert, calm",

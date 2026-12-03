@@ -1,49 +1,14 @@
 {
  "schema": 1,
  "id": "w13b-03",
- "created": "2026-11-20T10:39",
- "duration": 37.233,
+ "created": "2026-12-03T11:09",
+ "duration": 31.433,
  "segments": [
   {
    "id": "s01",
    "start": 0.0,
-   "end": 4.358,
-   "text": "So as a product owner, if I would have to deal with such",
-   "cut_segs": [
-    0
-   ],
-   "main": "main shot",
-   "camera": "",
-   "graphics": "",
-   "hints": [
-    "a 8.9 s segment without a cut: room for a change of picture",
-    "hook: the first 1.5 s decide whether people keep watching",
-    "scene:hook - a weak start (a filler word, or > 2 s without a number or a question) -> a hook scene"
-   ],
-   "notes": ""
-  },
-  {
-   "id": "s02",
-   "start": 4.358,
-   "end": 6.067,
-   "text": "a situation,",
-   "cut_segs": [
-    0
-   ],
-   "main": "main shot",
-   "camera": "",
-   "graphics": "",
-   "hints": [
-    "a 8.9 s segment without a cut: room for a change of picture",
-    "scene:word - a long segment with an abstraction -> a word scene (a weak hint)"
-   ],
-   "notes": ""
-  },
-  {
-   "id": "s03",
-   "start": 6.067,
-   "end": 10.555,
-   "text": "I would take a really skilled person who actually understands how",
+   "end": 4.518,
+   "text": "I would take a really skilled person who actually understands",
    "cut_segs": [
     0,
     1
@@ -52,15 +17,17 @@
    "camera": "",
    "graphics": "",
    "hints": [
-    "a 8.9 s segment without a cut: room for a change of picture"
+    "a 28.3 s segment without a cut: room for a change of picture",
+    "hook: the first 1.5 s decide whether people keep watching",
+    "scene:hook - a weak start (a filler word, or > 2 s without a number or a question) -> a hook scene"
    ],
    "notes": ""
   },
   {
-   "id": "s04",
-   "start": 10.555,
-   "end": 13.591,
-   "text": "to validate everything which AI gives me.",
+   "id": "s02",
+   "start": 4.518,
+   "end": 7.791,
+   "text": "how to validate everything which AI gives me.",
    "cut_segs": [
     1
    ],
@@ -73,9 +40,9 @@
    "notes": ""
   },
   {
-   "id": "s05",
-   "start": 13.591,
-   "end": 16.082,
+   "id": "s03",
+   "start": 7.791,
+   "end": 10.282,
    "text": "If I can validate those relations,",
    "cut_segs": [
     1
@@ -90,9 +57,9 @@
    "notes": ""
   },
   {
-   "id": "s06",
-   "start": 16.082,
-   "end": 18.155,
+   "id": "s04",
+   "start": 10.282,
+   "end": 12.355,
    "text": "diagrams and documentation,",
    "cut_segs": [
     1
@@ -107,9 +74,9 @@
    "notes": ""
   },
   {
-   "id": "s07",
-   "start": 18.155,
-   "end": 20.936,
+   "id": "s05",
+   "start": 12.355,
+   "end": 15.136,
    "text": "I can see possible gaps there, possible",
    "cut_segs": [
     1
@@ -123,9 +90,9 @@
    "notes": ""
   },
   {
-   "id": "s08",
-   "start": 20.936,
-   "end": 24.555,
+   "id": "s06",
+   "start": 15.136,
+   "end": 18.755,
    "text": "hallucinations which AI could provide.",
    "cut_segs": [
     1
@@ -140,9 +107,9 @@
    "notes": ""
   },
   {
-   "id": "s09",
-   "start": 24.555,
-   "end": 28.918,
+   "id": "s07",
+   "start": 18.755,
+   "end": 23.118,
    "text": "And in this case, I can actually validate everything which AI gives me and write and",
    "cut_segs": [
     1
@@ -156,9 +123,9 @@
    "notes": ""
   },
   {
-   "id": "s10",
-   "start": 28.918,
-   "end": 33.136,
+   "id": "s08",
+   "start": 23.118,
+   "end": 27.336,
    "text": "use it in the right way to document everything and have an understanding",
    "cut_segs": [
     1
@@ -173,9 +140,9 @@
    "notes": ""
   },
   {
-   "id": "s11",
-   "start": 33.136,
-   "end": 37.233,
+   "id": "s09",
+   "start": 27.336,
+   "end": 31.433,
    "text": "what I'll have to deal with and what I'll have to work with.",
    "cut_segs": [
     1
@@ -194,59 +161,14 @@
   {
    "id": "c01",
    "kind": "scene",
-   "type": "quote",
-   "mode": "overlay",
-   "variant": null,
-   "segment": "s02",
-   "start": 5.767,
-   "dur": 8.3,
-   "at": "word:I#2",
-   "offset": -0.3,
-   "tone": null,
-   "text": {
-    "lines": [
-     "I would take a really skilled person",
-     "who actually understands how to validate",
-     "everything which AI gives me"
-    ],
-    "accent": "validate",
-    "label": "IEVGEN ZADOROZHNYI"
-   },
-   "items": null,
-   "value": null,
-   "media": null,
-   "interaction": null,
-   "box": [
-    60,
-    240,
-    900,
-    340
-   ],
-   "side": null,
-   "source": {
-    "kind": "speech",
-    "ref": "33:55-34:03"
-   },
-   "what": "the main advice as a quote",
-   "why": "the line the video is about",
-   "transition_in": "fade",
-   "transition_out": "fade",
-   "sound": null,
-   "hide_subtitles": true,
-   "status": "ready",
-   "fallback": "main footage"
-  },
-  {
-   "id": "c02",
-   "kind": "scene",
    "type": "list",
    "mode": "overlay",
    "variant": null,
-   "segment": "s05",
-   "start": 14.464,
-   "dur": 9.4,
+   "segment": "s03",
+   "start": 8.864,
+   "dur": 9.6,
    "at": "word:relations#1",
-   "offset": -0.6,
+   "offset": -0.4,
    "tone": null,
    "text": {
     "lines": [
@@ -259,22 +181,22 @@
     {
      "text": "Relations",
      "at": "word:relations#1",
-     "t": 15.064
+     "t": 9.264
     },
     {
      "text": "Diagrams",
      "at": "word:diagrams#1",
-     "t": 16.082
+     "t": 10.282
     },
     {
      "text": "Documentation",
      "at": "word:documentation#1",
-     "t": 16.791
+     "t": 10.991
     },
     {
      "text": "Hallucinations",
      "at": "word:hallucinations#1",
-     "t": 20.936
+     "t": 15.136
     }
    ],
    "value": null,
@@ -284,7 +206,7 @@
     60,
     240,
     900,
-    340
+    300
    ],
    "side": null,
    "source": {
@@ -292,7 +214,7 @@
     "ref": "34:03-34:15"
    },
    "what": "what to validate",
-   "why": "turns the advice into a checklist",
+   "why": "a checklist",
    "transition_in": "fade",
    "transition_out": "fade",
    "sound": null,
@@ -302,7 +224,7 @@
   }
  ],
  "keep_clear": [],
- "captions_id": "0141fb08da25",
+ "captions_id": "c98705bded2a",
  "brand": "mobidev",
  "settings": {
   "brand": "mobidev",
@@ -341,10 +263,10 @@
   "format": "framed",
   "speaker": "IEVGEN ZADOROZHNYI",
   "window": [
-   25,
-   600,
-   1030,
-   900
+   0,
+   560,
+   1080,
+   960
   ],
   "brand_tone": {
    "label": "Expert, calm",
@@ -443,6 +365,6 @@
   "coverage_max": 0.22,
   "min_gap_s": 3.5,
   "broll_max": 4,
-  "coverage_max_s": 8.19
+  "coverage_max_s": 6.92
  }
 }

@@ -6,7 +6,7 @@
 # Then: python3 $S/visual_plan.py validate edit/<id> --card  → 0 errors (extend --dur / move --at until it passes).
 source .claude/skills/webinar-shorts/scripts/env.sh
 VP="python3 $S/visual_plan.py"
-add(){ id=$1; shift; (cd "$REELS" && $VP add edit/$id --kind scene --mode overlay --box 60,240,900,340 --source speech "$@") || echo "!! add failed: $id $*"; }
+add(){ id=$1; shift; (cd "$REELS" && $VP add edit/$id --kind scene --mode overlay --box 60,240,900,300 --source speech "$@") || echo "!! add failed: $id $*"; }
 
 # add w14-01 --type quote --at "word:definition#1" --dur 7.0 --source-ref "06:36-06:44" \
 #   --lines "AI is in every stage of the cycle," "not just in the IDE" --accent "every stage" --label "SERHII IVANOV" \

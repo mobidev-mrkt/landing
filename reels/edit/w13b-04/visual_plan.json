@@ -1,23 +1,22 @@
 {
  "schema": 1,
  "id": "w13b-04",
- "created": "2026-11-20T10:39",
- "duration": 48.2,
+ "created": "2026-12-03T11:09",
+ "duration": 32.9,
  "segments": [
   {
    "id": "s01",
    "start": 0.0,
-   "end": 6.003,
-   "text": "So as a product owner or as a client, if I would have to choose,",
+   "end": 2.224,
+   "text": "but like some other vendors,",
    "cut_segs": [
-    0,
-    1
+    0
    ],
    "main": "main shot",
    "camera": "",
    "graphics": "",
    "hints": [
-    "a 7.3 s segment without a cut: room for a change of picture",
+    "a 11.8 s segment without a cut: room for a change of picture",
     "hook: the first 1.5 s decide whether people keep watching",
     "scene:hook - a weak start (a filler word, or > 2 s without a number or a question) -> a hook scene"
    ],
@@ -25,11 +24,61 @@
   },
   {
    "id": "s02",
-   "start": 6.003,
-   "end": 8.506,
+   "start": 2.224,
+   "end": 6.915,
+   "text": "they could use like some cheap models or AI tools,",
+   "cut_segs": [
+    0
+   ],
+   "main": "main shot",
+   "camera": "",
+   "graphics": "",
+   "hints": [
+    "a 11.8 s segment without a cut: room for a change of picture"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 6.915,
+   "end": 12.297,
+   "text": "which uses, you know, like public models, they're cheap, free, but your data will leak.",
+   "cut_segs": [
+    0
+   ],
+   "main": "main shot",
+   "camera": "",
+   "graphics": "",
+   "hints": [
+    "a 11.8 s segment without a cut: room for a change of picture",
+    "scene:list - an enumeration -> a list scene (items on their own words)"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 12.297,
+   "end": 17.803,
+   "text": "So as a product owner or as a client, if I would have to choose,",
+   "cut_segs": [
+    1,
+    2
+   ],
+   "main": "main shot",
+   "camera": "",
+   "graphics": "",
+   "hints": [
+    "a 7.3 s segment without a cut: room for a change of picture"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 17.803,
+   "end": 20.306,
    "text": "the best vendor for AI driven development,",
    "cut_segs": [
-    1
+    2
    ],
    "main": "main shot",
    "camera": "",
@@ -41,166 +90,52 @@
    "notes": ""
   },
   {
-   "id": "s03",
-   "start": 8.506,
-   "end": 13.197,
+   "id": "s06",
+   "start": 20.306,
+   "end": 24.997,
    "text": "I would ask vendor about like data security,",
    "cut_segs": [
-    2
+    3
    ],
    "main": "main shot",
    "camera": "",
    "graphics": "",
    "hints": [
     "a segment join at the start: B-roll will hide the cut",
-    "a 39.9 s segment without a cut: room for a change of picture",
-    "scene:word - a long segment with an abstraction -> a word scene (a weak hint)"
-   ],
-   "notes": ""
-  },
-  {
-   "id": "s04",
-   "start": 13.197,
-   "end": 17.252,
-   "text": "and how actually at the vendor, they are using AI.",
-   "cut_segs": [
-    2
-   ],
-   "main": "main shot",
-   "camera": "",
-   "graphics": "",
-   "hints": [
-    "a 39.9 s segment without a cut: room for a change of picture"
-   ],
-   "notes": ""
-  },
-  {
-   "id": "s05",
-   "start": 17.252,
-   "end": 21.306,
-   "text": "If those like, if those AI tools are",
-   "cut_segs": [
-    2
-   ],
-   "main": "main shot",
-   "camera": "",
-   "graphics": "",
-   "hints": [
-    "a 39.9 s segment without a cut: room for a change of picture"
-   ],
-   "notes": ""
-  },
-  {
-   "id": "s06",
-   "start": 21.306,
-   "end": 23.633,
-   "text": "enterprise AI environments,",
-   "cut_segs": [
-    2
-   ],
-   "main": "main shot",
-   "camera": "",
-   "graphics": "",
-   "hints": [
-    "a 39.9 s segment without a cut: room for a change of picture",
+    "a 8.8 s segment without a cut: room for a change of picture",
     "scene:word - a long segment with an abstraction -> a word scene (a weak hint)"
    ],
    "notes": ""
   },
   {
    "id": "s07",
-   "start": 23.633,
-   "end": 28.361,
-   "text": "like open AI, for example, it's okay for me, because,",
+   "start": 24.997,
+   "end": 29.164,
+   "text": "and how actually at the vendor, they are using AI.",
    "cut_segs": [
-    2
+    3
    ],
    "main": "main shot",
    "camera": "",
    "graphics": "",
    "hints": [
-    "a 39.9 s segment without a cut: room for a change of picture"
+    "a 8.8 s segment without a cut: room for a change of picture"
    ],
    "notes": ""
   },
   {
    "id": "s08",
-   "start": 28.361,
-   "end": 31.47,
-   "text": "you should be okay, like with the private data,",
-   "cut_segs": [
-    2
-   ],
-   "main": "main shot",
-   "camera": "",
-   "graphics": "",
-   "hints": [
-    "a 39.9 s segment without a cut: room for a change of picture"
-   ],
-   "notes": ""
-  },
-  {
-   "id": "s09",
-   "start": 31.47,
-   "end": 33.524,
-   "text": "but like some other vendors,",
-   "cut_segs": [
-    2
-   ],
-   "main": "main shot",
-   "camera": "",
-   "graphics": "",
-   "hints": [
-    "a 39.9 s segment without a cut: room for a change of picture"
-   ],
-   "notes": ""
-  },
-  {
-   "id": "s10",
-   "start": 33.524,
-   "end": 38.215,
-   "text": "they could use like some cheap models or AI tools,",
-   "cut_segs": [
-    2
-   ],
-   "main": "main shot",
-   "camera": "",
-   "graphics": "",
-   "hints": [
-    "a 39.9 s segment without a cut: room for a change of picture"
-   ],
-   "notes": ""
-  },
-  {
-   "id": "s11",
-   "start": 38.215,
-   "end": 44.47,
-   "text": "which uses, you know, like public models, they're cheap, free, but your data will leak.",
-   "cut_segs": [
-    2
-   ],
-   "main": "main shot",
-   "camera": "",
-   "graphics": "",
-   "hints": [
-    "a 39.9 s segment without a cut: room for a change of picture",
-    "scene:list - an enumeration -> a list scene (items on their own words)"
-   ],
-   "notes": ""
-  },
-  {
-   "id": "s12",
-   "start": 44.47,
-   "end": 48.2,
+   "start": 29.164,
+   "end": 32.9,
    "text": "so first of all, make sure which actually AI tools, your vendor will use,",
    "cut_segs": [
-    2
+    4
    ],
    "main": "main shot",
    "camera": "",
    "graphics": "",
    "hints": [
-    "a 39.9 s segment without a cut: room for a change of picture",
+    "a segment join at the start: B-roll will hide the cut",
     "ending/CTA: no memes here",
     "scene:list - an enumeration -> a list scene (items on their own words)"
    ],
@@ -211,73 +146,14 @@
   {
    "id": "c01",
    "kind": "scene",
-   "type": "list",
-   "mode": "overlay",
-   "variant": null,
-   "segment": "s03",
-   "start": 10.833,
-   "dur": 15.0,
-   "at": "word:security#1",
-   "offset": -0.4,
-   "tone": null,
-   "text": {
-    "lines": [
-     "Ask your vendor"
-    ],
-    "accent": null,
-    "label": null
-   },
-   "items": [
-    {
-     "text": "How they handle data security",
-     "at": "word:security#1",
-     "t": 11.233
-    },
-    {
-     "text": "How they use AI",
-     "at": "word:using#1",
-     "t": 16.506
-    },
-    {
-     "text": "Enterprise AI tools or cheap public models?",
-     "at": "word:enterprise#1",
-     "t": 21.306
-    }
-   ],
-   "value": null,
-   "media": null,
-   "interaction": null,
-   "box": [
-    60,
-    240,
-    900,
-    340
-   ],
-   "side": null,
-   "source": {
-    "kind": "speech",
-    "ref": "35:47-36:12"
-   },
-   "what": "three questions for the vendor",
-   "why": "the checklist a buyer can reuse",
-   "transition_in": "fade",
-   "transition_out": "fade",
-   "sound": null,
-   "hide_subtitles": true,
-   "status": "ready",
-   "fallback": "main footage"
-  },
-  {
-   "id": "c02",
-   "kind": "scene",
    "type": "quote",
    "mode": "overlay",
    "variant": null,
-   "segment": "s11",
-   "start": 40.106,
+   "segment": "s03",
+   "start": 9.206,
    "dur": 4.4,
    "at": "word:cheap#2",
-   "offset": -1.0,
+   "offset": -0.6,
    "tone": null,
    "text": {
     "lines": [
@@ -295,15 +171,15 @@
     60,
     240,
     900,
-    340
+    300
    ],
    "side": null,
    "source": {
     "kind": "speech",
     "ref": "36:20-36:25"
    },
-   "what": "the risk as a quote",
-   "why": "the punchline of the clip",
+   "what": "the risk",
+   "why": "the punchline",
    "transition_in": "fade",
    "transition_out": "fade",
    "sound": null,
@@ -311,10 +187,91 @@
    "status": "ready",
    "fallback": "main footage",
    "risk": true
+  },
+  {
+   "id": "c02",
+   "kind": "scene",
+   "type": "list",
+   "mode": "overlay",
+   "variant": null,
+   "segment": "s06",
+   "start": 22.633,
+   "dur": 7.7,
+   "at": "word:security#1",
+   "offset": -0.4,
+   "tone": null,
+   "text": {
+    "lines": [
+     "Ask your vendor about"
+    ],
+    "accent": null,
+    "label": null
+   },
+   "items": [
+    {
+     "text": "Data security",
+     "at": "word:security#1",
+     "t": 23.033
+    },
+    {
+     "text": "How they use AI",
+     "at": "word:using#1",
+     "t": 28.306
+    }
+   ],
+   "value": null,
+   "media": null,
+   "interaction": null,
+   "box": [
+    60,
+    240,
+    900,
+    300
+   ],
+   "side": null,
+   "source": {
+    "kind": "speech",
+    "ref": "35:47-36:00"
+   },
+   "what": "two questions",
+   "why": "reusable checklist",
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "sound": null,
+   "hide_subtitles": true,
+   "status": "ready",
+   "fallback": "main footage"
   }
  ],
- "keep_clear": [],
- "captions_id": "9f5d7f199693",
+ "keep_clear": [
+  {
+   "start": 9.206,
+   "end": 13.606,
+   "box": [
+    60,
+    240,
+    900,
+    300
+   ],
+   "what": "scene c01 quote (overlay)",
+   "scene": "c01",
+   "mode": "overlay"
+  },
+  {
+   "start": 22.633,
+   "end": 30.333,
+   "box": [
+    60,
+    240,
+    900,
+    300
+   ],
+   "what": "scene c02 list (overlay)",
+   "scene": "c02",
+   "mode": "overlay"
+  }
+ ],
+ "captions_id": "56b24886c930",
  "brand": "mobidev",
  "settings": {
   "brand": "mobidev",
@@ -353,10 +310,10 @@
   "format": "framed",
   "speaker": "IEVGEN ZADOROZHNYI",
   "window": [
-   25,
-   600,
-   1030,
-   900
+   0,
+   560,
+   1080,
+   960
   ],
   "brand_tone": {
    "label": "Expert, calm",
@@ -454,7 +411,11 @@
   "memes_max": 2,
   "coverage_max": 0.22,
   "min_gap_s": 3.5,
-  "broll_max": 5,
-  "coverage_max_s": 10.6
- }
+  "broll_max": 4,
+  "coverage_max_s": 7.24
+ },
+ "subtitles_band": [
+  1332,
+  1500
+ ]
 }

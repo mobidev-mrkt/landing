@@ -6,129 +6,129 @@
  ],
  "margin": 60,
  "frame": [
-  25,
-  600,
-  1030,
-  900
+  0,
+  560,
+  1080,
+  960
  ],
  "segments": [
   {
    "id": "s01",
    "start": 0.0,
-   "end": 4.903,
+   "end": 1.976,
    "face": [
-    335,
-    804,
-    409,
-    527
+    339,
+    776,
+    399,
+    560
    ],
    "ceiling": [
-    600,
-    744
+    560,
+    716
    ],
    "chest": null,
-   "left": 250,
-   "right": 156,
+   "left": 279,
+   "right": 162,
    "sub_ok": false,
    "cut_top": false
   },
   {
    "id": "s02",
-   "start": 4.903,
-   "end": 9.63,
+   "start": 1.976,
+   "end": 7.1,
    "face": [
-    340,
-    802,
-    403,
-    522
+    324,
+    775,
+    404,
+    566
    ],
    "ceiling": [
-    600,
-    742
+    560,
+    715
    ],
    "chest": null,
-   "left": 255,
-   "right": 157,
+   "left": 264,
+   "right": 172,
    "sub_ok": false,
    "cut_top": false
   },
   {
    "id": "s03",
-   "start": 9.63,
-   "end": 14.63,
+   "start": 7.1,
+   "end": 12.003,
    "face": [
-    331,
-    803,
-    394,
-    520
+    321,
+    777,
+    442,
+    561
    ],
    "ceiling": [
-    600,
-    743
+    560,
+    717
    ],
    "chest": null,
-   "left": 246,
-   "right": 175,
+   "left": 261,
+   "right": 137,
    "sub_ok": false,
    "cut_top": false
   },
   {
    "id": "s04",
-   "start": 14.63,
-   "end": 17.036,
+   "start": 12.003,
+   "end": 16.73,
    "face": [
-    347,
-    803,
-    372,
-    525
+    329,
+    776,
+    415,
+    566
    ],
    "ceiling": [
-    600,
-    743
+    560,
+    716
    ],
    "chest": null,
-   "left": 262,
-   "right": 181,
+   "left": 269,
+   "right": 156,
    "sub_ok": false,
    "cut_top": false
   },
   {
    "id": "s05",
-   "start": 17.036,
-   "end": 21.309,
+   "start": 16.73,
+   "end": 21.73,
    "face": [
-    337,
-    802,
-    393,
-    528
+    319,
+    773,
+    414,
+    561
    ],
    "ceiling": [
-    600,
-    742
+    560,
+    713
    ],
    "chest": null,
-   "left": 252,
-   "right": 170,
+   "left": 259,
+   "right": 167,
    "sub_ok": false,
    "cut_top": false
   },
   {
    "id": "s06",
-   "start": 21.309,
-   "end": 23.633,
+   "start": 21.73,
+   "end": 23.233,
    "face": [
-    343,
-    802,
-    372,
-    529
+    332,
+    777,
+    386,
+    557
    ],
    "ceiling": [
-    600,
-    742
+    560,
+    717
    ],
    "chest": null,
-   "left": 258,
-   "right": 185,
+   "left": 272,
+   "right": 182,
    "sub_ok": false,
    "cut_top": false
   }

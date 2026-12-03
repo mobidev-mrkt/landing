@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "id": "w13b-05",
- "created": "2026-11-20T10:39",
- "duration": 46.8,
+ "created": "2026-12-03T11:09",
+ "duration": 33.867,
  "segments": [
   {
    "id": "s01",
    "start": 0.0,
-   "end": 2.479,
+   "end": 2.57,
    "text": "For example, as an engineer,",
    "cut_segs": [
     0
@@ -23,8 +23,8 @@
   },
   {
    "id": "s02",
-   "start": 2.479,
-   "end": 6.776,
+   "start": 2.57,
+   "end": 6.876,
    "text": "if you ask AI like to check the code base or repository or take",
    "cut_segs": [
     0,
@@ -34,14 +34,14 @@
    "camera": "",
    "graphics": "",
    "hints": [
-    "a 22.7 s segment without a cut: room for a change of picture"
+    "a 14.8 s segment without a cut: room for a change of picture"
    ],
    "notes": ""
   },
   {
    "id": "s03",
-   "start": 6.776,
-   "end": 9.558,
+   "start": 6.876,
+   "end": 9.658,
    "text": "like the library from the GitHub,",
    "cut_segs": [
     1
@@ -50,14 +50,14 @@
    "camera": "",
    "graphics": "",
    "hints": [
-    "a 22.7 s segment without a cut: room for a change of picture"
+    "a 14.8 s segment without a cut: room for a change of picture"
    ],
    "notes": ""
   },
   {
    "id": "s04",
-   "start": 9.558,
-   "end": 14.758,
+   "start": 9.658,
+   "end": 14.858,
    "text": "AI will do exactly what you ask it to do, but it won't validate if for example,",
    "cut_segs": [
     1
@@ -66,14 +66,14 @@
    "camera": "",
    "graphics": "",
    "hints": [
-    "a 22.7 s segment without a cut: room for a change of picture"
+    "a 14.8 s segment without a cut: room for a change of picture"
    ],
    "notes": ""
   },
   {
    "id": "s05",
-   "start": 14.758,
-   "end": 17.685,
+   "start": 14.858,
+   "end": 17.785,
    "text": "that library has kind of like injection,",
    "cut_segs": [
     1
@@ -82,15 +82,15 @@
    "camera": "",
    "graphics": "",
    "hints": [
-    "a 22.7 s segment without a cut: room for a change of picture",
+    "a 14.8 s segment without a cut: room for a change of picture",
     "scene:word - a long segment with an abstraction -> a word scene (a weak hint)"
    ],
    "notes": ""
   },
   {
    "id": "s06",
-   "start": 17.685,
-   "end": 19.576,
+   "start": 17.785,
+   "end": 19.667,
    "text": "which could cause a security leak.",
    "cut_segs": [
     1
@@ -99,124 +99,76 @@
    "camera": "",
    "graphics": "",
    "hints": [
-    "a 22.7 s segment without a cut: room for a change of picture",
+    "a 14.8 s segment without a cut: room for a change of picture",
     "scene:word - a long segment with an abstraction -> a word scene (a weak hint)"
    ],
    "notes": ""
   },
   {
    "id": "s07",
-   "start": 19.576,
-   "end": 23.63,
+   "start": 19.667,
+   "end": 23.715,
    "text": "Also, your vendor should have like a",
    "cut_segs": [
-    1
+    2
    ],
    "main": "main shot",
    "camera": "",
    "graphics": "",
    "hints": [
-    "a 22.7 s segment without a cut: room for a change of picture"
+    "a segment join at the start: B-roll will hide the cut",
+    "a 7.8 s segment without a cut: room for a change of picture"
    ],
    "notes": ""
   },
   {
    "id": "s08",
-   "start": 23.63,
-   "end": 25.867,
+   "start": 23.715,
+   "end": 25.952,
    "text": "special rules for using AI,",
    "cut_segs": [
-    1
+    2
    ],
    "main": "main shot",
    "camera": "",
    "graphics": "",
    "hints": [
-    "a 22.7 s segment without a cut: room for a change of picture"
+    "a 7.8 s segment without a cut: room for a change of picture"
    ],
    "notes": ""
   },
   {
    "id": "s09",
-   "start": 25.867,
-   "end": 29.658,
+   "start": 25.952,
+   "end": 29.724,
    "text": "like to not share with the AI company name, client name,",
    "cut_segs": [
-    1,
-    2
+    2,
+    3
    ],
    "main": "main shot",
    "camera": "",
    "graphics": "",
    "hints": [
-    "a 22.7 s segment without a cut: room for a change of picture"
+    "a 7.8 s segment without a cut: room for a change of picture"
    ],
    "notes": ""
   },
   {
    "id": "s10",
-   "start": 29.658,
-   "end": 34.285,
+   "start": 29.724,
+   "end": 33.867,
    "text": "like information about budgets and all of that stuff. So it should be under NDA.",
    "cut_segs": [
-    2
+    3
    ],
    "main": "main shot",
    "camera": "",
    "graphics": "",
    "hints": [
     "a 6.4 s segment without a cut: room for a change of picture",
-    "scene:word - a long segment with an abstraction -> a word scene (a weak hint)"
-   ],
-   "notes": ""
-  },
-  {
-   "id": "s11",
-   "start": 34.285,
-   "end": 38.648,
-   "text": "Make sure that your vendor uses like human in the loop",
-   "cut_segs": [
-    3
-   ],
-   "main": "main shot",
-   "camera": "",
-   "graphics": "",
-   "hints": [
-    "a 13.0 s segment without a cut: room for a change of picture"
-   ],
-   "notes": ""
-  },
-  {
-   "id": "s12",
-   "start": 38.648,
-   "end": 43.285,
-   "text": "approach, which means that like skilled people validates AI,",
-   "cut_segs": [
-    3
-   ],
-   "main": "main shot",
-   "camera": "",
-   "graphics": "",
-   "hints": [
-    "a 13.0 s segment without a cut: room for a change of picture"
-   ],
-   "notes": ""
-  },
-  {
-   "id": "s13",
-   "start": 43.285,
-   "end": 46.8,
-   "text": "not like AI tells junior engineers what to do",
-   "cut_segs": [
-    3
-   ],
-   "main": "main shot",
-   "camera": "",
-   "graphics": "",
-   "hints": [
-    "a 13.0 s segment without a cut: room for a change of picture",
     "ending/CTA: no memes here",
-    "scene:quote - someone else's words -> a quote scene (verbatim, with a source)"
+    "scene:word - a long segment with an abstraction -> a word scene (a weak hint)"
    ],
    "notes": ""
   }
@@ -229,7 +181,7 @@
    "mode": "overlay",
    "variant": null,
    "segment": "s03",
-   "start": 9.539,
+   "start": 9.639,
    "dur": 4.8,
    "at": "word:exactly#1",
    "offset": -0.6,
@@ -250,14 +202,14 @@
     60,
     240,
     900,
-    340
+    300
    ],
    "side": null,
    "source": {
     "kind": "speech",
     "ref": "37:12-37:16"
    },
-   "what": "the core risk as a quote",
+   "what": "the core risk",
    "why": "sets up the GitHub example",
    "transition_in": "fade",
    "transition_out": "fade",
@@ -273,39 +225,29 @@
    "type": "list",
    "mode": "overlay",
    "variant": null,
-   "segment": "s09",
-   "start": 26.103,
-   "dur": 20.6,
-   "at": "word:share#1",
-   "offset": -0.4,
+   "segment": "s07",
+   "start": 23.415,
+   "dur": 7.2,
+   "at": "word:special#1",
+   "offset": -0.3,
    "tone": null,
    "text": {
     "lines": [
-     "Rules your vendor should have"
+     "Never share with AI"
     ],
     "accent": null,
     "label": null
    },
    "items": [
     {
-     "text": "No company or client names in AI",
-     "at": "word:share#1",
-     "t": 26.503
+     "text": "Company names",
+     "at": "word:company#1",
+     "t": 27.579
     },
     {
-     "text": "No budgets in AI",
-     "at": "word:budgets#1",
-     "t": 31.148
-    },
-    {
-     "text": "All of it under NDA",
-     "at": "word:NDA#1",
-     "t": 33.439
-    },
-    {
-     "text": "Human in the loop",
-     "at": "word:human#1",
-     "t": 37.776
+     "text": "Client names",
+     "at": "word:client#1",
+     "t": 28.706
     }
    ],
    "value": null,
@@ -315,15 +257,15 @@
     60,
     240,
     900,
-    340
+    300
    ],
    "side": null,
    "source": {
     "kind": "speech",
-    "ref": "37:28-38:10"
+    "ref": "37:28-37:42"
    },
    "what": "the vendor rules",
-   "why": "an actionable checklist",
+   "why": "actionable",
    "transition_in": "fade",
    "transition_out": "fade",
    "sound": null,
@@ -333,7 +275,7 @@
   }
  ],
  "keep_clear": [],
- "captions_id": "e3994454eafa",
+ "captions_id": "00fa170d4285",
  "brand": "mobidev",
  "settings": {
   "brand": "mobidev",
@@ -372,10 +314,10 @@
   "format": "framed",
   "speaker": "IEVGEN ZADOROZHNYI",
   "window": [
-   25,
-   600,
-   1030,
-   900
+   0,
+   560,
+   1080,
+   960
   ],
   "brand_tone": {
    "label": "Expert, calm",
@@ -473,7 +415,7 @@
   "memes_max": 2,
   "coverage_max": 0.22,
   "min_gap_s": 3.5,
-  "broll_max": 5,
-  "coverage_max_s": 10.3
+  "broll_max": 4,
+  "coverage_max_s": 7.45
  }
 }

@@ -10,8 +10,8 @@
  },
  "ranges": [
   {
-   "start": 4.433,
-   "end": 7.333
+   "start": 34.067,
+   "end": 42.133
   },
   {
    "start": 19.367,
@@ -19,13 +19,17 @@
   },
   {
    "start": 25.267,
-   "end": 42.133
+   "end": 33.5
+  },
+  {
+   "start": 4.433,
+   "end": 7.333
   }
  ],
- "look": {
-  "correct": "colorchannelmixer=rr=1.04:bb=0.96"
- },
  "fix": {
   "bytecoding,": "vibe coding,"
+ },
+ "look": {
+  "correct": "colorchannelmixer=rr=1.04:bb=0.96"
  }
 }

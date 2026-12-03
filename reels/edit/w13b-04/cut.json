@@ -10,6 +10,10 @@
  },
  "ranges": [
   {
+   "start": 40.033,
+   "end": 53.0
+  },
+  {
    "start": 5.033,
    "end": 6.1
   },
@@ -19,15 +23,16 @@
   },
   {
    "start": 14.733,
+   "end": 24.433
+  },
+  {
+   "start": 54.267,
    "end": 58.633
   }
  ],
  "fix": {
   "uh,": "",
   "Uh,": ""
- },
- "look": {
-  "correct": "colorchannelmixer=rr=1.04:bb=0.96"
  },
  "fix_at": [
   {
@@ -50,5 +55,8 @@
    "at": 12.7,
    "to": "for"
   }
- ]
+ ],
+ "look": {
+  "correct": "colorchannelmixer=rr=1.04:bb=0.96"
+ }
 }

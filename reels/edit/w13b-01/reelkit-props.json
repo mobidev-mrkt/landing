@@ -1,0 +1,984 @@
+{
+ "video": "w13b-01/video.mp4",
+ "captions": {
+  "duration": 38.667,
+  "segments": [
+   {
+    "i": 0,
+    "source": "main",
+    "src_start": 71.433,
+    "src_end": 84.233,
+    "out_start": 0.0,
+    "out_dur": 11.633,
+    "speed": 1.1,
+    "beat": ""
+   },
+   {
+    "i": 1,
+    "source": "main",
+    "src_start": 84.467,
+    "src_end": 88.3,
+    "out_start": 11.633,
+    "out_dur": 3.5,
+    "speed": 1.1,
+    "beat": ""
+   },
+   {
+    "i": 2,
+    "source": "main",
+    "src_start": 22.2,
+    "src_end": 32.2,
+    "out_start": 15.133,
+    "out_dur": 9.1,
+    "speed": 1.1,
+    "beat": ""
+   },
+   {
+    "i": 3,
+    "source": "main",
+    "src_start": 90.867,
+    "src_end": 106.733,
+    "out_start": 24.233,
+    "out_dur": 14.433,
+    "speed": 1.1,
+    "beat": ""
+   }
+  ],
+  "words": [
+   {
+    "text": "there",
+    "src": 71.66,
+    "start": 0.206,
+    "end": 0.352,
+    "seg": 0
+   },
+   {
+    "text": "could",
+    "src": 71.82,
+    "start": 0.352,
+    "end": 0.552,
+    "seg": 0
+   },
+   {
+    "text": "be",
+    "src": 72.04,
+    "start": 0.552,
+    "end": 0.733,
+    "seg": 0
+   },
+   {
+    "text": "a",
+    "src": 72.24,
+    "start": 0.733,
+    "end": 0.861,
+    "seg": 0
+   },
+   {
+    "text": "bottleneck",
+    "src": 72.38,
+    "start": 0.861,
+    "end": 1.188,
+    "seg": 0
+   },
+   {
+    "text": "with",
+    "src": 72.74,
+    "start": 1.188,
+    "end": 1.37,
+    "seg": 0
+   },
+   {
+    "text": "the",
+    "src": 72.94,
+    "start": 1.37,
+    "end": 1.461,
+    "seg": 0
+   },
+   {
+    "text": "code",
+    "src": 73.04,
+    "start": 1.461,
+    "end": 1.606,
+    "seg": 0
+   },
+   {
+    "text": "review",
+    "src": 73.2,
+    "start": 1.606,
+    "end": 1.952,
+    "seg": 0
+   },
+   {
+    "text": "because",
+    "src": 73.58,
+    "start": 1.952,
+    "end": 2.624,
+    "seg": 0
+   },
+   {
+    "text": "with",
+    "src": 74.32,
+    "start": 2.624,
+    "end": 2.933,
+    "seg": 0
+   },
+   {
+    "text": "AI,",
+    "src": 74.66,
+    "start": 2.933,
+    "end": 3.242,
+    "seg": 0
+   },
+   {
+    "text": "it",
+    "src": 75.3,
+    "start": 3.515,
+    "end": 3.679,
+    "seg": 0
+   },
+   {
+    "text": "generates",
+    "src": 75.48,
+    "start": 3.679,
+    "end": 4.206,
+    "seg": 0
+   },
+   {
+    "text": "like",
+    "src": 76.06,
+    "start": 4.206,
+    "end": 5.37,
+    "seg": 0
+   },
+   {
+    "text": "500",
+    "src": 77.34,
+    "start": 5.37,
+    "end": 5.733,
+    "seg": 0
+   },
+   {
+    "text": "lines",
+    "src": 77.74,
+    "start": 5.733,
+    "end": 6.061,
+    "seg": 0
+   },
+   {
+    "text": "of",
+    "src": 78.1,
+    "start": 6.061,
+    "end": 6.242,
+    "seg": 0
+   },
+   {
+    "text": "code",
+    "src": 78.3,
+    "start": 6.242,
+    "end": 6.479,
+    "seg": 0
+   },
+   {
+    "text": "instead",
+    "src": 78.56,
+    "start": 6.479,
+    "end": 6.824,
+    "seg": 0
+   },
+   {
+    "text": "of",
+    "src": 78.94,
+    "start": 6.824,
+    "end": 7.152,
+    "seg": 0
+   },
+   {
+    "text": "100",
+    "src": 79.3,
+    "start": 7.152,
+    "end": 7.624,
+    "seg": 0
+   },
+   {
+    "text": "lines,",
+    "src": 79.82,
+    "start": 7.624,
+    "end": 8.042,
+    "seg": 0
+   },
+   {
+    "text": "which",
+    "src": 80.66,
+    "start": 8.388,
+    "end": 8.588,
+    "seg": 0
+   },
+   {
+    "text": "developers",
+    "src": 80.88,
+    "start": 8.588,
+    "end": 9.061,
+    "seg": 0
+   },
+   {
+    "text": "usually",
+    "src": 81.4,
+    "start": 9.061,
+    "end": 9.77,
+    "seg": 0
+   },
+   {
+    "text": "write,",
+    "src": 82.18,
+    "start": 9.77,
+    "end": 10.061,
+    "seg": 0
+   },
+   {
+    "text": "which",
+    "src": 82.56,
+    "start": 10.115,
+    "end": 10.333,
+    "seg": 0
+   },
+   {
+    "text": "means",
+    "src": 82.8,
+    "start": 10.333,
+    "end": 10.642,
+    "seg": 0
+   },
+   {
+    "text": "that",
+    "src": 83.14,
+    "start": 10.642,
+    "end": 10.988,
+    "seg": 0
+   },
+   {
+    "text": "you",
+    "src": 83.52,
+    "start": 10.988,
+    "end": 11.636,
+    "seg": 0
+   },
+   {
+    "text": "also",
+    "src": 84.52,
+    "start": 11.682,
+    "end": 12.136,
+    "seg": 1
+   },
+   {
+    "text": "have",
+    "src": 85.02,
+    "start": 12.136,
+    "end": 12.373,
+    "seg": 1
+   },
+   {
+    "text": "to",
+    "src": 85.28,
+    "start": 12.373,
+    "end": 12.536,
+    "seg": 1
+   },
+   {
+    "text": "spend",
+    "src": 85.46,
+    "start": 12.536,
+    "end": 13.482,
+    "seg": 1
+   },
+   {
+    "text": "more",
+    "src": 86.5,
+    "start": 13.482,
+    "end": 13.718,
+    "seg": 1
+   },
+   {
+    "text": "time",
+    "src": 86.76,
+    "start": 13.718,
+    "end": 13.864,
+    "seg": 1
+   },
+   {
+    "text": "on",
+    "src": 86.92,
+    "start": 13.864,
+    "end": 13.991,
+    "seg": 1
+   },
+   {
+    "text": "the",
+    "src": 87.06,
+    "start": 13.991,
+    "end": 14.136,
+    "seg": 1
+   },
+   {
+    "text": "code",
+    "src": 87.22,
+    "start": 14.136,
+    "end": 14.282,
+    "seg": 1
+   },
+   {
+    "text": "review,",
+    "src": 87.38,
+    "start": 14.282,
+    "end": 14.573,
+    "seg": 1
+   },
+   {
+    "text": "For",
+    "src": 22.16,
+    "start": 15.133,
+    "end": 15.406,
+    "seg": 2
+   },
+   {
+    "text": "example,",
+    "src": 22.5,
+    "start": 15.406,
+    "end": 15.842,
+    "seg": 2
+   },
+   {
+    "text": "if",
+    "src": 23.46,
+    "start": 16.279,
+    "end": 16.77,
+    "seg": 2
+   },
+   {
+    "text": "you",
+    "src": 24.0,
+    "start": 16.77,
+    "end": 17.242,
+    "seg": 2
+   },
+   {
+    "text": "speed",
+    "src": 24.52,
+    "start": 17.242,
+    "end": 17.424,
+    "seg": 2
+   },
+   {
+    "text": "up",
+    "src": 24.72,
+    "start": 17.424,
+    "end": 17.57,
+    "seg": 2
+   },
+   {
+    "text": "the",
+    "src": 24.88,
+    "start": 17.57,
+    "end": 17.77,
+    "seg": 2
+   },
+   {
+    "text": "development",
+    "src": 25.1,
+    "start": 17.77,
+    "end": 18.133,
+    "seg": 2
+   },
+   {
+    "text": "and",
+    "src": 25.5,
+    "start": 18.133,
+    "end": 18.352,
+    "seg": 2
+   },
+   {
+    "text": "your",
+    "src": 25.74,
+    "start": 18.352,
+    "end": 18.497,
+    "seg": 2
+   },
+   {
+    "text": "developer's",
+    "src": 25.9,
+    "start": 18.497,
+    "end": 19.097,
+    "seg": 2
+   },
+   {
+    "text": "writing",
+    "src": 26.56,
+    "start": 19.097,
+    "end": 19.352,
+    "seg": 2
+   },
+   {
+    "text": "code",
+    "src": 26.84,
+    "start": 19.352,
+    "end": 19.588,
+    "seg": 2
+   },
+   {
+    "text": "really",
+    "src": 27.1,
+    "start": 19.588,
+    "end": 19.915,
+    "seg": 2
+   },
+   {
+    "text": "fast,",
+    "src": 27.46,
+    "start": 19.915,
+    "end": 20.261,
+    "seg": 2
+   },
+   {
+    "text": "it's",
+    "src": 27.84,
+    "start": 20.261,
+    "end": 20.606,
+    "seg": 2
+   },
+   {
+    "text": "cool,",
+    "src": 28.22,
+    "start": 20.606,
+    "end": 20.879,
+    "seg": 2
+   },
+   {
+    "text": "but",
+    "src": 28.9,
+    "start": 21.224,
+    "end": 21.497,
+    "seg": 2
+   },
+   {
+    "text": "still",
+    "src": 29.2,
+    "start": 21.497,
+    "end": 21.842,
+    "seg": 2
+   },
+   {
+    "text": "your",
+    "src": 29.58,
+    "start": 21.842,
+    "end": 22.388,
+    "seg": 2
+   },
+   {
+    "text": "QA",
+    "src": 30.18,
+    "start": 22.388,
+    "end": 22.715,
+    "seg": 2
+   },
+   {
+    "text": "team",
+    "src": 30.54,
+    "start": 22.715,
+    "end": 22.897,
+    "seg": 2
+   },
+   {
+    "text": "can't",
+    "src": 30.74,
+    "start": 22.897,
+    "end": 23.261,
+    "seg": 2
+   },
+   {
+    "text": "handle",
+    "src": 31.14,
+    "start": 23.261,
+    "end": 23.533,
+    "seg": 2
+   },
+   {
+    "text": "all",
+    "src": 31.44,
+    "start": 23.533,
+    "end": 23.806,
+    "seg": 2
+   },
+   {
+    "text": "of",
+    "src": 31.74,
+    "start": 23.806,
+    "end": 23.915,
+    "seg": 2
+   },
+   {
+    "text": "that",
+    "src": 31.86,
+    "start": 23.915,
+    "end": 24.024,
+    "seg": 2
+   },
+   {
+    "text": "stuff.",
+    "src": 31.98,
+    "start": 24.024,
+    "end": 24.224,
+    "seg": 2
+   },
+   {
+    "text": "So",
+    "src": 91.26,
+    "start": 24.591,
+    "end": 24.809,
+    "seg": 3
+   },
+   {
+    "text": "all",
+    "src": 91.5,
+    "start": 24.809,
+    "end": 24.936,
+    "seg": 3
+   },
+   {
+    "text": "of",
+    "src": 91.64,
+    "start": 24.936,
+    "end": 25.064,
+    "seg": 3
+   },
+   {
+    "text": "those",
+    "src": 91.78,
+    "start": 25.064,
+    "end": 25.264,
+    "seg": 3
+   },
+   {
+    "text": "bottlenecks,",
+    "src": 92.0,
+    "start": 25.264,
+    "end": 25.827,
+    "seg": 3
+   },
+   {
+    "text": "they",
+    "src": 92.64,
+    "start": 25.845,
+    "end": 26.1,
+    "seg": 3
+   },
+   {
+    "text": "are",
+    "src": 92.92,
+    "start": 26.1,
+    "end": 26.318,
+    "seg": 3
+   },
+   {
+    "text": "caused",
+    "src": 93.16,
+    "start": 26.318,
+    "end": 26.609,
+    "seg": 3
+   },
+   {
+    "text": "by",
+    "src": 93.48,
+    "start": 26.609,
+    "end": 27.3,
+    "seg": 3
+   },
+   {
+    "text": "the",
+    "src": 94.24,
+    "start": 27.3,
+    "end": 27.882,
+    "seg": 3
+   },
+   {
+    "text": "issue",
+    "src": 94.88,
+    "start": 27.882,
+    "end": 28.082,
+    "seg": 3
+   },
+   {
+    "text": "when",
+    "src": 95.1,
+    "start": 28.082,
+    "end": 28.264,
+    "seg": 3
+   },
+   {
+    "text": "you",
+    "src": 95.3,
+    "start": 28.264,
+    "end": 28.482,
+    "seg": 3
+   },
+   {
+    "text": "don't",
+    "src": 95.54,
+    "start": 28.482,
+    "end": 28.973,
+    "seg": 3
+   },
+   {
+    "text": "really",
+    "src": 96.08,
+    "start": 28.973,
+    "end": 29.445,
+    "seg": 3
+   },
+   {
+    "text": "integrate",
+    "src": 96.6,
+    "start": 29.445,
+    "end": 29.9,
+    "seg": 3
+   },
+   {
+    "text": "AI",
+    "src": 97.1,
+    "start": 29.9,
+    "end": 30.282,
+    "seg": 3
+   },
+   {
+    "text": "on",
+    "src": 97.52,
+    "start": 30.282,
+    "end": 30.555,
+    "seg": 3
+   },
+   {
+    "text": "the",
+    "src": 97.82,
+    "start": 30.555,
+    "end": 30.773,
+    "seg": 3
+   },
+   {
+    "text": "all",
+    "src": 98.06,
+    "start": 30.773,
+    "end": 31.045,
+    "seg": 3
+   },
+   {
+    "text": "stages",
+    "src": 98.36,
+    "start": 31.045,
+    "end": 31.427,
+    "seg": 3
+   },
+   {
+    "text": "of",
+    "src": 98.78,
+    "start": 31.427,
+    "end": 31.664,
+    "seg": 3
+   },
+   {
+    "text": "the",
+    "src": 99.04,
+    "start": 31.664,
+    "end": 31.809,
+    "seg": 3
+   },
+   {
+    "text": "software",
+    "src": 99.2,
+    "start": 31.809,
+    "end": 32.173,
+    "seg": 3
+   },
+   {
+    "text": "development",
+    "src": 99.6,
+    "start": 32.173,
+    "end": 32.682,
+    "seg": 3
+   },
+   {
+    "text": "life",
+    "src": 100.16,
+    "start": 32.682,
+    "end": 32.918,
+    "seg": 3
+   },
+   {
+    "text": "cycle,",
+    "src": 100.42,
+    "start": 32.918,
+    "end": 33.209,
+    "seg": 3
+   },
+   {
+    "text": "while",
+    "src": 101.2,
+    "start": 33.627,
+    "end": 33.755,
+    "seg": 3
+   },
+   {
+    "text": "your",
+    "src": 101.34,
+    "start": 33.755,
+    "end": 33.973,
+    "seg": 3
+   },
+   {
+    "text": "competitors,",
+    "src": 101.58,
+    "start": 33.973,
+    "end": 34.573,
+    "seg": 3
+   },
+   {
+    "text": "well,",
+    "src": 102.34,
+    "start": 34.664,
+    "end": 35.264,
+    "seg": 3
+   },
+   {
+    "text": "they",
+    "src": 103.18,
+    "start": 35.427,
+    "end": 36.082,
+    "seg": 3
+   },
+   {
+    "text": "could",
+    "src": 103.9,
+    "start": 36.082,
+    "end": 37.045,
+    "seg": 3
+   },
+   {
+    "text": "do",
+    "src": 104.96,
+    "start": 37.045,
+    "end": 37.682,
+    "seg": 3
+   },
+   {
+    "text": "it",
+    "src": 105.66,
+    "start": 37.682,
+    "end": 37.809,
+    "seg": 3
+   },
+   {
+    "text": "better",
+    "src": 105.8,
+    "start": 37.809,
+    "end": 38.045,
+    "seg": 3
+   },
+   {
+    "text": "than",
+    "src": 106.06,
+    "start": 38.045,
+    "end": 38.245,
+    "seg": 3
+   },
+   {
+    "text": "you.",
+    "src": 106.28,
+    "start": 38.245,
+    "end": 38.391,
+    "seg": 3
+   }
+  ]
+ },
+ "brand": {
+  "slug": "mobidev",
+  "name": "MobiDev",
+  "tagline": "",
+  "colors": {
+   "primary": "#222222",
+   "accent": "#4AD57B",
+   "light": "#F7F7F7",
+   "text_on_primary": "#FFFFFF",
+   "text_on_accent": "#222222",
+   "extra": {
+    "white": "#FFFFFF",
+    "card": "#262626",
+    "card_border": "#4AD57B",
+    "risk": "#DE7356",
+    "backdrop": "brands/mobidev/backdrop-video-1080x1920.jpg",
+    "backdrop_cta": "brands/mobidev/backdrop-cta-1080x1920.jpg"
+   }
+  },
+  "fonts": {
+   "heading": {
+    "family": "Inter",
+    "weights": [
+     600,
+     700,
+     800,
+     900
+    ],
+    "source": "local",
+    "files": [
+     "brands/mobidev/Inter-SemiBold.woff2",
+     "brands/mobidev/Inter-Bold.woff2",
+     "brands/mobidev/Inter-ExtraBold.woff2",
+     "brands/mobidev/Inter-Black.woff2"
+    ]
+   },
+   "body": {
+    "family": "Open Sans",
+    "weights": [
+     500,
+     600,
+     700,
+     800
+    ],
+    "source": "local",
+    "files": [
+     "brands/mobidev/OpenSans-Medium.woff2",
+     "brands/mobidev/OpenSans-SemiBold.woff2",
+     "brands/mobidev/OpenSans-Bold.woff2",
+     "brands/mobidev/OpenSans-ExtraBold.woff2"
+    ]
+   }
+  },
+  "logos": {
+   "on_light": "brands/mobidev/mobidev-logo.png",
+   "on_dark": "brands/mobidev/mobidev-logo-white.svg"
+  },
+  "motion": "calm",
+  "tone": {
+   "preset": "expert",
+   "label": "Expert, calm",
+   "loudness": "calm",
+   "overshoot": false,
+   "shake": false,
+   "scene_tone": "calm",
+   "scene_tones": [
+    "calm",
+    "feature",
+    "cinematic",
+    "deadpan"
+   ],
+   "full_scenes_max": 2,
+   "transitions": [
+    "cut",
+    "fade",
+    "whip",
+    "slide",
+    "flash"
+   ],
+   "flash_max": 2,
+   "whip_max": 3,
+   "sfx": "sparse"
+  },
+  "subtitles_default": "accent",
+  "style_default": "marker"
+ },
+ "inserts": [],
+ "subtitles": "accent",
+ "style": "brand",
+ "hideSubtitles": [
+  [
+   21.197,
+   25.797
+  ]
+ ],
+ "drift": true,
+ "hook": {
+  "text": "Competitors ship faster?",
+  "until": 4.87
+ },
+ "corner": false,
+ "endCard": null,
+ "framed": {
+  "window": [
+   0,
+   560,
+   1080,
+   960
+  ],
+  "label": null,
+  "source": [
+   1536,
+   888
+  ],
+  "radius": 0,
+  "field": "#222222"
+ },
+ "subtitlesTop": 1332,
+ "scenes": [
+  {
+   "id": "c01",
+   "type": "stat",
+   "mode": "overlay",
+   "start": 4.97,
+   "dur": 5.0,
+   "value": {
+    "from": 100,
+    "to": 500
+   },
+   "box": [
+    60,
+    240,
+    900,
+    300
+   ],
+   "source": {
+    "kind": "speech",
+    "ref": "12:04-12:13"
+   },
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "tone": "calm",
+   "text": {
+    "lines": [
+     "lines of code from AI, instead of 100"
+    ]
+   },
+   "hide_subtitles": false
+  },
+  {
+   "id": "c02",
+   "type": "quote",
+   "mode": "overlay",
+   "start": 21.197,
+   "dur": 4.6,
+   "box": [
+    60,
+    240,
+    900,
+    300
+   ],
+   "source": {
+    "kind": "speech",
+    "ref": "11:21-11:25"
+   },
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "tone": "calm",
+   "text": {
+    "lines": [
+     "Your QA team can't handle",
+     "all of that stuff"
+    ],
+    "accent": "can't handle",
+    "label": "IEVGEN ZADOROZHNYI"
+   },
+   "hide_subtitles": true,
+   "risk": true
+  }
+ ],
+ "sceneTone": "calm",
+ "outro": {
+  "text": "Where does your delivery stall?",
+  "from": 36.07
+ }
+}

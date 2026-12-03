@@ -11,7 +11,7 @@
  "ranges": [
   {
    "source": "main",
-   "start": 5.133,
+   "start": 5.033,
    "end": 10.333,
    "speed": 1.1,
    "beat": ""
@@ -19,6 +19,13 @@
   {
    "source": "main",
    "start": 10.533,
+   "end": 26.833,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "source": "main",
+   "start": 26.867,
    "end": 35.5,
    "speed": 1.1,
    "beat": ""
@@ -29,14 +36,7 @@
    "end": 42.733,
    "speed": 1.1,
    "beat": ""
-  },
-  {
-   "source": "main",
-   "start": 54.167,
-   "end": 68.467,
-   "speed": 1.1,
-   "beat": ""
   }
  ],
- "total_duration_s": 46.8
+ "total_duration_s": 33.867
 }

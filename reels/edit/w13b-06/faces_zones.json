@@ -6,10 +6,10 @@
  ],
  "margin": 60,
  "frame": [
-  25,
-  600,
-  1030,
-  900
+  0,
+  560,
+  1080,
+  960
  ],
  "segments": [
   {
@@ -17,15 +17,15 @@
    "start": 0.0,
    "end": 4.582,
    "face": [
-    338,
-    747,
-    419,
-    568
+    325,
+    717,
+    446,
+    605
    ],
    "ceiling": null,
    "chest": null,
-   "left": 253,
-   "right": 143,
+   "left": 265,
+   "right": 129,
    "sub_ok": false,
    "cut_top": false
   },
@@ -34,18 +34,18 @@
    "start": 4.582,
    "end": 7.691,
    "face": [
-    338,
-    809,
-    362,
-    509
+    325,
+    783,
+    385,
+    542
    ],
    "ceiling": [
-    600,
-    749
+    560,
+    723
    ],
    "chest": null,
-   "left": 253,
-   "right": 200,
+   "left": 265,
+   "right": 190,
    "sub_ok": false,
    "cut_top": false
   },
@@ -54,18 +54,18 @@
    "start": 7.691,
    "end": 11.927,
    "face": [
-    311,
-    810,
-    391,
-    507
+    296,
+    784,
+    417,
+    540
    ],
    "ceiling": [
-    600,
-    750
+    560,
+    724
    ],
    "chest": null,
-   "left": 226,
-   "right": 198,
+   "left": 236,
+   "right": 187,
    "sub_ok": false,
    "cut_top": false
   },
@@ -74,18 +74,18 @@
    "start": 11.927,
    "end": 17.127,
    "face": [
-    324,
-    809,
-    370,
-    513
+    310,
+    783,
+    394,
+    547
    ],
    "ceiling": [
-    600,
-    749
+    560,
+    723
    ],
    "chest": null,
-   "left": 239,
-   "right": 206,
+   "left": 250,
+   "right": 196,
    "sub_ok": false,
    "cut_top": false
   },
@@ -94,18 +94,18 @@
    "start": 17.127,
    "end": 21.636,
    "face": [
-    313,
-    809,
-    381,
-    533
+    298,
+    783,
+    406,
+    568
    ],
    "ceiling": [
-    600,
-    749
+    560,
+    723
    ],
    "chest": null,
-   "left": 228,
-   "right": 206,
+   "left": 238,
+   "right": 196,
    "sub_ok": false,
    "cut_top": false
   },
@@ -114,18 +114,18 @@
    "start": 21.636,
    "end": 27.055,
    "face": [
-    305,
-    807,
-    397,
-    509
+    289,
+    781,
+    423,
+    542
    ],
    "ceiling": [
-    600,
-    747
+    560,
+    721
    ],
    "chest": null,
-   "left": 220,
-   "right": 198,
+   "left": 229,
+   "right": 188,
    "sub_ok": false,
    "cut_top": false
   },
@@ -134,18 +134,18 @@
    "start": 27.055,
    "end": 31.5,
    "face": [
-    304,
-    807,
-    396,
-    509
+    288,
+    781,
+    422,
+    543
    ],
    "ceiling": [
-    600,
-    747
+    560,
+    721
    ],
    "chest": null,
-   "left": 219,
-   "right": 200,
+   "left": 228,
+   "right": 190,
    "sub_ok": false,
    "cut_top": false
   }

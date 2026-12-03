@@ -10,7 +10,7 @@
  },
  "ranges": [
   {
-   "start": 4.6,
+   "start": 12.667,
    "end": 14.2
   },
   {
@@ -36,5 +36,12 @@
  ],
  "look": {
   "correct": "colorchannelmixer=rr=1.04:bb=0.96"
- }
+ },
+ "fix_at": [
+  {
+   "text": "you.",
+   "at": 12.6,
+   "to": ""
+  }
+ ]
 }

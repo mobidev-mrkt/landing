@@ -1,14 +1,14 @@
 {
  "schema": 1,
  "id": "w13b-09",
- "created": "2026-11-20T10:39",
- "duration": 23.633,
+ "created": "2026-12-03T11:09",
+ "duration": 23.233,
  "segments": [
   {
    "id": "s01",
    "start": 0.0,
-   "end": 4.903,
-   "text": "the software development lifecycle, it includes five steps.",
+   "end": 1.976,
+   "text": "And AI",
    "cut_segs": [
     0
    ],
@@ -16,71 +16,89 @@
    "camera": "",
    "graphics": "",
    "hints": [
-    "a 16.2 s segment without a cut: room for a change of picture",
+    "a 7.1 s segment without a cut: room for a change of picture",
+    "hook: the first 1.5 s decide whether people keep watching"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 1.976,
+   "end": 7.1,
+   "text": "SDLC means that we're going to integrate AI practices in all of those five stages.",
+   "cut_segs": [
+    0
+   ],
+   "main": "main shot",
+   "camera": "",
+   "graphics": "",
+   "hints": [
+    "a 7.1 s segment without a cut: room for a change of picture",
     "a number -> a card works better than B-roll",
-    "hook: the first 1.5 s decide whether people keep watching",
+    "scene:stat - a number in the speech -> a stat scene (a source is required)"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 7.1,
+   "end": 12.003,
+   "text": "the software development lifecycle, it includes five steps.",
+   "cut_segs": [
+    1
+   ],
+   "main": "main shot",
+   "camera": "",
+   "graphics": "",
+   "hints": [
+    "a segment join at the start: B-roll will hide the cut",
+    "a 16.1 s segment without a cut: room for a change of picture",
+    "a number -> a card works better than B-roll",
     "scene:stat - a number in the speech -> a stat scene (a source is required)",
     "scene:word - a long segment with an abstraction -> a word scene (a weak hint)"
    ],
    "notes": ""
   },
   {
-   "id": "s02",
-   "start": 4.903,
-   "end": 9.63,
+   "id": "s04",
+   "start": 12.003,
+   "end": 16.73,
    "text": "First of all, it's business analyzing, writing specs, designing wireframings,",
    "cut_segs": [
-    0
+    1
    ],
    "main": "main shot",
    "camera": "",
    "graphics": "",
    "hints": [
-    "a 16.2 s segment without a cut: room for a change of picture",
+    "a 16.1 s segment without a cut: room for a change of picture",
     "scene:list - an enumeration -> a list scene (items on their own words)",
     "scene:word - a long segment with an abstraction -> a word scene (a weak hint)"
    ],
    "notes": ""
   },
   {
-   "id": "s03",
-   "start": 9.63,
-   "end": 14.63,
+   "id": "s05",
+   "start": 16.73,
+   "end": 21.73,
    "text": "and we have architect design phase, then developer codes, tests,",
    "cut_segs": [
-    0
-   ],
-   "main": "main shot",
-   "camera": "",
-   "graphics": "",
-   "hints": [
-    "a 16.2 s segment without a cut: room for a change of picture"
-   ],
-   "notes": ""
-  },
-  {
-   "id": "s04",
-   "start": 14.63,
-   "end": 18.509,
-   "text": "and develops, deploys, release. And AI",
-   "cut_segs": [
-    0,
     1
    ],
    "main": "main shot",
    "camera": "",
    "graphics": "",
    "hints": [
-    "a 16.2 s segment without a cut: room for a change of picture",
-    "scene:list - an enumeration -> a list scene (items on their own words)"
+    "a 16.1 s segment without a cut: room for a change of picture",
+    "ending/CTA: no memes here"
    ],
    "notes": ""
   },
   {
-   "id": "s05",
-   "start": 18.509,
-   "end": 23.633,
-   "text": "SDLC means that we're going to integrate AI practices in all of those five stages.",
+   "id": "s06",
+   "start": 21.73,
+   "end": 23.233,
+   "text": "and develops, deploys, release.",
    "cut_segs": [
     1
    ],
@@ -88,10 +106,9 @@
    "camera": "",
    "graphics": "",
    "hints": [
-    "a 7.4 s segment without a cut: room for a change of picture",
-    "a number -> a card works better than B-roll",
+    "a 16.1 s segment without a cut: room for a change of picture",
     "ending/CTA: no memes here",
-    "scene:stat - a number in the speech -> a stat scene (a source is required)"
+    "scene:list - an enumeration -> a list scene (items on their own words)"
    ],
    "notes": ""
   }
@@ -103,10 +120,10 @@
    "type": "list",
    "mode": "overlay",
    "variant": null,
-   "segment": "s02",
-   "start": 6.121,
-   "dur": 11.8,
-   "at": "word:analyzing#1",
+   "segment": "s04",
+   "start": 12.894,
+   "dur": 7.3,
+   "at": "word:business#1",
    "offset": -0.4,
    "tone": null,
    "text": {
@@ -118,29 +135,19 @@
    },
    "items": [
     {
-     "text": "Business analysis and specs",
-     "at": "word:analyzing#1",
-     "t": 6.521
+     "text": "Analysis and specs",
+     "at": "word:business#1",
+     "t": 13.294
     },
     {
      "text": "Design",
      "at": "word:designing#1",
-     "t": 8.485
+     "t": 15.585
     },
     {
      "text": "Architecture",
      "at": "word:architect#1",
-     "t": 10.539
-    },
-    {
-     "text": "Code and tests",
-     "at": "word:codes#1",
-     "t": 12.758
-    },
-    {
-     "text": "Deploy and release",
-     "at": "word:deploys#1",
-     "t": 15.03
+     "t": 17.639
     }
    ],
    "value": null,
@@ -150,14 +157,14 @@
     60,
     240,
     900,
-    340
+    300
    ],
    "side": null,
    "source": {
     "kind": "speech",
     "ref": "07:05-07:19"
    },
-   "what": "the five stages",
+   "what": "the stages",
    "why": "the definition as a checklist",
    "transition_in": "fade",
    "transition_out": "fade",
@@ -168,7 +175,7 @@
   }
  ],
  "keep_clear": [],
- "captions_id": "c86b7d69e20e",
+ "captions_id": "ea34b0d68e5f",
  "brand": "mobidev",
  "settings": {
   "brand": "mobidev",
@@ -207,10 +214,10 @@
   "format": "framed",
   "speaker": "IEVGEN ZADOROZHNYI",
   "window": [
-   25,
-   600,
-   1030,
-   900
+   0,
+   560,
+   1080,
+   960
   ],
   "brand_tone": {
    "label": "Expert, calm",
@@ -309,6 +316,6 @@
   "coverage_max": 0.22,
   "min_gap_s": 3.5,
   "broll_max": 3,
-  "coverage_max_s": 5.2
+  "coverage_max_s": 5.11
  }
 }

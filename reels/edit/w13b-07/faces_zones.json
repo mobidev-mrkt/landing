@@ -6,131 +6,134 @@
  ],
  "margin": 60,
  "frame": [
-  25,
-  600,
-  1030,
-  900
+  0,
+  560,
+  1080,
+  960
  ],
  "segments": [
   {
    "id": "s01",
    "start": 0.0,
-   "end": 2.882,
+   "end": 3.139,
    "face": [
-    357,
-    783,
-    365,
-    454
+    375,
+    715,
+    347,
+    542
    ],
-   "ceiling": [
-    600,
-    723
-   ],
+   "ceiling": null,
    "chest": null,
-   "left": 272,
+   "left": 315,
    "right": 178,
    "sub_ok": false,
    "cut_top": false
   },
   {
    "id": "s02",
-   "start": 2.882,
-   "end": 7.958,
+   "start": 3.139,
+   "end": 5.448,
    "face": [
-    393,
-    760,
-    317,
-    446
+    370,
+    717,
+    367,
+    534
    ],
    "ceiling": null,
    "chest": null,
-   "left": 308,
-   "right": 190,
-   "sub_ok": true,
+   "left": 310,
+   "right": 163,
+   "sub_ok": false,
    "cut_top": false
   },
   {
    "id": "s03",
-   "start": 7.958,
-   "end": 10.539,
+   "start": 5.448,
+   "end": 7.582,
    "face": [
-    406,
-    758,
-    439,
-    461
+    381,
+    747,
+    361,
+    500
    ],
-   "ceiling": null,
+   "ceiling": [
+    560,
+    687
+   ],
    "chest": null,
    "left": 321,
-   "right": 55,
-   "sub_ok": true,
+   "right": 158,
+   "sub_ok": false,
    "cut_top": false
   },
   {
    "id": "s04",
-   "start": 10.539,
-   "end": 16.03,
+   "start": 7.582,
+   "end": 12.658,
    "face": [
-    319,
-    701,
-    402,
-    549
+    385,
+    731,
+    344,
+    479
    ],
    "ceiling": null,
    "chest": null,
-   "left": 234,
-   "right": 179,
-   "sub_ok": false,
+   "left": 325,
+   "right": 171,
+   "sub_ok": true,
    "cut_top": false
   },
   {
    "id": "s05",
-   "start": 16.03,
-   "end": 18.939,
+   "start": 12.658,
+   "end": 15.239,
    "face": [
-    385,
-    748,
-    330,
-    503
+    402,
+    724,
+    465,
+    490
    ],
    "ceiling": null,
    "chest": null,
-   "left": 300,
-   "right": 185,
-   "sub_ok": false,
+   "left": 342,
+   "right": 33,
+   "sub_ok": true,
    "cut_top": false
   },
   {
    "id": "s06",
-   "start": 18.939,
-   "end": 21.248,
+   "start": 15.239,
+   "end": 20.079,
    "face": [
-    379,
-    747,
-    340,
-    506
+    308,
+    686,
+    427,
+    572
    ],
    "ceiling": null,
    "chest": null,
-   "left": 294,
-   "right": 181,
+   "left": 248,
+   "right": 165,
    "sub_ok": false,
    "cut_top": false
   },
   {
    "id": "s07",
-   "start": 21.248,
-   "end": 23.133,
+   "start": 20.079,
+   "end": 22.633,
    "face": [
-    391,
-    773,
-    336,
-    469
+    344,
+    756,
+    389,
+    484
    ],
-   "ceiling": null,
+   "ceiling": [
+    560,
+    696
+   ],
    "chest": null,
-   "left": 306,
-   "right": 173,
+   "left": 284,
+   "right": 167,
    "sub_ok": false,
    "cut_top": false
   }

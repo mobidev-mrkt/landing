@@ -11,35 +11,7 @@
  "ranges": [
   {
    "source": "main",
-   "start": 5.333,
-   "end": 11.1,
-   "speed": 1.1,
-   "beat": ""
-  },
-  {
-   "source": "main",
-   "start": 11.433,
-   "end": 13.367,
-   "speed": 1.1,
-   "beat": ""
-  },
-  {
-   "source": "main",
-   "start": 14.167,
-   "end": 23.6,
-   "speed": 1.1,
-   "beat": ""
-  },
-  {
-   "source": "main",
-   "start": 23.767,
-   "end": 42.533,
-   "speed": 1.1,
-   "beat": ""
-  },
-  {
-   "source": "main",
-   "start": 42.867,
+   "start": 52.933,
    "end": 62.4,
    "speed": 1.1,
    "beat": ""
@@ -57,7 +29,28 @@
    "end": 67.467,
    "speed": 1.1,
    "beat": ""
+  },
+  {
+   "source": "main",
+   "start": 5.333,
+   "end": 11.1,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "source": "main",
+   "start": 11.433,
+   "end": 13.367,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "source": "main",
+   "start": 14.167,
+   "end": 23.5,
+   "speed": 1.1,
+   "beat": ""
   }
  ],
- "total_duration_s": 54.567
+ "total_duration_s": 28.267
 }

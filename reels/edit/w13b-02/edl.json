@@ -11,7 +11,7 @@
  "ranges": [
   {
    "source": "main",
-   "start": 4.6,
+   "start": 12.667,
    "end": 14.2,
    "speed": 1.1,
    "beat": ""
@@ -52,5 +52,5 @@
    "beat": ""
   }
  ],
- "total_duration_s": 49.2
+ "total_duration_s": 41.867
 }

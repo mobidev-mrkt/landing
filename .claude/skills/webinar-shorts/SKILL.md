@@ -1,14 +1,15 @@
 ---
 name: webinar-shorts
-description: Turn a MobiDev webinar recording (a Google Drive link to a Zoom recording) into 10 vertical YouTube Shorts, 20–60 s each, in the MobiDev brand, with a CTA end card, titles, descriptions and Google Drive folders. Use when someone sends a webinar video link and asks for Shorts, Reels, clips or "нарізку" from it, or says "зроби шортси з вебінару", "ось новий вебінар". Builds on the it-reelsmaker plugin; this skill fixes the decisions that worked on Webinar 13 so the next webinars go the same way.
+description: Turn a MobiDev webinar recording (a Google Drive link to a Zoom recording) into 10 vertical YouTube Shorts, 25–45 s each, in the MobiDev brand (Brand Book 2026), built for reach: strongest line first, a closing question to the viewer, and descriptions that send viewers to the 5–8 min cut on the same topic (Related video, pinned comment), plus Google Drive folders. Use when someone sends a webinar video link and asks for Shorts, Reels, clips or "нарізку" from it, or says "зроби шортси з вебінару", "ось новий вебінар". Builds on the it-reelsmaker plugin; this skill fixes the decisions that worked on Webinar 13 so the next webinars go the same way.
 ---
 
 # Webinar → 10 YouTube Shorts (MobiDev)
 
 The method from Webinar 13 (Oct 2026): 10 Shorts in ~2.5 h of work. The **it-reelsmaker** plugin does the editing;
 this skill pins every choice that was already made, so don't ask about them again: brand `mobidev`, style "Brand",
-subtitles "Accent", English, MobiDev Brand Book 2026, "framed" layout, natural pacing ×1.1, designed scenes only (no B-roll, memes, music),
-logo only on the end card, voice only (music is picked in YouTube), 5 + 5 CTAs.
+subtitles "Accent", English, MobiDev Brand Book 2026, the video as an edge-to-edge band (no Zoom window), natural
+pacing ×1.1, designed scenes only (no B-roll, memes, music), no logo and no end card (the Short ends on a question to
+the viewer), voice only (music is picked in YouTube), the Shorts memo below.
 
 Talk to the person in their language (Ukrainian so far). Load the it-reelsmaker skill too (`Skill: it-reelsmaker:it-reelsmaker`)
 for its rules (quality rules, reading-time floor, facts only from the speech); this file overrides its questions.
@@ -20,6 +21,25 @@ From the request take: the video link, the CTA split (default: 5 × `transition`
 2. **Hooks and scene texts** for all 10 (step 7). A cut plan is shown together with the moments' approval only if
    something unusual came up (retakes, cut-out words).
 Then render without further questions and deliver.
+
+## Shorts memo: strategy and optimization (always)
+Source: the team's memo "Shorts з вебінару: стратегія та оптимізація"
+(https://docs.google.com/document/d/1fY0X3eZGtCrJ9rKemYouRN7t7vb1TUFoNREDMdZQRvc). What it fixes:
+- **Role in the funnel.** Shorts do not bring leads: they bring reach and a click to the **5–8 min cut** on the same
+  topic. The cut converts (checklist / Book a Call link with UTM in the cut's description and pinned comment). This
+  skill makes only the Shorts; the cuts are made elsewhere. Each Short is tied to a cut topic in the descriptions doc.
+- **Per Short:** a hook in the first 1–2 s (a claim, a number or a pain; no "hi", no logo); the hook text on screen from
+  frame 0; one thought, **25–45 s**, pauses and intros cut; **the strongest line first, context after** (re-order the
+  ranges in `cut.json`, do not just trim the fragment); big burned-in subtitles with the key word highlighted; a change
+  on screen every 2–4 s (subtitle words, scenes); the end **loops back or asks the viewer a question** (no CTA card).
+- **Publishing (descriptions doc):** title with the key phrase + 1–3 hashtags; Related video → the 5–8 min cut on the
+  same topic (not the full webinar); pinned comment "Full breakdown + checklist — in the video above ↑"; links in
+  Shorts descriptions are not clickable; 2–4 Shorts per cut, the cut goes live before its Shorts; 3–5 Shorts a week,
+  not all in one day; duplicate on LinkedIn as native video with the link in the first comment.
+- **Analytics (YouTube Studio → Shorts):** "Viewed vs swiped away" below ~60–70 % → change the first line;
+  "Average % viewed" below ~70–80 % → too long or sags in the middle; compare Shorts with each other; A/B two versions
+  with different first sentences. The ranking signals in order: viewed vs swiped, retention, loops, shares/comments,
+  subscriptions after viewing, topic (title, hashtags, what is said).
 
 ## Brand: MobiDev Brand Book 2026 (always)
 Visual rules come from the **Brand Book 2026** (Figma `SJjHqsMSy2khoMtSWXHMDF`). When the `mobidev-brand-guidelines`
@@ -63,10 +83,12 @@ Commit and push to the session's branch; if `reels/` is missing on it, take it f
 x 192–1728, y 183–1046 with the name plate bottom-left from y ≈ 895. If the frames differ, measure a full-size frame
 and pass `CROP=w:h:x:y` (above the name plate) to `make_clips.sh`.
 
-**3. Pick 10 moments** (read the whole transcript): a self-contained thought, story or number, 30–70 s of raw speech
-→ 25–55 s after the cut. Prefer stories with a payoff (a client case, a failure, a paradox), lists ("three questions",
-"four steps") and numbers; skip the host's lines, intros, Q&A logistics, the slides at the end. Split the CTA by topic:
-process / AI SDLC adoption → `transition` (Book a Call, the AI SDLC service page); legacy / modernization → `checklist`. Mix the speakers.
+**3. Pick 10 moments** (read the whole transcript): one self-contained thought, story or number, 30–55 s of raw speech
+→ **25–45 s** after the cut (Shorts memo). Prefer stories with a payoff (a client case, a failure, a paradox), lists ("three questions",
+"four steps") and numbers; skip the host's lines, intros, Q&A logistics, the slides at the end. Split by topic (it decides
+which 5–8 min cut the Short points to and which page the cut sells): process / AI SDLC adoption → `transition`
+(Book a Call, the AI SDLC service page); legacy / modernization → `checklist`. Moments from the Q&A part where the
+screen shows a slide and the speaker is only a thumbnail are unusable: check frames before proposing them. Mix the speakers.
 Show a table: # · webinar timecode · speaker · hook line · CTA, plus 2–3 reserves. **Wait for "yes".**
 
 **4. Clips and transcripts.** Write `edit/w14-clips.tsv` (`id<TAB>start<TAB>end<TAB>SPEAKER NAME`, source seconds with
@@ -75,7 +97,8 @@ plus a #222222 strip below (subtitles live there; without it the chin sits at th
 room for subtitles). Transcripts: medium, ~0.6× real time.
 
 **5. Cut lists.** Read each transcript (`python3 $W/words.py src w14-01`, words in a range: `… src w14-01 12-15`) and
-choose spans by meaning: whole sentences, drop the host, false starts, "you know it's like with this thing",
+choose spans by meaning, **strongest line first**: the ranges in `edit/w14-spans.tsv` are in output order, so put the
+claim, number or pain at the start and the context after it (Shorts memo). Whole sentences, drop the host, false starts, "you know it's like with this thing",
 unclear phrases. **Span edges go in the middle of the pauses**, never at Whisper's word start/end (they fall inside
 the sound). Re-transcribe doubtful spots without context: `python3 $S/transcribe.py snip edit/<id> source/<id>.mp4
 --from A --to B` (≤ 5 s): it finds "um" at an edge and self-corrections ("depends, um, depended": no pause → keep
@@ -87,26 +110,29 @@ Fix recognition errors in `cut.json → fix` (every occurrence) or `fix_at` (`at
 (Serhii, Ievgen, MobiDev), "QA" heard as "key", "spec" as "space", "SDLC" as "DLC"/"AIS DLC", "repo" as "wrapper".
 Then `cut.py edit/<id>` again (build_cuts keeps your fixes).
 
-**6. Layout and faces:** `bash $W/setup_videos.sh w14` (framed window `[25,600,1030,900]`, no label, Brand/Accent,
-calm). It prints spans without room for subtitles: should be 0.
+**6. Layout and faces:** `bash $W/setup_videos.sh w14` (the video as a full-width band `[0,560,1080,960]` with square
+corners — `render.sh` sets them — no label, Brand/Accent, calm). It prints spans without room for subtitles: should be 0.
 
-**7. Hooks and scenes.** Hooks in `edit/w14-hooks.tsv` (`id<TAB>hook<TAB>cta key`): ≤ 28 characters so it breaks into
-2 lines of ≤ 14 (longer → 4 lines over the face); a fact or a question from the clip, no hype. Scenes: copy
+**7. Hooks and scenes.** Hooks in `edit/w14-hooks.tsv` (`id<TAB>hook<TAB>cta key<TAB>closing question`): the hook ≤ 28 characters so it breaks into
+2 lines of ≤ 14 (longer → 4 lines over the face); a fact or a question from the clip, no hype. The closing question (≤ 32 characters, to the viewer, about their own
+team: "Where does your delivery stall?") replaces the end card for the last 2.6 s and invites comments. Scenes: copy
 `scenes.template.sh` to `edit/w14-scenes.sh`, 1–2 per video (quote, list, stat), anchored on spoken words
-(`python3 $W/words.py out w14-01`), all `--mode overlay --box 60,240,900,340` (the field above the window). Run it,
-then `python3 $S/visual_plan.py validate edit/<id> --card` until 0 errors: fix reading-time errors by starting the
+(`python3 $W/words.py out w14-01`), all `--mode overlay --box 60,240,900,300` (the field above the video). Scenes start after the hook's first 2.4 s
+and end before the closing question (duration − 2.6 s). Run it,
+then `python3 $S/visual_plan.py validate edit/<id>` (no `--card`: there is no end card) until 0 errors: fix reading-time errors by starting the
 scene earlier or making it longer; a quote must be a verbatim run of the transcript; if a scene must outlast the
-cut's end, extend the last range by 0.1–0.3 s of silence. Show all hooks and scene texts plus the two CTA lines in
-one table. **Wait for "yes".**
+cut's end, extend the last range by 0.1–0.3 s of silence. Show all hooks, scene texts and closing questions in one table. **Wait for "yes".**
 
 **8. Render all:** `bash $W/render.sh w14` in the background (~1.5–2 min per video). Each line ends with LUFS, peak and
 the face audit. "Face in the subtitle band" while the speaker leans forward is expected here: the text sits on the dark
 strip below the picture; confirm on a frame (`ffmpeg -ss T -i <mp4> -frames:v 1 …`) instead of re-rendering.
 Then contact sheets (8 frames per video, `fps=8/<dur>,scale=135:240,tile=8x1`) and look at them: hook in 2 lines,
-lists readable, end card. Send the MP4s with SendUserFile (two batches: transition, checklist).
+lists readable, closing question. Send the MP4s with SendUserFile (two batches: transition, checklist).
 
-**9. Descriptions and Drive.** Per video: title (≤ 70 chars + `#Shorts`), 1–3 sentences in the brand voice with the
-speaker's name and role, the CTA line with `[LINK]`, 3–4 hashtags; claims only from the speech; no emoji (Drive's
+**9. Descriptions and Drive.** Per video: title with the key phrase (≤ 70 chars), 1–3 sentences in the brand voice with
+the speaker's name and role, 1–3 hashtags (`#Shorts` counts), **Related video** = the 5–8 min cut on the same topic
+(its title or `[CUT: topic]` until it exists), the **pinned comment** "Full breakdown + checklist — in the video above ↑",
+and the target page of that cut (checklist or https://mobidev.biz/services/ai-sdlc-transition) for whoever posts it; claims only from the speech; no emoji (Drive's
 markdown import breaks them; use "→"). Save `edit/w14-descriptions.md`. On Google Drive: a folder
 "MobiDev Webinar <N> — YouTube Shorts" with two subfolders, "AI SDLC — Book a Call" and
 "Checklist — AI-Driven Modernization Readiness", each with a Google Doc of its descriptions (`create_file`,
