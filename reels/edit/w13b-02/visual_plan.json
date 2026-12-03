@@ -294,7 +294,34 @@
    "fallback": "main footage"
   }
  ],
- "keep_clear": [],
+ "keep_clear": [
+  {
+   "start": 10.07,
+   "end": 14.17,
+   "box": [
+    60,
+    240,
+    900,
+    300
+   ],
+   "what": "scene c01 quote (overlay)",
+   "scene": "c01",
+   "mode": "overlay"
+  },
+  {
+   "start": 18.333,
+   "end": 35.333,
+   "box": [
+    60,
+    240,
+    900,
+    300
+   ],
+   "what": "scene c02 list (overlay)",
+   "scene": "c02",
+   "mode": "overlay"
+  }
+ ],
  "captions_id": "dbdb9d0e773c",
  "brand": "mobidev",
  "settings": {
@@ -437,5 +464,9 @@
   "min_gap_s": 3.5,
   "broll_max": 5,
   "coverage_max_s": 9.21
- }
+ },
+ "subtitles_band": [
+  1332,
+  1500
+ ]
 }
