@@ -1,8 +1,10 @@
 <!--
   templateType: page
   isAvailableForNewContent: true
-  label: AI Summit NY – Book a meeting
+  label: Book a meeting (calendar only)
 -->
+{% text "meeting_link" label="HubSpot meeting link", value="https://meetings.hubspot.com/anna-karnaukh/ny", export_to_template_context=True %}
+{% set meeting_link = widget_data.meeting_link.value or "https://meetings.hubspot.com/anna-karnaukh/ny" %}
 <!doctype html>
 <html lang="en">
 <head>
@@ -19,7 +21,7 @@
 </head>
 <body>
   <div class="cal">
-    <div class="meetings-iframe-container" data-src="https://meetings.hubspot.com/anna-karnaukh/ny?embed=true&utm_source=ai-summit-landing&utm_medium=landing&utm_campaign=ai-summit-ny-2026&utm_content=calendar-embed"></div>
+    <div class="meetings-iframe-container" data-src="{{ meeting_link|trim }}{{ '&' if '?' in meeting_link else '?' }}embed=true"></div>
   </div>
   <script type="text/javascript" src="https://static.hsappstatic.net/MeetingsEmbed/ex/MeetingsEmbedCode.js"></script>
   {{ standard_footer_includes }}
