@@ -12,8 +12,11 @@
   "text_on_accent": "#222222",
   "extra": {
    "white": "#FFFFFF",
-   "gradient_from": "#2EB0F1",
-   "gradient_to": "#12B292"
+   "card": "#262626",
+   "card_border": "#4AD57B",
+   "risk": "#DE7356",
+   "backdrop": "brands/mobidev/backdrop-video-1080x1920.jpg",
+   "backdrop_cta": "brands/mobidev/backdrop-cta-1080x1920.jpg"
   }
  },
  "fonts": {
@@ -52,7 +55,7 @@
  },
  "logos": {
   "on_light": "assets/mobidev-logo.png",
-  "on_dark": "assets/mobidev-logo.png"
+  "on_dark": "assets/mobidev-logo-white.svg"
  },
  "lut": null,
  "tagline": "",
@@ -83,11 +86,13 @@
  "music_policy": "do not burn in without a commercial license; pick the track in the app when publishing",
  "memes_policy": "strict",
  "inserts": {},
- "brandbook": [],
+ "brandbook": [
+  "MobiDev Brand Book 2026 (Figma SJjHqsMSy2khoMtSWXHMDF), via the mobidev-brand-guidelines skill"
+ ],
  "fonts_found": null,
  "examples": [],
  "derived": [],
  "created": "2026-10-30",
- "updated": "2026-10-30",
+ "updated": "2026-12-03",
  "last_used": "2026-11-20"
 }

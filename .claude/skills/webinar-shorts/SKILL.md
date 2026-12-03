@@ -7,7 +7,7 @@ description: Turn a MobiDev webinar recording (a Google Drive link to a Zoom rec
 
 The method from Webinar 13 (Oct 2026): 10 Shorts in ~2.5 h of work. The **it-reelsmaker** plugin does the editing;
 this skill pins every choice that was already made, so don't ask about them again: brand `mobidev`, style "Brand",
-subtitles "Accent", English, "framed" layout, natural pacing ×1.1, designed scenes only (no B-roll, memes, music),
+subtitles "Accent", English, MobiDev Brand Book 2026, "framed" layout, natural pacing ×1.1, designed scenes only (no B-roll, memes, music),
 logo only on the end card, voice only (music is picked in YouTube), 5 + 5 CTAs.
 
 Talk to the person in their language (Ukrainian so far). Load the it-reelsmaker skill too (`Skill: it-reelsmaker:it-reelsmaker`)
@@ -20,6 +20,24 @@ From the request take: the video link, the CTA split (default: 5 × `transition`
 2. **Hooks and scene texts** for all 10 (step 7). A cut plan is shown together with the moments' approval only if
    something unusual came up (retakes, cut-out words).
 Then render without further questions and deliver.
+
+## Brand: MobiDev Brand Book 2026 (always)
+Visual rules come from the **Brand Book 2026** (Figma `SJjHqsMSy2khoMtSWXHMDF`). When the `mobidev-brand-guidelines`
+skill is available, load it before choosing scene texts and colors; when the book and an older file disagree, the book
+wins. What the book fixes for these Shorts, already wired into the brand profile and the kit overrides:
+- **Four colors only:** Main Black `#222222` (field), Main Green `#4AD57B` (highlights, hook pill, key numbers, card
+  borders, CTA), White (text, logo), Main Red `#DE7356` **only** for a problem, mistake, decline or risk. No old blue,
+  jade or `#F7F7F7` light surfaces.
+- **Background:** `#222222` with the book's green→jade→blue glow (`colors.extra.backdrop`, glow below the window, never
+  behind text); the end card uses `backdrop_cta` (glow at the top, like the book's CTA slide).
+- **Cards:** overlay quotes, stats and list plates are dark (`colors.extra.card`) with a 2 px green border; numbers green.
+- **Risk scenes:** a scene whose text is a problem or risk ("your data will leak", "QA can't handle it") gets
+  `"risk": true` in its `visual_plan.json` entry (set it after `visual_plan.py add`); `render.sh` passes it on and the
+  kit draws it in Main Red with a 10 % red fill. Never red for a CTA, a heading by default or decoration.
+- **Logo:** white (`mobidev-logo-white.svg`) on dark, never recolored, no effects.
+- **Fonts:** Inter (display) + Open Sans (body), as local files. Video sizes are not in the book yet (🟡): keep the kit's.
+New brand assets from the book (backgrounds, logos) live in `reels/brands/mobidev/assets/`; when the book changes, update
+them there, re-export the brand and re-run `setup.sh`.
 
 ## Files and ids
 Webinar id `w<N>` (for example `w14`), video ids `w14-01` … `w14-10`. Everything lives in `reels/`:

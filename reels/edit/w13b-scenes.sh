@@ -56,3 +56,14 @@ add w13b-10 --type list --at "word:preparation#1" --offset -0.3 --dur 6.5 --sour
   --what "Helen's summary list" --why "the five points in one look"
 add w13b-10 --type quote --at "word:AI#1" --offset -0.4 --dur 4.9 --source-ref "43:05-43:10" --lines "AI will bring you happiness." "Yeah, but at a cost." --accent "at a cost" --label "$HEL" \
   --what "the closing line as a quote" --why "the honest ending"
+
+# Brand Book 2026: problem / risk lines are drawn in Main Red (render.sh passes "risk" to the kit)
+(cd "$REELS" && python3 - <<'PY'
+import json
+for id in ["w13b-01", "w13b-04", "w13b-05", "w13b-08"]:
+    p = f"edit/{id}/visual_plan.json"; d = json.load(open(p))
+    for x in d["inserts"]:
+        if x.get("type") == "quote": x["risk"] = True
+    json.dump(d, open(p, "w"), indent=1, ensure_ascii=False)
+PY
+)

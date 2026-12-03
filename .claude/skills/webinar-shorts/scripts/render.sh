@@ -19,7 +19,13 @@ while IFS=$'\t' read -r id hook key <&3; do
   python3 - "$P" <<'PY'
 import json, sys
 p = sys.argv[1]; d = json.load(open(p)); first = min([s["start"] for s in d.get("scenes", [])] or [99])
-d["hook"]["until"] = round(max(2.4, first - 0.1), 2); json.dump(d, open(p, "w"), indent=1, ensure_ascii=False)
+d["hook"]["until"] = round(max(2.4, first - 0.1), 2)
+# Brand Book 2026: scenes marked "risk": true in visual_plan.json (problems, risks, declines) are drawn in Main Red
+plan = json.load(open(p.replace("reelkit-props.json", "visual_plan.json")))
+risky = {x["id"] for x in plan.get("inserts", []) if x.get("risk")}
+for s in d.get("scenes", []):
+    if s.get("id") in risky: s["risk"] = True
+json.dump(d, open(p, "w"), indent=1, ensure_ascii=False)
 PY
   mkdir -p "$R/out"
   (cd "$R" && npx remotion render ReelKit "$O.mp4" --props="$P" --browser-executable="$B" --concurrency=4 > "$O.render.log" 2>&1)

@@ -15,7 +15,10 @@ if [ ! -d "$R/node_modules" ]; then
   [ -d "$R" ] || python3 "$S/kit.py" new "$R"
   (cd "$R" && npm install >/dev/null 2>&1) && echo "remotion: installed"
 fi
-cp remotion-overrides/ReelKit.tsx "$R/src/ReelKit.tsx" && echo "kit override: applied (long CTA wraps)"
+# local kit changes: long CTA wrap, Brand Book 2026 backdrops, dark bordered cards, red risk scenes
+(cd remotion-overrides && find . -type f \( -name '*.tsx' -o -name '*.ts' \) -exec install -D -m 644 {} "$R/src/{}" \;) && echo "kit overrides: applied"
 grep -q '^\.\./reels-remotion\|^reels-remotion/' ../.git/info/exclude 2>/dev/null || echo "reels-remotion/" >> ../.git/info/exclude
 python3 "$S/brand.py" export mobidev --remotion "$R" | tail -1
+# Brand Book 2026 backdrops (colors.extra.backdrop*): brand.py export copies only logos and fonts
+mkdir -p "$R/public/brands/mobidev" && cp brands/mobidev/assets/backdrop-*.jpg "$R/public/brands/mobidev/"
 python3 "$S/doctor.py" --remotion "$R" | tail -3

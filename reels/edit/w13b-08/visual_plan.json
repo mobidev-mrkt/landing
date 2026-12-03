@@ -321,7 +321,8 @@
    "sound": null,
    "hide_subtitles": true,
    "status": "ready",
-   "fallback": "main footage"
+   "fallback": "main footage",
+   "risk": true
   }
  ],
  "keep_clear": [],

@@ -302,6 +302,7 @@ export const EndCard: React.FC<{ p: ReelKitProps; look: Look; fonts: { heading: 
   const c = p.brand.colors;
   return (
     <AbsoluteFill style={{ backgroundColor: c.primary, opacity: bg }}>
+      {c.extra?.backdrop_cta ? <Img src={staticFile(c.extra.backdrop_cta)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} /> : null}
       {logo ? <Img src={staticFile(logo)} style={{ position: "absolute", ...box, objectFit: "contain", opacity: a }} />
         : <div style={{ position: "absolute", top: tag ? 560 : 600, width: "100%", textAlign: "center", fontFamily: fonts.heading, fontWeight: 800, fontSize: 96, color: c.text_on_primary, opacity: a }}>{p.brand.name}</div>}
       {tag ? (
@@ -342,6 +343,8 @@ export const ReelKit: React.FC<ReelKitProps> = (p) => {
   // (brand.looks[style].field), the same surface the scene's text is colored for; without it, primary
   return (
     <AbsoluteFill style={{ backgroundColor: (g ? p.framed?.field : null) ?? look.field ?? p.brand.colors.primary }}>
+      {/* local: MobiDev Brand Book 2026 backdrop (glow below the window, never behind text) */}
+      {p.brand.colors.extra?.backdrop ? <Img src={staticFile(p.brand.colors.extra.backdrop)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} /> : null}
       <Footage p={p} bt={bt} />
       {g ? <FramedLabel p={p} font={fonts.body} /> : null}
       <BrollLayer inserts={p.inserts} brand={p.brand} framed={g ? sceneBox(g) : null} />
