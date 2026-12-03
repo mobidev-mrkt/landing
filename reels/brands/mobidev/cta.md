@@ -13,3 +13,9 @@
 ## discovery (retired 2026-12-03)
 - Main: Free AI SDLC Readiness Discovery
 - Clarifier: Book yours — link in description
+
+## hpe
+- Main: Book a Human Pose Estimation feasibility call
+- Clarifier: Link in description
+- URL: TBD (MobiDev Human Pose Estimation landing page; ask marketing)
+- Note: added 2026-12-03 for Webinar 10 "Safety Pays Off". Button wording from the webinar's Q&A slide ("book a 30-min Human Pose Estimation feasibility call"). With an outro question there is no end card; the key only says where the 5–8 min cut leads.
