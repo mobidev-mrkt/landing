@@ -14,7 +14,7 @@ Talk to the person in their language (Ukrainian so far). Load the it-reelsmaker 
 for its rules (quality rules, reading-time floor, facts only from the speech); this file overrides its questions.
 
 ## What to ask, and only this
-From the request take: the video link, the CTA split (default: 5 × `discovery`, 5 × `checklist` from
+From the request take: the video link, the CTA split (default: 5 × `transition`, 5 × `checklist` from
 `reels/brands/mobidev/cta.md`), anything new. Two stops for approval, both required:
 1. **10 moments** with webinar timecodes, speaker, hook line, CTA (step 3).
 2. **Hooks and scene texts** for all 10 (step 7). A cut plan is shown together with the moments' approval only if
@@ -48,7 +48,7 @@ and pass `CROP=w:h:x:y` (above the name plate) to `make_clips.sh`.
 **3. Pick 10 moments** (read the whole transcript): a self-contained thought, story or number, 30–70 s of raw speech
 → 25–55 s after the cut. Prefer stories with a payoff (a client case, a failure, a paradox), lists ("three questions",
 "four steps") and numbers; skip the host's lines, intros, Q&A logistics, the slides at the end. Split the CTA by topic:
-process / AI SDLC adoption → `discovery`; legacy / modernization → `checklist`. Mix the speakers.
+process / AI SDLC adoption → `transition` (Book a Call, the AI SDLC service page); legacy / modernization → `checklist`. Mix the speakers.
 Show a table: # · webinar timecode · speaker · hook line · CTA, plus 2–3 reserves. **Wait for "yes".**
 
 **4. Clips and transcripts.** Write `edit/w14-clips.tsv` (`id<TAB>start<TAB>end<TAB>SPEAKER NAME`, source seconds with
@@ -85,12 +85,12 @@ one table. **Wait for "yes".**
 the face audit. "Face in the subtitle band" while the speaker leans forward is expected here: the text sits on the dark
 strip below the picture; confirm on a frame (`ffmpeg -ss T -i <mp4> -frames:v 1 …`) instead of re-rendering.
 Then contact sheets (8 frames per video, `fps=8/<dur>,scale=135:240,tile=8x1`) and look at them: hook in 2 lines,
-lists readable, end card. Send the MP4s with SendUserFile (two batches: discovery, checklist).
+lists readable, end card. Send the MP4s with SendUserFile (two batches: transition, checklist).
 
 **9. Descriptions and Drive.** Per video: title (≤ 70 chars + `#Shorts`), 1–3 sentences in the brand voice with the
 speaker's name and role, the CTA line with `[LINK]`, 3–4 hashtags; claims only from the speech; no emoji (Drive's
 markdown import breaks them; use "→"). Save `edit/w14-descriptions.md`. On Google Drive: a folder
-"MobiDev Webinar <N> — YouTube Shorts" with two subfolders, "Offer — Free AI SDLC Readiness Discovery" and
+"MobiDev Webinar <N> — YouTube Shorts" with two subfolders, "AI SDLC — Book a Call" and
 "Checklist — AI-Driven Modernization Readiness", each with a Google Doc of its descriptions (`create_file`,
 `contentMimeType: text/markdown`). **The MP4s cannot go through the Drive connector** (it takes the file inline as
 base64; 8–18 MB per video is too large): say so and give the folder links for a manual drag-and-drop.

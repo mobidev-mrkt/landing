@@ -23,4 +23,4 @@
 - Gradient #2EB0F1 → #12B292 only for highlights (prices, strokes, hover states); not as a background fill.
 - Type: H1 Inter Black, H2 Inter Bold, H3 Open Sans Bold, H4 Open Sans Regular.
 - Default video style: "Brand"; subtitles "Accent".
-- CTAs: "Free AI SDLC Readiness Discovery"; "Download the free AI-Driven Modernization Readiness Checklist".
+- CTAs: "Book a Call with an AI SDLC Expert" → https://mobidev.biz/services/ai-sdlc-transition (replaced the Discovery offer on 2026-12-03); "Download the free AI-Driven Modernization Readiness Checklist".

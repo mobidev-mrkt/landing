@@ -1,6 +1,6 @@
 # YouTube Shorts: titles and descriptions (Webinar 13)
 
-Source: MobiDev fireside chat “AI-Native Speed on a Legacy Codebase”. Replace [LINK] with the real URL before publishing.
+Source: MobiDev fireside chat “AI-Native Speed on a Legacy Codebase”. Replace [LINK] (checklist) with the real URL before publishing. Links in Shorts descriptions are not clickable: also put the URL in the channel links or a pinned comment.
 All claims come from the speakers' words in the video.
 
 ## 01 · Faster devs, slow delivery
@@ -8,7 +8,7 @@ All claims come from the speakers' words in the video.
 
 When the team rolled out AI coding wider, developers got faster, but delivery didn't: teams were redoing work and waiting for specs and QA. Serhii Ivanov, Head of Resource Management at MobiDev, on why AI has to be in every stage of the SDLC, not just in the IDE.
 
-→ Free AI SDLC Readiness Discovery: [LINK]
+→ Book a call with an AI SDLC expert: https://mobidev.biz/services/ai-sdlc-transition
 
 #AISDLC #SoftwareDelivery #AIinDevelopment #Shorts
 
@@ -17,7 +17,7 @@ When the team rolled out AI coding wider, developers got faster, but delivery di
 
 Bragging about the percentage of AI-written code or the number of licenses is a buzzword. A written spec before code generation, context files in the repo and reviewers responsible for them mean a team is actually doing it. Serhii Ivanov, MobiDev.
 
-→ Free AI SDLC Readiness Discovery: [LINK]
+→ Book a call with an AI SDLC expert: https://mobidev.biz/services/ai-sdlc-transition
 
 #AISDLC #AIinDevelopment #EngineeringLeadership #Shorts
 
@@ -26,7 +26,7 @@ Bragging about the percentage of AI-written code or the number of licenses is a 
 
 On one project, developers noticed AI generation got slower. The reason: it was following the specs, writing tests and checking its own work before handing it back. Quality went up first, then real speed followed. Serhii Ivanov, MobiDev.
 
-→ Free AI SDLC Readiness Discovery: [LINK]
+→ Book a call with an AI SDLC expert: https://mobidev.biz/services/ai-sdlc-transition
 
 #AISDLC #SpecDrivenDevelopment #CodeQuality #Shorts
 
@@ -35,7 +35,7 @@ On one project, developers noticed AI generation got slower. The reason: it was 
 
 AI can speed up code writing by 30–40%. But if code review and QA can't keep up, time to market stays the same or gets worse. Ievgen Zadorozhnyi, Product Manager at MobiDev: clean up legacy code first and apply AI to the whole SDLC, not separate stages.
 
-→ Free AI SDLC Readiness Discovery: [LINK]
+→ Book a call with an AI SDLC expert: https://mobidev.biz/services/ai-sdlc-transition
 
 #AISDLC #TimeToMarket #SoftwareDelivery #Shorts
 
@@ -44,7 +44,7 @@ AI can speed up code writing by 30–40%. But if code review and QA can't keep u
 
 It cleans one window, stops, and waits for you to carry it to the next one. Serhii Ivanov on why AI SDLC still takes a lot of manual work today, and why it's worth investing time and resources in setting it up the right way.
 
-→ Free AI SDLC Readiness Discovery: [LINK]
+→ Book a call with an AI SDLC expert: https://mobidev.biz/services/ai-sdlc-transition
 
 #AISDLC #Automation #AIinDevelopment #Shorts
 
