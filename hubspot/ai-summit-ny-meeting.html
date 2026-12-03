@@ -8,142 +8,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page_meta.html_title or "Meet MobiDev at The AI Summit New York" }}</title>
+  <title>{{ page_meta.html_title or "Book a meeting with MobiDev" }}</title>
   <meta name="description" content="{{ page_meta.meta_description }}">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
   {{ standard_header_includes }}
   <style>
-    :root{
-      --black:#222222; --green:#4AD57B; --green-dark:#12B292; --blue:#2EB0F1;
-      --sec-white:#F7F7F7; --white:#FFFFFF; --line:#E4E6E5; --muted:#5A5C5B;
-      --grad:linear-gradient(90deg,#2EB0F1 0%,#4AD57B 100%);
-    }
-    *{box-sizing:border-box}
-    html,body{margin:0;padding:0}
-    body{font-family:"Open Sans",Arial,sans-serif;font-size:16px;line-height:1.6;color:var(--black);background:var(--white);-webkit-font-smoothing:antialiased}
-    h1,h2,h3{font-family:Inter,Arial,sans-serif;margin:0;line-height:1.15;color:var(--black)}
-    a{color:var(--green-dark)}
-    .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-
-    /* header */
-    .top{border-bottom:1px solid var(--line);background:var(--white)}
-    .top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
-    .logo{font-family:Inter,Arial,sans-serif;font-weight:900;font-size:24px;letter-spacing:-.5px;color:var(--black);text-decoration:none}
-    .logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .top-cta{font-family:Inter,Arial,sans-serif;font-weight:700;font-size:15px;color:var(--black);text-decoration:none;padding:10px 20px;border-radius:40px;background:var(--green);transition:background .2s}
-    .top-cta:hover{background:var(--green-dark);color:var(--white)}
-
-    /* hero + calendar */
-    .hero{background:var(--sec-white);padding:64px 0 72px}
-    .hero-grid{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:start}
-    .badge{display:inline-block;font-family:Inter,Arial,sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--white);background:var(--grad);padding:6px 14px;border-radius:40px;margin-bottom:20px}
-    .hero h1{font-weight:900;font-size:clamp(32px,4.4vw,48px);letter-spacing:-1px;margin-bottom:20px}
-    .hero h1 .accent{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .lead{font-size:18px;color:var(--muted);margin:0 0 28px}
-    .steps{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:14px}
-    .steps li{display:flex;gap:14px;align-items:flex-start}
-    .steps b{flex:0 0 32px;height:32px;border-radius:50%;background:var(--white);border:2px solid var(--green);display:flex;align-items:center;justify-content:center;font-family:Inter,Arial,sans-serif;font-size:14px;color:var(--black)}
-    .steps span{padding-top:4px}
-    .note{font-size:14px;color:var(--muted);margin:0}
-    .cal{background:var(--white);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 40px rgba(34,34,34,.08);padding:8px;min-height:680px;overflow:hidden}
-    .cal .meetings-iframe-container{width:100%}
+    html,body{margin:0;padding:0;background:#FFFFFF}
+    .cal{max-width:1000px;margin:0 auto;padding:24px 16px}
     .cal iframe{width:100%!important;border:0}
-    .cal-fallback{text-align:center;padding:24px;font-size:14px;color:var(--muted)}
-
-    /* topics */
-    .topics{padding:80px 0}
-    .topics h2{font-weight:900;font-size:clamp(28px,3.4vw,40px);letter-spacing:-.5px;margin-bottom:12px}
-    .topics .sub{color:var(--muted);margin:0 0 40px;max-width:640px}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-    .card{border:1px solid var(--line);border-radius:16px;padding:28px;background:var(--white)}
-    .card i{display:block;width:40px;height:4px;border-radius:2px;background:var(--grad);margin-bottom:20px}
-    .card h3{font-size:22px;margin-bottom:10px}
-    .card p{margin:0;color:var(--muted)}
-
-    /* final cta */
-    .final{background:var(--black);color:var(--white);padding:72px 0;text-align:center}
-    .final h2{color:var(--white);font-weight:900;font-size:clamp(28px,3.4vw,40px);margin-bottom:16px}
-    .final p{color:#cfd1d0;margin:0 auto 28px;max-width:560px}
-    .btn{display:inline-block;font-family:Inter,Arial,sans-serif;font-weight:700;font-size:16px;color:var(--black);text-decoration:none;padding:16px 32px;border-radius:40px;background:var(--green);transition:background .2s}
-    .btn:hover{background:var(--green-dark);color:var(--white)}
-
-    footer{background:var(--black);border-top:1px solid #3a3a3a;color:#9a9c9b;font-size:14px;padding:24px 0}
-    footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-    footer a{color:#cfd1d0;text-decoration:none}
-    footer a:hover{color:var(--green)}
-
-    @media (max-width:960px){
-      .hero-grid{grid-template-columns:1fr;gap:32px}
-      .cards{grid-template-columns:1fr}
-      .cal{min-height:720px}
-    }
-    @media (max-width:480px){
-      .wrap{padding:0 16px}
-      .hero{padding:40px 0 48px}
-      .top-cta{display:none}
-      .cal{padding:0;border-radius:12px}
-    }
   </style>
 </head>
 <body>
-  <header class="top">
-    <div class="wrap">
-      <a class="logo" href="https://mobidev.biz/" target="_blank" rel="noopener">Mobi<span>Dev</span></a>
-      <a class="top-cta" href="#book">Book a meeting</a>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero" id="book">
-      <div class="wrap hero-grid">
-        <div>
-          <div class="badge">The AI Summit New York</div>
-          <h1>Let's meet in New York and talk about <span class="accent">your AI roadmap</span></h1>
-          <p class="lead">MobiDev will be at The AI Summit New York. Pick a time that works for you, and we'll find each other at the venue.</p>
-          <ol class="steps">
-            <li><b>1</b><span>Choose a free slot in the calendar.</span></li>
-            <li><b>2</b><span>Leave your name, email and what you'd like to discuss.</span></li>
-            <li><b>3</b><span>Get a calendar invite with the meeting details.</span></li>
-          </ol>
-          <p class="note">Can't make it to the summit? Book anyway and we'll set up a call instead.</p>
-        </div>
-        <div class="cal">
-          <div class="meetings-iframe-container" data-src="https://meetings.hubspot.com/anna-karnaukh/ny?embed=true&utm_source=ai-summit-landing&utm_medium=landing&utm_campaign=ai-summit-ny-2026&utm_content=calendar-embed"></div>
-          <noscript><p class="cal-fallback"><a href="https://meetings.hubspot.com/anna-karnaukh/ny?utm_source=ai-summit-landing&utm_medium=landing&utm_campaign=ai-summit-ny-2026&utm_content=calendar-noscript">Open the booking calendar</a></p></noscript>
-        </div>
-      </div>
-    </section>
-
-    <section class="topics">
-      <div class="wrap">
-        <h2>What we can talk about</h2>
-        <p class="sub">Bring a project, a problem, or just a question. A few topics teams usually come to us with:</p>
-        <div class="cards">
-          <div class="card"><i></i><h3>AI in your product</h3><p>Where AI features add real value for your users, and where they only add cost and risk.</p></div>
-          <div class="card"><i></i><h3>From prototype to production</h3><p>How to get a working AI proof of concept stable, secure and ready for real traffic.</p></div>
-          <div class="card"><i></i><h3>Modernizing existing software</h3><p>How to bring AI into a legacy system without rewriting everything from scratch.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="final">
-      <div class="wrap">
-        <h2>Slots at the summit are limited</h2>
-        <p>Pick a time now so we can plan the day around your meeting.</p>
-        <a class="btn" href="#book">Choose a time</a>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      <span>&copy; {{ local_dt|datetimeformat('%Y') }} MobiDev</span>
-      <a href="https://mobidev.biz/" target="_blank" rel="noopener">mobidev.biz</a>
-    </div>
-  </footer>
-
+  <div class="cal">
+    <div class="meetings-iframe-container" data-src="https://meetings.hubspot.com/anna-karnaukh/ny?embed=true&utm_source=ai-summit-landing&utm_medium=landing&utm_campaign=ai-summit-ny-2026&utm_content=calendar-embed"></div>
+  </div>
   <script type="text/javascript" src="https://static.hsappstatic.net/MeetingsEmbed/ex/MeetingsEmbedCode.js"></script>
   {{ standard_footer_includes }}
 </body>
