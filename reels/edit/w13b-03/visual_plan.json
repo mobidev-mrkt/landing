@@ -223,7 +223,21 @@
    "fallback": "main footage"
   }
  ],
- "keep_clear": [],
+ "keep_clear": [
+  {
+   "start": 8.864,
+   "end": 18.464,
+   "box": [
+    60,
+    240,
+    900,
+    300
+   ],
+   "what": "scene c01 list (overlay)",
+   "scene": "c01",
+   "mode": "overlay"
+  }
+ ],
  "captions_id": "c98705bded2a",
  "brand": "mobidev",
  "settings": {
@@ -366,5 +380,9 @@
   "min_gap_s": 3.5,
   "broll_max": 4,
   "coverage_max_s": 6.92
- }
+ },
+ "subtitles_band": [
+  1332,
+  1500
+ ]
 }
