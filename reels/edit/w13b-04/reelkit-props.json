@@ -1,0 +1,843 @@
+{
+ "video": "w13b-04/video.mp4",
+ "captions": {
+  "duration": 32.9,
+  "segments": [
+   {
+    "i": 0,
+    "source": "main",
+    "src_start": 40.033,
+    "src_end": 53.0,
+    "out_start": 0.0,
+    "out_dur": 11.8,
+    "speed": 1.1,
+    "beat": ""
+   },
+   {
+    "i": 1,
+    "source": "main",
+    "src_start": 5.033,
+    "src_end": 6.1,
+    "out_start": 11.8,
+    "out_dur": 0.967,
+    "speed": 1.1,
+    "beat": ""
+   },
+   {
+    "i": 2,
+    "source": "main",
+    "src_start": 6.4,
+    "src_end": 14.467,
+    "out_start": 12.767,
+    "out_dur": 7.333,
+    "speed": 1.1,
+    "beat": ""
+   },
+   {
+    "i": 3,
+    "source": "main",
+    "src_start": 14.733,
+    "src_end": 24.433,
+    "out_start": 20.1,
+    "out_dur": 8.833,
+    "speed": 1.1,
+    "beat": ""
+   },
+   {
+    "i": 4,
+    "source": "main",
+    "src_start": 54.267,
+    "src_end": 58.633,
+    "out_start": 28.933,
+    "out_dur": 3.967,
+    "speed": 1.1,
+    "beat": ""
+   }
+  ],
+  "words": [
+   {
+    "text": "but",
+    "src": 40.22,
+    "start": 0.17,
+    "end": 0.352,
+    "seg": 0
+   },
+   {
+    "text": "like",
+    "src": 40.42,
+    "start": 0.352,
+    "end": 0.642,
+    "seg": 0
+   },
+   {
+    "text": "some",
+    "src": 40.74,
+    "start": 0.642,
+    "end": 0.933,
+    "seg": 0
+   },
+   {
+    "text": "other",
+    "src": 41.06,
+    "start": 0.933,
+    "end": 1.17,
+    "seg": 0
+   },
+   {
+    "text": "vendors,",
+    "src": 41.32,
+    "start": 1.17,
+    "end": 1.57,
+    "seg": 0
+   },
+   {
+    "text": "they",
+    "src": 42.48,
+    "start": 2.224,
+    "end": 2.352,
+    "seg": 0
+   },
+   {
+    "text": "could",
+    "src": 42.62,
+    "start": 2.352,
+    "end": 2.552,
+    "seg": 0
+   },
+   {
+    "text": "use",
+    "src": 42.84,
+    "start": 2.552,
+    "end": 2.879,
+    "seg": 0
+   },
+   {
+    "text": "like",
+    "src": 43.2,
+    "start": 2.879,
+    "end": 3.333,
+    "seg": 0
+   },
+   {
+    "text": "some",
+    "src": 43.7,
+    "start": 3.333,
+    "end": 3.733,
+    "seg": 0
+   },
+   {
+    "text": "cheap",
+    "src": 44.14,
+    "start": 3.733,
+    "end": 4.024,
+    "seg": 0
+   },
+   {
+    "text": "models",
+    "src": 44.46,
+    "start": 4.024,
+    "end": 4.461,
+    "seg": 0
+   },
+   {
+    "text": "or",
+    "src": 44.94,
+    "start": 4.461,
+    "end": 4.77,
+    "seg": 0
+   },
+   {
+    "text": "AI",
+    "src": 45.28,
+    "start": 4.77,
+    "end": 5.024,
+    "seg": 0
+   },
+   {
+    "text": "tools,",
+    "src": 45.56,
+    "start": 5.024,
+    "end": 5.352,
+    "seg": 0
+   },
+   {
+    "text": "which",
+    "src": 47.64,
+    "start": 6.915,
+    "end": 7.297,
+    "seg": 0
+   },
+   {
+    "text": "uses,",
+    "src": 48.06,
+    "start": 7.297,
+    "end": 7.715,
+    "seg": 0
+   },
+   {
+    "text": "you",
+    "src": 48.52,
+    "start": 7.715,
+    "end": 7.97,
+    "seg": 0
+   },
+   {
+    "text": "know,",
+    "src": 48.8,
+    "start": 7.97,
+    "end": 8.152,
+    "seg": 0
+   },
+   {
+    "text": "like",
+    "src": 49.0,
+    "start": 8.152,
+    "end": 8.461,
+    "seg": 0
+   },
+   {
+    "text": "public",
+    "src": 49.34,
+    "start": 8.461,
+    "end": 8.988,
+    "seg": 0
+   },
+   {
+    "text": "models,",
+    "src": 49.92,
+    "start": 8.988,
+    "end": 9.352,
+    "seg": 0
+   },
+   {
+    "text": "they're",
+    "src": 50.5,
+    "start": 9.515,
+    "end": 9.806,
+    "seg": 0
+   },
+   {
+    "text": "cheap,",
+    "src": 50.82,
+    "start": 9.806,
+    "end": 9.933,
+    "seg": 0
+   },
+   {
+    "text": "free,",
+    "src": 51.26,
+    "start": 10.206,
+    "end": 10.388,
+    "seg": 0
+   },
+   {
+    "text": "but",
+    "src": 51.84,
+    "start": 10.733,
+    "end": 10.842,
+    "seg": 0
+   },
+   {
+    "text": "your",
+    "src": 51.96,
+    "start": 10.842,
+    "end": 11.079,
+    "seg": 0
+   },
+   {
+    "text": "data",
+    "src": 52.22,
+    "start": 11.079,
+    "end": 11.333,
+    "seg": 0
+   },
+   {
+    "text": "will",
+    "src": 52.5,
+    "start": 11.333,
+    "end": 11.57,
+    "seg": 0
+   },
+   {
+    "text": "leak.",
+    "src": 52.76,
+    "start": 11.57,
+    "end": 11.788,
+    "seg": 0
+   },
+   {
+    "text": "So",
+    "src": 5.58,
+    "start": 12.297,
+    "end": 12.77,
+    "seg": 1
+   },
+   {
+    "text": "as",
+    "src": 6.44,
+    "start": 12.803,
+    "end": 13.039,
+    "seg": 2
+   },
+   {
+    "text": "a",
+    "src": 6.7,
+    "start": 13.039,
+    "end": 13.221,
+    "seg": 2
+   },
+   {
+    "text": "product",
+    "src": 6.9,
+    "start": 13.221,
+    "end": 13.458,
+    "seg": 2
+   },
+   {
+    "text": "owner",
+    "src": 7.16,
+    "start": 13.458,
+    "end": 13.712,
+    "seg": 2
+   },
+   {
+    "text": "or",
+    "src": 7.44,
+    "start": 13.712,
+    "end": 14.203,
+    "seg": 2
+   },
+   {
+    "text": "as",
+    "src": 7.98,
+    "start": 14.203,
+    "end": 14.458,
+    "seg": 2
+   },
+   {
+    "text": "a",
+    "src": 8.26,
+    "start": 14.458,
+    "end": 14.567,
+    "seg": 2
+   },
+   {
+    "text": "client,",
+    "src": 8.38,
+    "start": 14.567,
+    "end": 14.767,
+    "seg": 2
+   },
+   {
+    "text": "if",
+    "src": 8.74,
+    "start": 14.894,
+    "end": 15.258,
+    "seg": 2
+   },
+   {
+    "text": "I",
+    "src": 9.14,
+    "start": 15.258,
+    "end": 15.712,
+    "seg": 2
+   },
+   {
+    "text": "would",
+    "src": 9.64,
+    "start": 15.712,
+    "end": 15.894,
+    "seg": 2
+   },
+   {
+    "text": "have",
+    "src": 9.84,
+    "start": 15.894,
+    "end": 16.094,
+    "seg": 2
+   },
+   {
+    "text": "to",
+    "src": 10.06,
+    "start": 16.094,
+    "end": 16.385,
+    "seg": 2
+   },
+   {
+    "text": "choose,",
+    "src": 10.38,
+    "start": 16.385,
+    "end": 16.694,
+    "seg": 2
+   },
+   {
+    "text": "the",
+    "src": 11.94,
+    "start": 17.803,
+    "end": 17.894,
+    "seg": 2
+   },
+   {
+    "text": "best",
+    "src": 12.04,
+    "start": 17.894,
+    "end": 18.13,
+    "seg": 2
+   },
+   {
+    "text": "vendor",
+    "src": 12.3,
+    "start": 18.13,
+    "end": 18.494,
+    "seg": 2
+   },
+   {
+    "text": "for",
+    "src": 12.7,
+    "start": 18.494,
+    "end": 19.076,
+    "seg": 2
+   },
+   {
+    "text": "AI",
+    "src": 13.34,
+    "start": 19.076,
+    "end": 19.276,
+    "seg": 2
+   },
+   {
+    "text": "driven",
+    "src": 13.56,
+    "start": 19.276,
+    "end": 19.494,
+    "seg": 2
+   },
+   {
+    "text": "development,",
+    "src": 13.8,
+    "start": 19.494,
+    "end": 19.985,
+    "seg": 2
+   },
+   {
+    "text": "I",
+    "src": 14.96,
+    "start": 20.306,
+    "end": 20.415,
+    "seg": 3
+   },
+   {
+    "text": "would",
+    "src": 15.08,
+    "start": 20.415,
+    "end": 20.67,
+    "seg": 3
+   },
+   {
+    "text": "ask",
+    "src": 15.36,
+    "start": 20.67,
+    "end": 20.942,
+    "seg": 3
+   },
+   {
+    "text": "vendor",
+    "src": 15.66,
+    "start": 20.942,
+    "end": 21.252,
+    "seg": 3
+   },
+   {
+    "text": "about",
+    "src": 16.0,
+    "start": 21.252,
+    "end": 21.888,
+    "seg": 3
+   },
+   {
+    "text": "like",
+    "src": 16.7,
+    "start": 21.888,
+    "end": 22.706,
+    "seg": 3
+   },
+   {
+    "text": "data",
+    "src": 17.6,
+    "start": 22.706,
+    "end": 23.033,
+    "seg": 3
+   },
+   {
+    "text": "security,",
+    "src": 17.96,
+    "start": 23.033,
+    "end": 23.615,
+    "seg": 3
+   },
+   {
+    "text": "and",
+    "src": 20.12,
+    "start": 24.997,
+    "end": 25.197,
+    "seg": 3
+   },
+   {
+    "text": "how",
+    "src": 20.34,
+    "start": 25.197,
+    "end": 25.452,
+    "seg": 3
+   },
+   {
+    "text": "actually",
+    "src": 20.62,
+    "start": 25.452,
+    "end": 26.324,
+    "seg": 3
+   },
+   {
+    "text": "at",
+    "src": 21.58,
+    "start": 26.324,
+    "end": 26.888,
+    "seg": 3
+   },
+   {
+    "text": "the",
+    "src": 22.2,
+    "start": 26.888,
+    "end": 27.033,
+    "seg": 3
+   },
+   {
+    "text": "vendor,",
+    "src": 22.36,
+    "start": 27.033,
+    "end": 27.324,
+    "seg": 3
+   },
+   {
+    "text": "they",
+    "src": 22.8,
+    "start": 27.433,
+    "end": 27.87,
+    "seg": 3
+   },
+   {
+    "text": "are",
+    "src": 23.28,
+    "start": 27.87,
+    "end": 28.306,
+    "seg": 3
+   },
+   {
+    "text": "using",
+    "src": 23.76,
+    "start": 28.306,
+    "end": 28.67,
+    "seg": 3
+   },
+   {
+    "text": "AI.",
+    "src": 24.16,
+    "start": 28.67,
+    "end": 28.918,
+    "seg": 3
+   },
+   {
+    "text": "so",
+    "src": 54.52,
+    "start": 29.164,
+    "end": 29.236,
+    "seg": 4
+   },
+   {
+    "text": "first",
+    "src": 54.52,
+    "start": 29.164,
+    "end": 29.491,
+    "seg": 4
+   },
+   {
+    "text": "of",
+    "src": 54.88,
+    "start": 29.491,
+    "end": 29.636,
+    "seg": 4
+   },
+   {
+    "text": "all,",
+    "src": 55.04,
+    "start": 29.636,
+    "end": 29.727,
+    "seg": 4
+   },
+   {
+    "text": "make",
+    "src": 55.24,
+    "start": 29.818,
+    "end": 29.927,
+    "seg": 4
+   },
+   {
+    "text": "sure",
+    "src": 55.36,
+    "start": 29.927,
+    "end": 30.127,
+    "seg": 4
+   },
+   {
+    "text": "which",
+    "src": 55.58,
+    "start": 30.127,
+    "end": 30.382,
+    "seg": 4
+   },
+   {
+    "text": "actually",
+    "src": 55.86,
+    "start": 30.382,
+    "end": 30.836,
+    "seg": 4
+   },
+   {
+    "text": "AI",
+    "src": 56.36,
+    "start": 30.836,
+    "end": 31.127,
+    "seg": 4
+   },
+   {
+    "text": "tools,",
+    "src": 56.68,
+    "start": 31.127,
+    "end": 31.473,
+    "seg": 4
+   },
+   {
+    "text": "your",
+    "src": 57.8,
+    "start": 32.145,
+    "end": 32.218,
+    "seg": 4
+   },
+   {
+    "text": "vendor",
+    "src": 57.88,
+    "start": 32.218,
+    "end": 32.382,
+    "seg": 4
+   },
+   {
+    "text": "will",
+    "src": 58.06,
+    "start": 32.382,
+    "end": 32.618,
+    "seg": 4
+   },
+   {
+    "text": "use,",
+    "src": 58.32,
+    "start": 32.618,
+    "end": 32.855,
+    "seg": 4
+   }
+  ]
+ },
+ "brand": {
+  "slug": "mobidev",
+  "name": "MobiDev",
+  "tagline": "",
+  "colors": {
+   "primary": "#222222",
+   "accent": "#4AD57B",
+   "light": "#F7F7F7",
+   "text_on_primary": "#FFFFFF",
+   "text_on_accent": "#222222",
+   "extra": {
+    "white": "#FFFFFF",
+    "card": "#262626",
+    "card_border": "#4AD57B",
+    "risk": "#DE7356",
+    "backdrop": "brands/mobidev/backdrop-video-1080x1920.jpg",
+    "backdrop_cta": "brands/mobidev/backdrop-cta-1080x1920.jpg"
+   }
+  },
+  "fonts": {
+   "heading": {
+    "family": "Inter",
+    "weights": [
+     600,
+     700,
+     800,
+     900
+    ],
+    "source": "local",
+    "files": [
+     "brands/mobidev/Inter-SemiBold.woff2",
+     "brands/mobidev/Inter-Bold.woff2",
+     "brands/mobidev/Inter-ExtraBold.woff2",
+     "brands/mobidev/Inter-Black.woff2"
+    ]
+   },
+   "body": {
+    "family": "Open Sans",
+    "weights": [
+     500,
+     600,
+     700,
+     800
+    ],
+    "source": "local",
+    "files": [
+     "brands/mobidev/OpenSans-Medium.woff2",
+     "brands/mobidev/OpenSans-SemiBold.woff2",
+     "brands/mobidev/OpenSans-Bold.woff2",
+     "brands/mobidev/OpenSans-ExtraBold.woff2"
+    ]
+   }
+  },
+  "logos": {
+   "on_light": "brands/mobidev/mobidev-logo.png",
+   "on_dark": "brands/mobidev/mobidev-logo-white.svg"
+  },
+  "motion": "calm",
+  "tone": {
+   "preset": "expert",
+   "label": "Expert, calm",
+   "loudness": "calm",
+   "overshoot": false,
+   "shake": false,
+   "scene_tone": "calm",
+   "scene_tones": [
+    "calm",
+    "feature",
+    "cinematic",
+    "deadpan"
+   ],
+   "full_scenes_max": 2,
+   "transitions": [
+    "cut",
+    "fade",
+    "whip",
+    "slide",
+    "flash"
+   ],
+   "flash_max": 2,
+   "whip_max": 3,
+   "sfx": "sparse"
+  },
+  "subtitles_default": "accent",
+  "style_default": "marker"
+ },
+ "inserts": [],
+ "subtitles": "accent",
+ "style": "brand",
+ "hideSubtitles": [
+  [
+   9.206,
+   13.606
+  ],
+  [
+   22.633,
+   30.333
+  ]
+ ],
+ "drift": true,
+ "hook": {
+  "text": "Ask your vendor this",
+  "until": 9.11
+ },
+ "corner": false,
+ "endCard": null,
+ "framed": {
+  "window": [
+   0,
+   560,
+   1080,
+   960
+  ],
+  "label": null,
+  "source": [
+   1536,
+   888
+  ],
+  "radius": 0,
+  "field": "#222222"
+ },
+ "subtitlesTop": 1332,
+ "scenes": [
+  {
+   "id": "c01",
+   "type": "quote",
+   "mode": "overlay",
+   "start": 9.206,
+   "dur": 4.4,
+   "box": [
+    60,
+    240,
+    900,
+    300
+   ],
+   "source": {
+    "kind": "speech",
+    "ref": "36:20-36:25"
+   },
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "tone": "calm",
+   "text": {
+    "lines": [
+     "They're cheap, free,",
+     "but your data will leak"
+    ],
+    "accent": "data will leak",
+    "label": "IEVGEN ZADOROZHNYI"
+   },
+   "hide_subtitles": true,
+   "risk": true
+  },
+  {
+   "id": "c02",
+   "type": "list",
+   "mode": "overlay",
+   "start": 22.633,
+   "dur": 7.7,
+   "box": [
+    60,
+    240,
+    900,
+    300
+   ],
+   "source": {
+    "kind": "speech",
+    "ref": "35:47-36:00"
+   },
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "tone": "calm",
+   "text": {
+    "lines": [
+     "Ask your vendor about"
+    ]
+   },
+   "items": [
+    {
+     "text": "Data security",
+     "t": 23.033
+    },
+    {
+     "text": "How they use AI",
+     "t": 28.306
+    }
+   ],
+   "hide_subtitles": true
+  }
+ ],
+ "sceneTone": "calm",
+ "outro": {
+  "text": "Do you know your vendor's AI?",
+  "from": 30.3
+ }
+}

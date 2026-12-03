@@ -1,0 +1,557 @@
+{
+ "duration": 28.267,
+ "segments": [
+  {
+   "i": 0,
+   "source": "main",
+   "src_start": 52.933,
+   "src_end": 62.4,
+   "out_start": 0.0,
+   "out_dur": 8.6,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 1,
+   "source": "main",
+   "src_start": 62.633,
+   "src_end": 64.1,
+   "out_start": 8.6,
+   "out_dur": 1.333,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 2,
+   "source": "main",
+   "src_start": 64.367,
+   "src_end": 67.467,
+   "out_start": 9.933,
+   "out_dur": 2.833,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 3,
+   "source": "main",
+   "src_start": 5.333,
+   "src_end": 11.1,
+   "out_start": 12.767,
+   "out_dur": 5.233,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 4,
+   "source": "main",
+   "src_start": 11.433,
+   "src_end": 13.367,
+   "out_start": 18.0,
+   "out_dur": 1.767,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 5,
+   "source": "main",
+   "src_start": 14.167,
+   "src_end": 23.5,
+   "out_start": 19.767,
+   "out_dur": 8.5,
+   "speed": 1.1,
+   "beat": ""
+  }
+ ],
+ "words": [
+  {
+   "text": "Don't",
+   "src": 53.02,
+   "start": 0.079,
+   "end": 0.261,
+   "seg": 0
+  },
+  {
+   "text": "forget",
+   "src": 53.22,
+   "start": 0.261,
+   "end": 0.624,
+   "seg": 0
+  },
+  {
+   "text": "that",
+   "src": 53.62,
+   "start": 0.624,
+   "end": 1.352,
+   "seg": 0
+  },
+  {
+   "text": "you",
+   "src": 54.42,
+   "start": 1.352,
+   "end": 1.77,
+   "seg": 0
+  },
+  {
+   "text": "never",
+   "src": 54.88,
+   "start": 1.77,
+   "end": 2.024,
+   "seg": 0
+  },
+  {
+   "text": "know",
+   "src": 55.16,
+   "start": 2.024,
+   "end": 2.515,
+   "seg": 0
+  },
+  {
+   "text": "how",
+   "src": 55.7,
+   "start": 2.515,
+   "end": 2.879,
+   "seg": 0
+  },
+  {
+   "text": "much",
+   "src": 56.1,
+   "start": 2.879,
+   "end": 3.133,
+   "seg": 0
+  },
+  {
+   "text": "AI",
+   "src": 56.38,
+   "start": 3.133,
+   "end": 3.37,
+   "seg": 0
+  },
+  {
+   "text": "will",
+   "src": 56.64,
+   "start": 3.37,
+   "end": 3.606,
+   "seg": 0
+  },
+  {
+   "text": "cost",
+   "src": 56.9,
+   "start": 3.606,
+   "end": 3.77,
+   "seg": 0
+  },
+  {
+   "text": "you",
+   "src": 57.08,
+   "start": 3.77,
+   "end": 3.897,
+   "seg": 0
+  },
+  {
+   "text": "in",
+   "src": 57.22,
+   "start": 3.897,
+   "end": 3.988,
+   "seg": 0
+  },
+  {
+   "text": "the",
+   "src": 57.32,
+   "start": 3.988,
+   "end": 4.097,
+   "seg": 0
+  },
+  {
+   "text": "future",
+   "src": 57.44,
+   "start": 4.097,
+   "end": 4.406,
+   "seg": 0
+  },
+  {
+   "text": "because",
+   "src": 57.78,
+   "start": 4.406,
+   "end": 5.406,
+   "seg": 0
+  },
+  {
+   "text": "like",
+   "src": 58.88,
+   "start": 5.406,
+   "end": 5.788,
+   "seg": 0
+  },
+  {
+   "text": "for",
+   "src": 59.3,
+   "start": 5.788,
+   "end": 5.933,
+   "seg": 0
+  },
+  {
+   "text": "now,",
+   "src": 59.46,
+   "start": 5.933,
+   "end": 6.624,
+   "seg": 0
+  },
+  {
+   "text": "companies",
+   "src": 60.42,
+   "start": 6.806,
+   "end": 7.333,
+   "seg": 0
+  },
+  {
+   "text": "which",
+   "src": 61.0,
+   "start": 7.333,
+   "end": 7.624,
+   "seg": 0
+  },
+  {
+   "text": "provide",
+   "src": 61.32,
+   "start": 7.624,
+   "end": 7.933,
+   "seg": 0
+  },
+  {
+   "text": "AI",
+   "src": 61.66,
+   "start": 7.933,
+   "end": 8.17,
+   "seg": 0
+  },
+  {
+   "text": "tools,",
+   "src": 61.92,
+   "start": 8.17,
+   "end": 8.606,
+   "seg": 0
+  },
+  {
+   "text": "they're",
+   "src": 62.72,
+   "start": 8.679,
+   "end": 9.242,
+   "seg": 1
+  },
+  {
+   "text": "not",
+   "src": 63.34,
+   "start": 9.242,
+   "end": 9.406,
+   "seg": 1
+  },
+  {
+   "text": "profitable",
+   "src": 63.52,
+   "start": 9.406,
+   "end": 9.861,
+   "seg": 1
+  },
+  {
+   "text": "and",
+   "src": 64.02,
+   "start": 9.933,
+   "end": 10.327,
+   "seg": 2
+  },
+  {
+   "text": "you",
+   "src": 64.8,
+   "start": 10.327,
+   "end": 10.545,
+   "seg": 2
+  },
+  {
+   "text": "don't",
+   "src": 65.04,
+   "start": 10.545,
+   "end": 10.818,
+   "seg": 2
+  },
+  {
+   "text": "know",
+   "src": 65.34,
+   "start": 10.818,
+   "end": 11.164,
+   "seg": 2
+  },
+  {
+   "text": "how",
+   "src": 65.72,
+   "start": 11.164,
+   "end": 11.436,
+   "seg": 2
+  },
+  {
+   "text": "much",
+   "src": 66.02,
+   "start": 11.436,
+   "end": 11.618,
+   "seg": 2
+  },
+  {
+   "text": "they",
+   "src": 66.22,
+   "start": 11.618,
+   "end": 11.782,
+   "seg": 2
+  },
+  {
+   "text": "will",
+   "src": 66.4,
+   "start": 11.782,
+   "end": 11.982,
+   "seg": 2
+  },
+  {
+   "text": "cost",
+   "src": 66.62,
+   "start": 11.982,
+   "end": 12.127,
+   "seg": 2
+  },
+  {
+   "text": "in",
+   "src": 66.78,
+   "start": 12.127,
+   "end": 12.273,
+   "seg": 2
+  },
+  {
+   "text": "the",
+   "src": 66.94,
+   "start": 12.273,
+   "end": 12.4,
+   "seg": 2
+  },
+  {
+   "text": "future.",
+   "src": 67.08,
+   "start": 12.4,
+   "end": 12.709,
+   "seg": 2
+  },
+  {
+   "text": "Step",
+   "src": 5.72,
+   "start": 13.118,
+   "end": 13.373,
+   "seg": 3
+  },
+  {
+   "text": "number",
+   "src": 6.0,
+   "start": 13.373,
+   "end": 13.773,
+   "seg": 3
+  },
+  {
+   "text": "three,",
+   "src": 6.44,
+   "start": 13.773,
+   "end": 14.173,
+   "seg": 3
+  },
+  {
+   "text": "calculate",
+   "src": 7.9,
+   "start": 15.1,
+   "end": 15.7,
+   "seg": 3
+  },
+  {
+   "text": "your",
+   "src": 8.56,
+   "start": 15.7,
+   "end": 16.173,
+   "seg": 3
+  },
+  {
+   "text": "budgets",
+   "src": 9.08,
+   "start": 16.173,
+   "end": 16.591,
+   "seg": 3
+  },
+  {
+   "text": "and",
+   "src": 9.54,
+   "start": 16.591,
+   "end": 17.536,
+   "seg": 3
+  },
+  {
+   "text": "money",
+   "src": 10.58,
+   "start": 17.536,
+   "end": 18.009,
+   "seg": 3
+  },
+  {
+   "text": "because",
+   "src": 11.14,
+   "start": 18.0,
+   "end": 18.806,
+   "seg": 4
+  },
+  {
+   "text": "while",
+   "src": 12.32,
+   "start": 18.806,
+   "end": 19.758,
+   "seg": 4
+  },
+  {
+   "text": "you're",
+   "src": 14.7,
+   "start": 20.252,
+   "end": 20.506,
+   "seg": 5
+  },
+  {
+   "text": "refactoring",
+   "src": 14.98,
+   "start": 20.506,
+   "end": 21.106,
+   "seg": 5
+  },
+  {
+   "text": "an",
+   "src": 15.64,
+   "start": 21.106,
+   "end": 21.942,
+   "seg": 5
+  },
+  {
+   "text": "existing",
+   "src": 16.56,
+   "start": 21.942,
+   "end": 22.288,
+   "seg": 5
+  },
+  {
+   "text": "system,",
+   "src": 16.94,
+   "start": 22.288,
+   "end": 22.742,
+   "seg": 5
+  },
+  {
+   "text": "you",
+   "src": 17.82,
+   "start": 23.088,
+   "end": 23.27,
+   "seg": 5
+  },
+  {
+   "text": "will",
+   "src": 18.02,
+   "start": 23.27,
+   "end": 23.542,
+   "seg": 5
+  },
+  {
+   "text": "have",
+   "src": 18.32,
+   "start": 23.542,
+   "end": 23.797,
+   "seg": 5
+  },
+  {
+   "text": "to",
+   "src": 18.6,
+   "start": 23.797,
+   "end": 24.015,
+   "seg": 5
+  },
+  {
+   "text": "also",
+   "src": 18.84,
+   "start": 24.015,
+   "end": 24.397,
+   "seg": 5
+  },
+  {
+   "text": "support",
+   "src": 19.26,
+   "start": 24.397,
+   "end": 24.797,
+   "seg": 5
+  },
+  {
+   "text": "your",
+   "src": 19.7,
+   "start": 24.797,
+   "end": 25.015,
+   "seg": 5
+  },
+  {
+   "text": "system",
+   "src": 19.94,
+   "start": 25.015,
+   "end": 25.324,
+   "seg": 5
+  },
+  {
+   "text": "somehow",
+   "src": 20.28,
+   "start": 25.324,
+   "end": 25.979,
+   "seg": 5
+  },
+  {
+   "text": "so",
+   "src": 21.0,
+   "start": 25.979,
+   "end": 26.397,
+   "seg": 5
+  },
+  {
+   "text": "it",
+   "src": 21.46,
+   "start": 26.397,
+   "end": 26.561,
+   "seg": 5
+  },
+  {
+   "text": "works",
+   "src": 21.64,
+   "start": 26.561,
+   "end": 26.779,
+   "seg": 5
+  },
+  {
+   "text": "for",
+   "src": 21.88,
+   "start": 26.779,
+   "end": 27.015,
+   "seg": 5
+  },
+  {
+   "text": "existing",
+   "src": 22.14,
+   "start": 27.015,
+   "end": 27.306,
+   "seg": 5
+  },
+  {
+   "text": "users,",
+   "src": 22.46,
+   "start": 27.306,
+   "end": 27.797,
+   "seg": 5
+  },
+  {
+   "text": "right?",
+   "src": 23.0,
+   "start": 27.797,
+   "end": 28.252,
+   "seg": 5
+  }
+ ]
+}

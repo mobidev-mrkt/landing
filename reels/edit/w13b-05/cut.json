@@ -1,0 +1,32 @@
+{
+ "fps": 30,
+ "speed": 1.1,
+ "scale": "auto",
+ "sources": {
+  "main": {
+   "file": "source/w13b-05.mp4",
+   "transcript": "edit/w13b-05/transcripts/w13b-05.json"
+  }
+ },
+ "ranges": [
+  {
+   "start": 5.033,
+   "end": 10.333
+  },
+  {
+   "start": 10.533,
+   "end": 26.833
+  },
+  {
+   "start": 26.867,
+   "end": 35.5
+  },
+  {
+   "start": 35.733,
+   "end": 42.733
+  }
+ ],
+ "look": {
+  "correct": "colorchannelmixer=rr=1.04:bb=0.96"
+ }
+}

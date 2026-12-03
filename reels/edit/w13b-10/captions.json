@@ -1,0 +1,618 @@
+{
+ "duration": 23.567,
+ "segments": [
+  {
+   "i": 0,
+   "source": "main",
+   "src_start": 12.867,
+   "src_end": 30.033,
+   "out_start": 0.0,
+   "out_dur": 15.6,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 1,
+   "source": "main",
+   "src_start": 3.867,
+   "src_end": 9.6,
+   "out_start": 15.6,
+   "out_dur": 5.2,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 2,
+   "source": "main",
+   "src_start": 9.9,
+   "src_end": 12.933,
+   "out_start": 20.8,
+   "out_dur": 2.767,
+   "speed": 1.1,
+   "beat": ""
+  }
+ ],
+ "words": [
+  {
+   "text": "But",
+   "src": 12.92,
+   "start": 0.048,
+   "end": 0.412,
+   "seg": 0
+  },
+  {
+   "text": "if",
+   "src": 13.32,
+   "start": 0.412,
+   "end": 0.685,
+   "seg": 0
+  },
+  {
+   "text": "you",
+   "src": 13.62,
+   "start": 0.685,
+   "end": 0.812,
+   "seg": 0
+  },
+  {
+   "text": "do",
+   "src": 13.76,
+   "start": 0.812,
+   "end": 0.994,
+   "seg": 0
+  },
+  {
+   "text": "it,",
+   "src": 13.96,
+   "start": 0.994,
+   "end": 1.376,
+   "seg": 0
+  },
+  {
+   "text": "yeah,",
+   "src": 14.38,
+   "start": 1.376,
+   "end": 1.648,
+   "seg": 0
+  },
+  {
+   "text": "if",
+   "src": 14.68,
+   "start": 1.648,
+   "end": 1.739,
+   "seg": 0
+  },
+  {
+   "text": "you",
+   "src": 14.78,
+   "start": 1.739,
+   "end": 1.867,
+   "seg": 0
+  },
+  {
+   "text": "don't",
+   "src": 14.92,
+   "start": 1.867,
+   "end": 2.121,
+   "seg": 0
+  },
+  {
+   "text": "skip",
+   "src": 15.2,
+   "start": 2.121,
+   "end": 2.376,
+   "seg": 0
+  },
+  {
+   "text": "it,",
+   "src": 15.48,
+   "start": 2.376,
+   "end": 2.63,
+   "seg": 0
+  },
+  {
+   "text": "if",
+   "src": 16.06,
+   "start": 2.903,
+   "end": 3.012,
+   "seg": 0
+  },
+  {
+   "text": "you",
+   "src": 16.18,
+   "start": 3.012,
+   "end": 3.158,
+   "seg": 0
+  },
+  {
+   "text": "do",
+   "src": 16.34,
+   "start": 3.158,
+   "end": 3.285,
+   "seg": 0
+  },
+  {
+   "text": "it",
+   "src": 16.48,
+   "start": 3.285,
+   "end": 3.648,
+   "seg": 0
+  },
+  {
+   "text": "by",
+   "src": 16.88,
+   "start": 3.648,
+   "end": 3.921,
+   "seg": 0
+  },
+  {
+   "text": "yourself,",
+   "src": 17.18,
+   "start": 3.921,
+   "end": 4.376,
+   "seg": 0
+  },
+  {
+   "text": "with",
+   "src": 17.74,
+   "start": 4.43,
+   "end": 4.594,
+   "seg": 0
+  },
+  {
+   "text": "your",
+   "src": 17.92,
+   "start": 4.594,
+   "end": 4.885,
+   "seg": 0
+  },
+  {
+   "text": "team,",
+   "src": 18.24,
+   "start": 4.885,
+   "end": 5.103,
+   "seg": 0
+  },
+  {
+   "text": "with",
+   "src": 18.66,
+   "start": 5.267,
+   "end": 5.394,
+   "seg": 0
+  },
+  {
+   "text": "a",
+   "src": 18.8,
+   "start": 5.394,
+   "end": 5.539,
+   "seg": 0
+  },
+  {
+   "text": "partner,",
+   "src": 18.96,
+   "start": 5.539,
+   "end": 5.83,
+   "seg": 0
+  },
+  {
+   "text": "development",
+   "src": 19.5,
+   "start": 6.03,
+   "end": 6.248,
+   "seg": 0
+  },
+  {
+   "text": "partner,",
+   "src": 19.74,
+   "start": 6.248,
+   "end": 6.594,
+   "seg": 0
+  },
+  {
+   "text": "who",
+   "src": 20.14,
+   "start": 6.612,
+   "end": 6.776,
+   "seg": 0
+  },
+  {
+   "text": "knows",
+   "src": 20.32,
+   "start": 6.776,
+   "end": 7.048,
+   "seg": 0
+  },
+  {
+   "text": "how",
+   "src": 20.62,
+   "start": 7.048,
+   "end": 7.285,
+   "seg": 0
+  },
+  {
+   "text": "to",
+   "src": 20.88,
+   "start": 7.285,
+   "end": 7.467,
+   "seg": 0
+  },
+  {
+   "text": "do",
+   "src": 21.08,
+   "start": 7.467,
+   "end": 7.63,
+   "seg": 0
+  },
+  {
+   "text": "it",
+   "src": 21.26,
+   "start": 7.63,
+   "end": 7.812,
+   "seg": 0
+  },
+  {
+   "text": "in",
+   "src": 21.46,
+   "start": 7.812,
+   "end": 8.03,
+   "seg": 0
+  },
+  {
+   "text": "a",
+   "src": 21.7,
+   "start": 8.03,
+   "end": 8.103,
+   "seg": 0
+  },
+  {
+   "text": "wise",
+   "src": 21.78,
+   "start": 8.103,
+   "end": 8.303,
+   "seg": 0
+  },
+  {
+   "text": "and",
+   "src": 22.0,
+   "start": 8.303,
+   "end": 8.594,
+   "seg": 0
+  },
+  {
+   "text": "correct",
+   "src": 22.32,
+   "start": 8.594,
+   "end": 8.812,
+   "seg": 0
+  },
+  {
+   "text": "way,",
+   "src": 22.56,
+   "start": 8.812,
+   "end": 9.121,
+   "seg": 0
+  },
+  {
+   "text": "then",
+   "src": 23.3,
+   "start": 9.485,
+   "end": 9.958,
+   "seg": 0
+  },
+  {
+   "text": "AI",
+   "src": 23.82,
+   "start": 9.958,
+   "end": 10.248,
+   "seg": 0
+  },
+  {
+   "text": "will",
+   "src": 24.14,
+   "start": 10.248,
+   "end": 10.739,
+   "seg": 0
+  },
+  {
+   "text": "bring",
+   "src": 24.68,
+   "start": 10.739,
+   "end": 10.903,
+   "seg": 0
+  },
+  {
+   "text": "you",
+   "src": 24.86,
+   "start": 10.903,
+   "end": 11.194,
+   "seg": 0
+  },
+  {
+   "text": "happiness.",
+   "src": 25.18,
+   "start": 11.194,
+   "end": 11.594,
+   "seg": 0
+  },
+  {
+   "text": "Yeah,",
+   "src": 25.84,
+   "start": 11.794,
+   "end": 11.958,
+   "seg": 0
+  },
+  {
+   "text": "but",
+   "src": 26.02,
+   "start": 11.958,
+   "end": 12.212,
+   "seg": 0
+  },
+  {
+   "text": "at",
+   "src": 26.3,
+   "start": 12.212,
+   "end": 12.376,
+   "seg": 0
+  },
+  {
+   "text": "a",
+   "src": 26.48,
+   "start": 12.376,
+   "end": 12.485,
+   "seg": 0
+  },
+  {
+   "text": "cost.",
+   "src": 26.6,
+   "start": 12.485,
+   "end": 12.739,
+   "seg": 0
+  },
+  {
+   "text": "As",
+   "src": 26.98,
+   "start": 12.83,
+   "end": 13.03,
+   "seg": 0
+  },
+  {
+   "text": "Eugene",
+   "src": 27.2,
+   "start": 13.03,
+   "end": 13.23,
+   "seg": 0
+  },
+  {
+   "text": "said,",
+   "src": 27.42,
+   "start": 13.23,
+   "end": 13.63,
+   "seg": 0
+  },
+  {
+   "text": "we",
+   "src": 27.86,
+   "start": 13.63,
+   "end": 14.012,
+   "seg": 0
+  },
+  {
+   "text": "need",
+   "src": 28.28,
+   "start": 14.012,
+   "end": 14.248,
+   "seg": 0
+  },
+  {
+   "text": "to",
+   "src": 28.54,
+   "start": 14.248,
+   "end": 14.394,
+   "seg": 0
+  },
+  {
+   "text": "be",
+   "src": 28.7,
+   "start": 14.394,
+   "end": 14.539,
+   "seg": 0
+  },
+  {
+   "text": "cautious",
+   "src": 28.86,
+   "start": 14.539,
+   "end": 14.83,
+   "seg": 0
+  },
+  {
+   "text": "about",
+   "src": 29.18,
+   "start": 14.83,
+   "end": 15.085,
+   "seg": 0
+  },
+  {
+   "text": "the",
+   "src": 29.46,
+   "start": 15.085,
+   "end": 15.267,
+   "seg": 0
+  },
+  {
+   "text": "costs.",
+   "src": 29.66,
+   "start": 15.267,
+   "end": 15.412,
+   "seg": 0
+  },
+  {
+   "text": "I",
+   "src": 3.94,
+   "start": 15.667,
+   "end": 15.739,
+   "seg": 1
+  },
+  {
+   "text": "think",
+   "src": 4.02,
+   "start": 15.739,
+   "end": 15.921,
+   "seg": 1
+  },
+  {
+   "text": "to",
+   "src": 4.22,
+   "start": 15.921,
+   "end": 16.085,
+   "seg": 1
+  },
+  {
+   "text": "sum",
+   "src": 4.4,
+   "start": 16.085,
+   "end": 16.23,
+   "seg": 1
+  },
+  {
+   "text": "it",
+   "src": 4.56,
+   "start": 16.23,
+   "end": 16.376,
+   "seg": 1
+  },
+  {
+   "text": "up,",
+   "src": 4.72,
+   "start": 16.376,
+   "end": 16.539,
+   "seg": 1
+  },
+  {
+   "text": "we",
+   "src": 4.9,
+   "start": 16.539,
+   "end": 16.739,
+   "seg": 1
+  },
+  {
+   "text": "need",
+   "src": 5.12,
+   "start": 16.739,
+   "end": 16.976,
+   "seg": 1
+  },
+  {
+   "text": "to",
+   "src": 5.38,
+   "start": 16.976,
+   "end": 17.158,
+   "seg": 1
+  },
+  {
+   "text": "care",
+   "src": 5.58,
+   "start": 17.158,
+   "end": 17.321,
+   "seg": 1
+  },
+  {
+   "text": "about",
+   "src": 5.76,
+   "start": 17.321,
+   "end": 17.594,
+   "seg": 1
+  },
+  {
+   "text": "a",
+   "src": 6.06,
+   "start": 17.594,
+   "end": 17.667,
+   "seg": 1
+  },
+  {
+   "text": "lot",
+   "src": 6.12,
+   "start": 17.648,
+   "end": 17.83,
+   "seg": 1
+  },
+  {
+   "text": "of",
+   "src": 6.32,
+   "start": 17.83,
+   "end": 18.085,
+   "seg": 1
+  },
+  {
+   "text": "aspects.",
+   "src": 6.6,
+   "start": 18.085,
+   "end": 18.412,
+   "seg": 1
+  },
+  {
+   "text": "Yeah,",
+   "src": 7.3,
+   "start": 18.721,
+   "end": 18.903,
+   "seg": 1
+  },
+  {
+   "text": "preparation,",
+   "src": 7.5,
+   "start": 18.903,
+   "end": 19.376,
+   "seg": 1
+  },
+  {
+   "text": "planning,",
+   "src": 8.28,
+   "start": 19.612,
+   "end": 19.976,
+   "seg": 1
+  },
+  {
+   "text": "clean",
+   "src": 9.06,
+   "start": 20.321,
+   "end": 20.503,
+   "seg": 1
+  },
+  {
+   "text": "up,",
+   "src": 9.26,
+   "start": 20.503,
+   "end": 20.812,
+   "seg": 1
+  },
+  {
+   "text": "correct",
+   "src": 10.22,
+   "start": 21.091,
+   "end": 21.309,
+   "seg": 2
+  },
+  {
+   "text": "implementation,",
+   "src": 10.46,
+   "start": 21.309,
+   "end": 22.0,
+   "seg": 2
+  },
+  {
+   "text": "the",
+   "src": 11.48,
+   "start": 22.236,
+   "end": 22.345,
+   "seg": 2
+  },
+  {
+   "text": "security.",
+   "src": 11.6,
+   "start": 22.345,
+   "end": 22.927,
+   "seg": 2
+  }
+ ]
+}

@@ -1,0 +1,896 @@
+{
+ "video": "w13b-05/video.mp4",
+ "captions": {
+  "duration": 33.867,
+  "segments": [
+   {
+    "i": 0,
+    "source": "main",
+    "src_start": 5.033,
+    "src_end": 10.333,
+    "out_start": 0.0,
+    "out_dur": 4.833,
+    "speed": 1.1,
+    "beat": ""
+   },
+   {
+    "i": 1,
+    "source": "main",
+    "src_start": 10.533,
+    "src_end": 26.833,
+    "out_start": 4.833,
+    "out_dur": 14.833,
+    "speed": 1.1,
+    "beat": ""
+   },
+   {
+    "i": 2,
+    "source": "main",
+    "src_start": 26.867,
+    "src_end": 35.5,
+    "out_start": 19.667,
+    "out_dur": 7.833,
+    "speed": 1.1,
+    "beat": ""
+   },
+   {
+    "i": 3,
+    "source": "main",
+    "src_start": 35.733,
+    "src_end": 42.733,
+    "out_start": 27.5,
+    "out_dur": 6.367,
+    "speed": 1.1,
+    "beat": ""
+   }
+  ],
+  "words": [
+   {
+    "text": "For",
+    "src": 5.24,
+    "start": 0.188,
+    "end": 0.424,
+    "seg": 0
+   },
+   {
+    "text": "example,",
+    "src": 5.5,
+    "start": 0.424,
+    "end": 0.824,
+    "seg": 0
+   },
+   {
+    "text": "as",
+    "src": 6.32,
+    "start": 1.17,
+    "end": 1.624,
+    "seg": 0
+   },
+   {
+    "text": "an",
+    "src": 6.82,
+    "start": 1.624,
+    "end": 1.879,
+    "seg": 0
+   },
+   {
+    "text": "engineer,",
+    "src": 7.1,
+    "start": 1.879,
+    "end": 2.224,
+    "seg": 0
+   },
+   {
+    "text": "if",
+    "src": 7.86,
+    "start": 2.57,
+    "end": 2.752,
+    "seg": 0
+   },
+   {
+    "text": "you",
+    "src": 8.06,
+    "start": 2.752,
+    "end": 2.988,
+    "seg": 0
+   },
+   {
+    "text": "ask",
+    "src": 8.32,
+    "start": 2.988,
+    "end": 3.261,
+    "seg": 0
+   },
+   {
+    "text": "AI",
+    "src": 8.62,
+    "start": 3.261,
+    "end": 3.679,
+    "seg": 0
+   },
+   {
+    "text": "like",
+    "src": 9.08,
+    "start": 3.679,
+    "end": 4.061,
+    "seg": 0
+   },
+   {
+    "text": "to",
+    "src": 9.5,
+    "start": 4.061,
+    "end": 4.461,
+    "seg": 0
+   },
+   {
+    "text": "check",
+    "src": 9.94,
+    "start": 4.461,
+    "end": 4.818,
+    "seg": 0
+   },
+   {
+    "text": "the",
+    "src": 10.56,
+    "start": 4.858,
+    "end": 5.203,
+    "seg": 1
+   },
+   {
+    "text": "code",
+    "src": 10.94,
+    "start": 5.203,
+    "end": 5.403,
+    "seg": 1
+   },
+   {
+    "text": "base",
+    "src": 11.16,
+    "start": 5.403,
+    "end": 5.639,
+    "seg": 1
+   },
+   {
+    "text": "or",
+    "src": 11.42,
+    "start": 5.639,
+    "end": 5.876,
+    "seg": 1
+   },
+   {
+    "text": "repository",
+    "src": 11.68,
+    "start": 5.876,
+    "end": 6.385,
+    "seg": 1
+   },
+   {
+    "text": "or",
+    "src": 12.24,
+    "start": 6.385,
+    "end": 6.676,
+    "seg": 1
+   },
+   {
+    "text": "take",
+    "src": 12.56,
+    "start": 6.676,
+    "end": 6.876,
+    "seg": 1
+   },
+   {
+    "text": "like",
+    "src": 12.78,
+    "start": 6.876,
+    "end": 7.312,
+    "seg": 1
+   },
+   {
+    "text": "the",
+    "src": 13.26,
+    "start": 7.312,
+    "end": 7.548,
+    "seg": 1
+   },
+   {
+    "text": "library",
+    "src": 13.52,
+    "start": 7.548,
+    "end": 8.185,
+    "seg": 1
+   },
+   {
+    "text": "from",
+    "src": 14.22,
+    "start": 8.185,
+    "end": 8.694,
+    "seg": 1
+   },
+   {
+    "text": "the",
+    "src": 14.78,
+    "start": 8.694,
+    "end": 8.912,
+    "seg": 1
+   },
+   {
+    "text": "GitHub,",
+    "src": 15.02,
+    "start": 8.912,
+    "end": 9.258,
+    "seg": 1
+   },
+   {
+    "text": "AI",
+    "src": 15.84,
+    "start": 9.658,
+    "end": 9.803,
+    "seg": 1
+   },
+   {
+    "text": "will",
+    "src": 16.0,
+    "start": 9.803,
+    "end": 10.021,
+    "seg": 1
+   },
+   {
+    "text": "do",
+    "src": 16.24,
+    "start": 10.021,
+    "end": 10.239,
+    "seg": 1
+   },
+   {
+    "text": "exactly",
+    "src": 16.48,
+    "start": 10.239,
+    "end": 10.839,
+    "seg": 1
+   },
+   {
+    "text": "what",
+    "src": 17.14,
+    "start": 10.839,
+    "end": 11.294,
+    "seg": 1
+   },
+   {
+    "text": "you",
+    "src": 17.64,
+    "start": 11.294,
+    "end": 11.548,
+    "seg": 1
+   },
+   {
+    "text": "ask",
+    "src": 17.92,
+    "start": 11.548,
+    "end": 11.803,
+    "seg": 1
+   },
+   {
+    "text": "it",
+    "src": 18.2,
+    "start": 11.803,
+    "end": 12.058,
+    "seg": 1
+   },
+   {
+    "text": "to",
+    "src": 18.48,
+    "start": 12.058,
+    "end": 12.221,
+    "seg": 1
+   },
+   {
+    "text": "do,",
+    "src": 18.66,
+    "start": 12.221,
+    "end": 12.385,
+    "seg": 1
+   },
+   {
+    "text": "but",
+    "src": 18.84,
+    "start": 12.385,
+    "end": 12.639,
+    "seg": 1
+   },
+   {
+    "text": "it",
+    "src": 19.12,
+    "start": 12.639,
+    "end": 12.894,
+    "seg": 1
+   },
+   {
+    "text": "won't",
+    "src": 19.4,
+    "start": 12.894,
+    "end": 13.076,
+    "seg": 1
+   },
+   {
+    "text": "validate",
+    "src": 19.6,
+    "start": 13.076,
+    "end": 13.548,
+    "seg": 1
+   },
+   {
+    "text": "if",
+    "src": 20.12,
+    "start": 13.548,
+    "end": 13.785,
+    "seg": 1
+   },
+   {
+    "text": "for",
+    "src": 20.38,
+    "start": 13.785,
+    "end": 14.039,
+    "seg": 1
+   },
+   {
+    "text": "example,",
+    "src": 20.66,
+    "start": 14.039,
+    "end": 14.476,
+    "seg": 1
+   },
+   {
+    "text": "that",
+    "src": 21.56,
+    "start": 14.858,
+    "end": 15.021,
+    "seg": 1
+   },
+   {
+    "text": "library",
+    "src": 21.74,
+    "start": 15.021,
+    "end": 15.585,
+    "seg": 1
+   },
+   {
+    "text": "has",
+    "src": 22.36,
+    "start": 15.585,
+    "end": 16.003,
+    "seg": 1
+   },
+   {
+    "text": "kind",
+    "src": 22.82,
+    "start": 16.003,
+    "end": 16.33,
+    "seg": 1
+   },
+   {
+    "text": "of",
+    "src": 23.18,
+    "start": 16.33,
+    "end": 16.53,
+    "seg": 1
+   },
+   {
+    "text": "like",
+    "src": 23.4,
+    "start": 16.53,
+    "end": 16.839,
+    "seg": 1
+   },
+   {
+    "text": "injection,",
+    "src": 23.74,
+    "start": 16.839,
+    "end": 17.403,
+    "seg": 1
+   },
+   {
+    "text": "which",
+    "src": 24.78,
+    "start": 17.785,
+    "end": 18.312,
+    "seg": 1
+   },
+   {
+    "text": "could",
+    "src": 25.36,
+    "start": 18.312,
+    "end": 18.585,
+    "seg": 1
+   },
+   {
+    "text": "cause",
+    "src": 25.66,
+    "start": 18.585,
+    "end": 18.876,
+    "seg": 1
+   },
+   {
+    "text": "a",
+    "src": 25.98,
+    "start": 18.876,
+    "end": 19.039,
+    "seg": 1
+   },
+   {
+    "text": "security",
+    "src": 26.16,
+    "start": 19.039,
+    "end": 19.367,
+    "seg": 1
+   },
+   {
+    "text": "leak.",
+    "src": 26.52,
+    "start": 19.367,
+    "end": 19.652,
+    "seg": 1
+   },
+   {
+    "text": "Also,",
+    "src": 26.86,
+    "start": 19.667,
+    "end": 20.388,
+    "seg": 2
+   },
+   {
+    "text": "your",
+    "src": 27.88,
+    "start": 20.588,
+    "end": 20.679,
+    "seg": 2
+   },
+   {
+    "text": "vendor",
+    "src": 27.98,
+    "start": 20.679,
+    "end": 20.861,
+    "seg": 2
+   },
+   {
+    "text": "should",
+    "src": 28.18,
+    "start": 20.861,
+    "end": 21.315,
+    "seg": 2
+   },
+   {
+    "text": "have",
+    "src": 28.68,
+    "start": 21.315,
+    "end": 22.388,
+    "seg": 2
+   },
+   {
+    "text": "like",
+    "src": 29.86,
+    "start": 22.388,
+    "end": 22.824,
+    "seg": 2
+   },
+   {
+    "text": "a",
+    "src": 30.34,
+    "start": 22.824,
+    "end": 23.715,
+    "seg": 2
+   },
+   {
+    "text": "special",
+    "src": 31.32,
+    "start": 23.715,
+    "end": 24.224,
+    "seg": 2
+   },
+   {
+    "text": "rules",
+    "src": 31.88,
+    "start": 24.224,
+    "end": 24.697,
+    "seg": 2
+   },
+   {
+    "text": "for",
+    "src": 32.4,
+    "start": 24.697,
+    "end": 24.97,
+    "seg": 2
+   },
+   {
+    "text": "using",
+    "src": 32.7,
+    "start": 24.97,
+    "end": 25.188,
+    "seg": 2
+   },
+   {
+    "text": "AI,",
+    "src": 32.94,
+    "start": 25.188,
+    "end": 25.552,
+    "seg": 2
+   },
+   {
+    "text": "like",
+    "src": 33.78,
+    "start": 25.952,
+    "end": 26.206,
+    "seg": 2
+   },
+   {
+    "text": "to",
+    "src": 34.06,
+    "start": 26.206,
+    "end": 26.424,
+    "seg": 2
+   },
+   {
+    "text": "not",
+    "src": 34.3,
+    "start": 26.424,
+    "end": 26.588,
+    "seg": 2
+   },
+   {
+    "text": "share",
+    "src": 34.48,
+    "start": 26.588,
+    "end": 26.861,
+    "seg": 2
+   },
+   {
+    "text": "with",
+    "src": 34.78,
+    "start": 26.861,
+    "end": 27.079,
+    "seg": 2
+   },
+   {
+    "text": "the",
+    "src": 35.02,
+    "start": 27.079,
+    "end": 27.261,
+    "seg": 2
+   },
+   {
+    "text": "AI",
+    "src": 35.22,
+    "start": 27.261,
+    "end": 27.515,
+    "seg": 2
+   },
+   {
+    "text": "company",
+    "src": 35.82,
+    "start": 27.579,
+    "end": 28.033,
+    "seg": 3
+   },
+   {
+    "text": "name,",
+    "src": 36.32,
+    "start": 28.033,
+    "end": 28.361,
+    "seg": 3
+   },
+   {
+    "text": "client",
+    "src": 37.06,
+    "start": 28.706,
+    "end": 28.961,
+    "seg": 3
+   },
+   {
+    "text": "name,",
+    "src": 37.34,
+    "start": 28.961,
+    "end": 29.397,
+    "seg": 3
+   },
+   {
+    "text": "like",
+    "src": 38.18,
+    "start": 29.724,
+    "end": 30.324,
+    "seg": 3
+   },
+   {
+    "text": "information",
+    "src": 38.84,
+    "start": 30.324,
+    "end": 30.87,
+    "seg": 3
+   },
+   {
+    "text": "about",
+    "src": 39.44,
+    "start": 30.87,
+    "end": 31.215,
+    "seg": 3
+   },
+   {
+    "text": "budgets",
+    "src": 39.82,
+    "start": 31.215,
+    "end": 31.724,
+    "seg": 3
+   },
+   {
+    "text": "and",
+    "src": 40.38,
+    "start": 31.724,
+    "end": 31.997,
+    "seg": 3
+   },
+   {
+    "text": "all",
+    "src": 40.68,
+    "start": 31.997,
+    "end": 32.106,
+    "seg": 3
+   },
+   {
+    "text": "of",
+    "src": 40.8,
+    "start": 32.106,
+    "end": 32.179,
+    "seg": 3
+   },
+   {
+    "text": "that",
+    "src": 40.88,
+    "start": 32.179,
+    "end": 32.288,
+    "seg": 3
+   },
+   {
+    "text": "stuff.",
+    "src": 41.0,
+    "start": 32.288,
+    "end": 32.561,
+    "seg": 3
+   },
+   {
+    "text": "So",
+    "src": 41.5,
+    "start": 32.742,
+    "end": 32.888,
+    "seg": 3
+   },
+   {
+    "text": "it",
+    "src": 41.66,
+    "start": 32.888,
+    "end": 32.997,
+    "seg": 3
+   },
+   {
+    "text": "should",
+    "src": 41.78,
+    "start": 32.997,
+    "end": 33.07,
+    "seg": 3
+   },
+   {
+    "text": "be",
+    "src": 41.86,
+    "start": 33.07,
+    "end": 33.27,
+    "seg": 3
+   },
+   {
+    "text": "under",
+    "src": 42.08,
+    "start": 33.27,
+    "end": 33.506,
+    "seg": 3
+   },
+   {
+    "text": "NDA.",
+    "src": 42.34,
+    "start": 33.506,
+    "end": 33.761,
+    "seg": 3
+   }
+  ]
+ },
+ "brand": {
+  "slug": "mobidev",
+  "name": "MobiDev",
+  "tagline": "",
+  "colors": {
+   "primary": "#222222",
+   "accent": "#4AD57B",
+   "light": "#F7F7F7",
+   "text_on_primary": "#FFFFFF",
+   "text_on_accent": "#222222",
+   "extra": {
+    "white": "#FFFFFF",
+    "card": "#262626",
+    "card_border": "#4AD57B",
+    "risk": "#DE7356",
+    "backdrop": "brands/mobidev/backdrop-video-1080x1920.jpg",
+    "backdrop_cta": "brands/mobidev/backdrop-cta-1080x1920.jpg"
+   }
+  },
+  "fonts": {
+   "heading": {
+    "family": "Inter",
+    "weights": [
+     600,
+     700,
+     800,
+     900
+    ],
+    "source": "local",
+    "files": [
+     "brands/mobidev/Inter-SemiBold.woff2",
+     "brands/mobidev/Inter-Bold.woff2",
+     "brands/mobidev/Inter-ExtraBold.woff2",
+     "brands/mobidev/Inter-Black.woff2"
+    ]
+   },
+   "body": {
+    "family": "Open Sans",
+    "weights": [
+     500,
+     600,
+     700,
+     800
+    ],
+    "source": "local",
+    "files": [
+     "brands/mobidev/OpenSans-Medium.woff2",
+     "brands/mobidev/OpenSans-SemiBold.woff2",
+     "brands/mobidev/OpenSans-Bold.woff2",
+     "brands/mobidev/OpenSans-ExtraBold.woff2"
+    ]
+   }
+  },
+  "logos": {
+   "on_light": "brands/mobidev/mobidev-logo.png",
+   "on_dark": "brands/mobidev/mobidev-logo-white.svg"
+  },
+  "motion": "calm",
+  "tone": {
+   "preset": "expert",
+   "label": "Expert, calm",
+   "loudness": "calm",
+   "overshoot": false,
+   "shake": false,
+   "scene_tone": "calm",
+   "scene_tones": [
+    "calm",
+    "feature",
+    "cinematic",
+    "deadpan"
+   ],
+   "full_scenes_max": 2,
+   "transitions": [
+    "cut",
+    "fade",
+    "whip",
+    "slide",
+    "flash"
+   ],
+   "flash_max": 2,
+   "whip_max": 3,
+   "sfx": "sparse"
+  },
+  "subtitles_default": "accent",
+  "style_default": "marker"
+ },
+ "inserts": [],
+ "subtitles": "accent",
+ "style": "brand",
+ "hideSubtitles": [
+  [
+   9.639,
+   14.439
+  ],
+  [
+   23.415,
+   30.615
+  ]
+ ],
+ "drift": true,
+ "hook": {
+  "text": "AI won't check that library",
+  "until": 9.54
+ },
+ "corner": false,
+ "endCard": null,
+ "framed": {
+  "window": [
+   0,
+   560,
+   1080,
+   960
+  ],
+  "label": null,
+  "source": [
+   1536,
+   888
+  ],
+  "radius": 0,
+  "field": "#222222"
+ },
+ "subtitlesTop": 1332,
+ "scenes": [
+  {
+   "id": "c01",
+   "type": "quote",
+   "mode": "overlay",
+   "start": 9.639,
+   "dur": 4.8,
+   "box": [
+    60,
+    240,
+    900,
+    300
+   ],
+   "source": {
+    "kind": "speech",
+    "ref": "37:12-37:16"
+   },
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "tone": "calm",
+   "text": {
+    "lines": [
+     "AI will do exactly",
+     "what you ask it to do"
+    ],
+    "accent": "exactly",
+    "label": "IEVGEN ZADOROZHNYI"
+   },
+   "hide_subtitles": true,
+   "risk": true
+  },
+  {
+   "id": "c02",
+   "type": "list",
+   "mode": "overlay",
+   "start": 23.415,
+   "dur": 7.2,
+   "box": [
+    60,
+    240,
+    900,
+    300
+   ],
+   "source": {
+    "kind": "speech",
+    "ref": "37:28-37:42"
+   },
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "tone": "calm",
+   "text": {
+    "lines": [
+     "Never share with AI"
+    ]
+   },
+   "items": [
+    {
+     "text": "Company names",
+     "t": 27.579
+    },
+    {
+     "text": "Client names",
+     "t": 28.706
+    }
+   ],
+   "hide_subtitles": true
+  }
+ ],
+ "sceneTone": "calm",
+ "outro": {
+  "text": "What do you never share with AI?",
+  "from": 31.27
+ }
+}

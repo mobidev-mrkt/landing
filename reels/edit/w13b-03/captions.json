@@ -1,0 +1,594 @@
+{
+ "duration": 31.433,
+ "segments": [
+  {
+   "i": 0,
+   "source": "main",
+   "src_start": 11.367,
+   "src_end": 14.767,
+   "out_start": 0.0,
+   "out_dur": 3.1,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 1,
+   "source": "main",
+   "src_start": 15.0,
+   "src_end": 46.167,
+   "out_start": 3.1,
+   "out_dur": 28.333,
+   "speed": 1.1,
+   "beat": ""
+  }
+ ],
+ "words": [
+  {
+   "text": "I",
+   "src": 11.64,
+   "start": 0.248,
+   "end": 0.648,
+   "seg": 0
+  },
+  {
+   "text": "would",
+   "src": 12.08,
+   "start": 0.648,
+   "end": 0.903,
+   "seg": 0
+  },
+  {
+   "text": "take",
+   "src": 12.36,
+   "start": 0.903,
+   "end": 1.267,
+   "seg": 0
+  },
+  {
+   "text": "a",
+   "src": 12.76,
+   "start": 1.267,
+   "end": 1.63,
+   "seg": 0
+  },
+  {
+   "text": "really",
+   "src": 13.16,
+   "start": 1.63,
+   "end": 1.939,
+   "seg": 0
+  },
+  {
+   "text": "skilled",
+   "src": 13.5,
+   "start": 1.939,
+   "end": 2.394,
+   "seg": 0
+  },
+  {
+   "text": "person",
+   "src": 14.0,
+   "start": 2.394,
+   "end": 3.012,
+   "seg": 0
+  },
+  {
+   "text": "who",
+   "src": 14.68,
+   "start": 3.1,
+   "end": 3.427,
+   "seg": 1
+  },
+  {
+   "text": "actually",
+   "src": 15.36,
+   "start": 3.427,
+   "end": 3.955,
+   "seg": 1
+  },
+  {
+   "text": "understands",
+   "src": 15.94,
+   "start": 3.955,
+   "end": 4.518,
+   "seg": 1
+  },
+  {
+   "text": "how",
+   "src": 16.56,
+   "start": 4.518,
+   "end": 4.755,
+   "seg": 1
+  },
+  {
+   "text": "to",
+   "src": 16.82,
+   "start": 4.755,
+   "end": 4.918,
+   "seg": 1
+  },
+  {
+   "text": "validate",
+   "src": 17.0,
+   "start": 4.918,
+   "end": 5.3,
+   "seg": 1
+  },
+  {
+   "text": "everything",
+   "src": 17.42,
+   "start": 5.3,
+   "end": 5.7,
+   "seg": 1
+  },
+  {
+   "text": "which",
+   "src": 17.86,
+   "start": 5.7,
+   "end": 6.136,
+   "seg": 1
+  },
+  {
+   "text": "AI",
+   "src": 18.34,
+   "start": 6.136,
+   "end": 6.609,
+   "seg": 1
+  },
+  {
+   "text": "gives",
+   "src": 18.86,
+   "start": 6.609,
+   "end": 7.191,
+   "seg": 1
+  },
+  {
+   "text": "me.",
+   "src": 19.5,
+   "start": 7.191,
+   "end": 7.464,
+   "seg": 1
+  },
+  {
+   "text": "If",
+   "src": 20.16,
+   "start": 7.791,
+   "end": 7.973,
+   "seg": 1
+  },
+  {
+   "text": "I",
+   "src": 20.36,
+   "start": 7.973,
+   "end": 8.118,
+   "seg": 1
+  },
+  {
+   "text": "can",
+   "src": 20.52,
+   "start": 8.118,
+   "end": 8.264,
+   "seg": 1
+  },
+  {
+   "text": "validate",
+   "src": 20.68,
+   "start": 8.264,
+   "end": 8.809,
+   "seg": 1
+  },
+  {
+   "text": "those",
+   "src": 21.28,
+   "start": 8.809,
+   "end": 9.264,
+   "seg": 1
+  },
+  {
+   "text": "relations,",
+   "src": 21.78,
+   "start": 9.264,
+   "end": 9.936,
+   "seg": 1
+  },
+  {
+   "text": "diagrams",
+   "src": 22.9,
+   "start": 10.282,
+   "end": 10.645,
+   "seg": 1
+  },
+  {
+   "text": "and",
+   "src": 23.3,
+   "start": 10.645,
+   "end": 10.991,
+   "seg": 1
+  },
+  {
+   "text": "documentation,",
+   "src": 23.68,
+   "start": 10.991,
+   "end": 11.536,
+   "seg": 1
+  },
+  {
+   "text": "I",
+   "src": 25.18,
+   "start": 12.355,
+   "end": 12.736,
+   "seg": 1
+  },
+  {
+   "text": "can",
+   "src": 25.6,
+   "start": 12.736,
+   "end": 13.009,
+   "seg": 1
+  },
+  {
+   "text": "see",
+   "src": 25.9,
+   "start": 13.009,
+   "end": 13.373,
+   "seg": 1
+  },
+  {
+   "text": "possible",
+   "src": 26.3,
+   "start": 13.373,
+   "end": 13.864,
+   "seg": 1
+  },
+  {
+   "text": "gaps",
+   "src": 26.84,
+   "start": 13.864,
+   "end": 14.155,
+   "seg": 1
+  },
+  {
+   "text": "there,",
+   "src": 27.16,
+   "start": 14.155,
+   "end": 14.518,
+   "seg": 1
+  },
+  {
+   "text": "possible",
+   "src": 27.56,
+   "start": 14.518,
+   "end": 15.136,
+   "seg": 1
+  },
+  {
+   "text": "hallucinations",
+   "src": 28.24,
+   "start": 15.136,
+   "end": 17.318,
+   "seg": 1
+  },
+  {
+   "text": "which",
+   "src": 30.64,
+   "start": 17.318,
+   "end": 17.627,
+   "seg": 1
+  },
+  {
+   "text": "AI",
+   "src": 30.98,
+   "start": 17.627,
+   "end": 17.773,
+   "seg": 1
+  },
+  {
+   "text": "could",
+   "src": 31.14,
+   "start": 17.773,
+   "end": 17.991,
+   "seg": 1
+  },
+  {
+   "text": "provide.",
+   "src": 31.38,
+   "start": 17.991,
+   "end": 18.409,
+   "seg": 1
+  },
+  {
+   "text": "And",
+   "src": 32.22,
+   "start": 18.755,
+   "end": 18.845,
+   "seg": 1
+  },
+  {
+   "text": "in",
+   "src": 32.32,
+   "start": 18.845,
+   "end": 18.955,
+   "seg": 1
+  },
+  {
+   "text": "this",
+   "src": 32.44,
+   "start": 18.955,
+   "end": 19.136,
+   "seg": 1
+  },
+  {
+   "text": "case,",
+   "src": 32.64,
+   "start": 19.136,
+   "end": 19.391,
+   "seg": 1
+  },
+  {
+   "text": "I",
+   "src": 33.0,
+   "start": 19.464,
+   "end": 19.627,
+   "seg": 1
+  },
+  {
+   "text": "can",
+   "src": 33.18,
+   "start": 19.627,
+   "end": 19.809,
+   "seg": 1
+  },
+  {
+   "text": "actually",
+   "src": 33.38,
+   "start": 19.809,
+   "end": 20.336,
+   "seg": 1
+  },
+  {
+   "text": "validate",
+   "src": 33.96,
+   "start": 20.336,
+   "end": 20.827,
+   "seg": 1
+  },
+  {
+   "text": "everything",
+   "src": 34.5,
+   "start": 20.827,
+   "end": 21.118,
+   "seg": 1
+  },
+  {
+   "text": "which",
+   "src": 34.82,
+   "start": 21.118,
+   "end": 21.391,
+   "seg": 1
+  },
+  {
+   "text": "AI",
+   "src": 35.12,
+   "start": 21.391,
+   "end": 21.555,
+   "seg": 1
+  },
+  {
+   "text": "gives",
+   "src": 35.3,
+   "start": 21.555,
+   "end": 21.845,
+   "seg": 1
+  },
+  {
+   "text": "me",
+   "src": 35.62,
+   "start": 21.845,
+   "end": 22.318,
+   "seg": 1
+  },
+  {
+   "text": "and",
+   "src": 36.14,
+   "start": 22.318,
+   "end": 22.573,
+   "seg": 1
+  },
+  {
+   "text": "write",
+   "src": 36.42,
+   "start": 22.573,
+   "end": 22.755,
+   "seg": 1
+  },
+  {
+   "text": "and",
+   "src": 36.62,
+   "start": 22.755,
+   "end": 23.118,
+   "seg": 1
+  },
+  {
+   "text": "use",
+   "src": 37.02,
+   "start": 23.118,
+   "end": 23.445,
+   "seg": 1
+  },
+  {
+   "text": "it",
+   "src": 37.38,
+   "start": 23.445,
+   "end": 23.609,
+   "seg": 1
+  },
+  {
+   "text": "in",
+   "src": 37.56,
+   "start": 23.609,
+   "end": 23.7,
+   "seg": 1
+  },
+  {
+   "text": "the",
+   "src": 37.66,
+   "start": 23.7,
+   "end": 23.827,
+   "seg": 1
+  },
+  {
+   "text": "right",
+   "src": 37.8,
+   "start": 23.827,
+   "end": 23.991,
+   "seg": 1
+  },
+  {
+   "text": "way",
+   "src": 37.98,
+   "start": 23.991,
+   "end": 24.318,
+   "seg": 1
+  },
+  {
+   "text": "to",
+   "src": 38.34,
+   "start": 24.318,
+   "end": 24.827,
+   "seg": 1
+  },
+  {
+   "text": "document",
+   "src": 38.9,
+   "start": 24.827,
+   "end": 25.227,
+   "seg": 1
+  },
+  {
+   "text": "everything",
+   "src": 39.34,
+   "start": 25.227,
+   "end": 25.609,
+   "seg": 1
+  },
+  {
+   "text": "and",
+   "src": 39.76,
+   "start": 25.609,
+   "end": 26.264,
+   "seg": 1
+  },
+  {
+   "text": "have",
+   "src": 40.48,
+   "start": 26.264,
+   "end": 26.7,
+   "seg": 1
+  },
+  {
+   "text": "an",
+   "src": 40.96,
+   "start": 26.7,
+   "end": 26.9,
+   "seg": 1
+  },
+  {
+   "text": "understanding",
+   "src": 41.18,
+   "start": 26.9,
+   "end": 27.336,
+   "seg": 1
+  },
+  {
+   "text": "what",
+   "src": 41.66,
+   "start": 27.336,
+   "end": 28.064,
+   "seg": 1
+  },
+  {
+   "text": "I'll",
+   "src": 42.46,
+   "start": 28.064,
+   "end": 28.536,
+   "seg": 1
+  },
+  {
+   "text": "have",
+   "src": 42.98,
+   "start": 28.536,
+   "end": 28.773,
+   "seg": 1
+  },
+  {
+   "text": "to",
+   "src": 43.24,
+   "start": 28.773,
+   "end": 29.136,
+   "seg": 1
+  },
+  {
+   "text": "deal",
+   "src": 43.64,
+   "start": 29.136,
+   "end": 29.373,
+   "seg": 1
+  },
+  {
+   "text": "with",
+   "src": 43.9,
+   "start": 29.373,
+   "end": 29.682,
+   "seg": 1
+  },
+  {
+   "text": "and",
+   "src": 44.24,
+   "start": 29.682,
+   "end": 30.064,
+   "seg": 1
+  },
+  {
+   "text": "what",
+   "src": 44.66,
+   "start": 30.064,
+   "end": 30.227,
+   "seg": 1
+  },
+  {
+   "text": "I'll",
+   "src": 44.84,
+   "start": 30.227,
+   "end": 30.445,
+   "seg": 1
+  },
+  {
+   "text": "have",
+   "src": 45.08,
+   "start": 30.445,
+   "end": 30.573,
+   "seg": 1
+  },
+  {
+   "text": "to",
+   "src": 45.22,
+   "start": 30.573,
+   "end": 30.791,
+   "seg": 1
+  },
+  {
+   "text": "work",
+   "src": 45.46,
+   "start": 30.791,
+   "end": 31.027,
+   "seg": 1
+  },
+  {
+   "text": "with.",
+   "src": 45.72,
+   "start": 31.027,
+   "end": 31.409,
+   "seg": 1
+  }
+ ]
+}
