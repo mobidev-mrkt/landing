@@ -1,0 +1,482 @@
+{
+ "duration": 29.033,
+ "segments": [
+  {
+   "i": 0,
+   "source": "main",
+   "src_start": 20.167,
+   "src_end": 41.133,
+   "out_start": 0.0,
+   "out_dur": 19.067,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 1,
+   "source": "main",
+   "src_start": 7.933,
+   "src_end": 18.9,
+   "out_start": 19.067,
+   "out_dur": 9.967,
+   "speed": 1.1,
+   "beat": ""
+  }
+ ],
+ "words": [
+  {
+   "text": "he",
+   "src": 20.2,
+   "start": 0.03,
+   "end": 0.139,
+   "seg": 0
+  },
+  {
+   "text": "has",
+   "src": 20.32,
+   "start": 0.139,
+   "end": 0.285,
+   "seg": 0
+  },
+  {
+   "text": "actually",
+   "src": 20.48,
+   "start": 0.285,
+   "end": 0.739,
+   "seg": 0
+  },
+  {
+   "text": "faced",
+   "src": 20.98,
+   "start": 0.739,
+   "end": 1.376,
+   "seg": 0
+  },
+  {
+   "text": "the",
+   "src": 21.68,
+   "start": 1.376,
+   "end": 1.885,
+   "seg": 0
+  },
+  {
+   "text": "high",
+   "src": 22.24,
+   "start": 1.885,
+   "end": 2.158,
+   "seg": 0
+  },
+  {
+   "text": "user",
+   "src": 22.54,
+   "start": 2.158,
+   "end": 2.667,
+   "seg": 0
+  },
+  {
+   "text": "churn",
+   "src": 23.1,
+   "start": 2.667,
+   "end": 3.212,
+   "seg": 0
+  },
+  {
+   "text": "level",
+   "src": 23.7,
+   "start": 3.212,
+   "end": 3.83,
+   "seg": 0
+  },
+  {
+   "text": "due",
+   "src": 24.38,
+   "start": 3.83,
+   "end": 4.23,
+   "seg": 0
+  },
+  {
+   "text": "to",
+   "src": 24.82,
+   "start": 4.23,
+   "end": 4.467,
+   "seg": 0
+  },
+  {
+   "text": "safety concerns.",
+   "src": 25.08,
+   "start": 4.467,
+   "end": 4.739,
+   "seg": 0
+  },
+  {
+   "text": "There",
+   "src": 25.94,
+   "start": 5.248,
+   "end": 5.521,
+   "seg": 0
+  },
+  {
+   "text": "was",
+   "src": 26.24,
+   "start": 5.521,
+   "end": 6.103,
+   "seg": 0
+  },
+  {
+   "text": "also",
+   "src": 26.88,
+   "start": 6.103,
+   "end": 6.376,
+   "seg": 0
+  },
+  {
+   "text": "a",
+   "src": 27.18,
+   "start": 6.376,
+   "end": 6.448,
+   "seg": 0
+  },
+  {
+   "text": "lack",
+   "src": 27.26,
+   "start": 6.448,
+   "end": 6.594,
+   "seg": 0
+  },
+  {
+   "text": "of",
+   "src": 27.42,
+   "start": 6.594,
+   "end": 6.885,
+   "seg": 0
+  },
+  {
+   "text": "personalization,",
+   "src": 27.74,
+   "start": 6.885,
+   "end": 7.976,
+   "seg": 0
+  },
+  {
+   "text": "not",
+   "src": 30.68,
+   "start": 9.558,
+   "end": 9.794,
+   "seg": 0
+  },
+  {
+   "text": "an",
+   "src": 30.94,
+   "start": 9.794,
+   "end": 10.139,
+   "seg": 0
+  },
+  {
+   "text": "advanced",
+   "src": 31.32,
+   "start": 10.139,
+   "end": 10.576,
+   "seg": 0
+  },
+  {
+   "text": "guidance.",
+   "src": 31.8,
+   "start": 10.576,
+   "end": 11.194,
+   "seg": 0
+  },
+  {
+   "text": "So",
+   "src": 33.22,
+   "start": 11.867,
+   "end": 12.012,
+   "seg": 0
+  },
+  {
+   "text": "he",
+   "src": 33.38,
+   "start": 12.012,
+   "end": 12.521,
+   "seg": 0
+  },
+  {
+   "text": "decided",
+   "src": 33.94,
+   "start": 12.521,
+   "end": 12.994,
+   "seg": 0
+  },
+  {
+   "text": "to",
+   "src": 34.46,
+   "start": 12.994,
+   "end": 13.194,
+   "seg": 0
+  },
+  {
+   "text": "address",
+   "src": 34.68,
+   "start": 13.194,
+   "end": 13.594,
+   "seg": 0
+  },
+  {
+   "text": "these",
+   "src": 35.12,
+   "start": 13.594,
+   "end": 13.939,
+   "seg": 0
+  },
+  {
+   "text": "issues",
+   "src": 35.5,
+   "start": 13.939,
+   "end": 14.23,
+   "seg": 0
+  },
+  {
+   "text": "and",
+   "src": 35.82,
+   "start": 14.23,
+   "end": 14.448,
+   "seg": 0
+  },
+  {
+   "text": "we",
+   "src": 36.06,
+   "start": 14.448,
+   "end": 14.594,
+   "seg": 0
+  },
+  {
+   "text": "have",
+   "src": 36.22,
+   "start": 14.594,
+   "end": 14.812,
+   "seg": 0
+  },
+  {
+   "text": "helped",
+   "src": 36.46,
+   "start": 14.812,
+   "end": 15.176,
+   "seg": 0
+  },
+  {
+   "text": "him",
+   "src": 36.86,
+   "start": 15.176,
+   "end": 15.594,
+   "seg": 0
+  },
+  {
+   "text": "to",
+   "src": 37.32,
+   "start": 15.594,
+   "end": 15.812,
+   "seg": 0
+  },
+  {
+   "text": "cover",
+   "src": 37.56,
+   "start": 15.812,
+   "end": 16.103,
+   "seg": 0
+  },
+  {
+   "text": "those",
+   "src": 37.88,
+   "start": 16.103,
+   "end": 16.448,
+   "seg": 0
+  },
+  {
+   "text": "with",
+   "src": 38.26,
+   "start": 16.448,
+   "end": 16.921,
+   "seg": 0
+  },
+  {
+   "text": "actually",
+   "src": 38.78,
+   "start": 16.921,
+   "end": 17.321,
+   "seg": 0
+  },
+  {
+   "text": "human",
+   "src": 39.22,
+   "start": 17.321,
+   "end": 17.521,
+   "seg": 0
+  },
+  {
+   "text": "pose",
+   "src": 39.44,
+   "start": 17.521,
+   "end": 17.776,
+   "seg": 0
+  },
+  {
+   "text": "estimation",
+   "src": 39.72,
+   "start": 17.776,
+   "end": 18.285,
+   "seg": 0
+  },
+  {
+   "text": "implementation.",
+   "src": 40.28,
+   "start": 18.285,
+   "end": 18.812,
+   "seg": 0
+  },
+  {
+   "text": "the",
+   "src": 7.16,
+   "start": 19.067,
+   "end": 19.618,
+   "seg": 1
+  },
+  {
+   "text": "challenge",
+   "src": 8.54,
+   "start": 19.618,
+   "end": 20.182,
+   "seg": 1
+  },
+  {
+   "text": "which",
+   "src": 9.16,
+   "start": 20.182,
+   "end": 20.545,
+   "seg": 1
+  },
+  {
+   "text": "our",
+   "src": 9.56,
+   "start": 20.545,
+   "end": 20.836,
+   "seg": 1
+  },
+  {
+   "text": "client",
+   "src": 9.88,
+   "start": 20.836,
+   "end": 21.255,
+   "seg": 1
+  },
+  {
+   "text": "faced",
+   "src": 10.34,
+   "start": 21.255,
+   "end": 21.764,
+   "seg": 1
+  },
+  {
+   "text": "here",
+   "src": 10.9,
+   "start": 21.764,
+   "end": 22.309,
+   "seg": 1
+  },
+  {
+   "text": "is",
+   "src": 11.5,
+   "start": 22.309,
+   "end": 22.655,
+   "seg": 1
+  },
+  {
+   "text": "very",
+   "src": 11.88,
+   "start": 22.655,
+   "end": 23.091,
+   "seg": 1
+  },
+  {
+   "text": "very",
+   "src": 12.36,
+   "start": 23.091,
+   "end": 23.436,
+   "seg": 1
+  },
+  {
+   "text": "common",
+   "src": 12.74,
+   "start": 23.436,
+   "end": 23.782,
+   "seg": 1
+  },
+  {
+   "text": "for",
+   "src": 13.12,
+   "start": 23.782,
+   "end": 24.4,
+   "seg": 1
+  },
+  {
+   "text": "numerous",
+   "src": 13.8,
+   "start": 24.4,
+   "end": 25.109,
+   "seg": 1
+  },
+  {
+   "text": "different",
+   "src": 14.58,
+   "start": 25.109,
+   "end": 26.109,
+   "seg": 1
+  },
+  {
+   "text": "applications",
+   "src": 15.68,
+   "start": 26.109,
+   "end": 26.836,
+   "seg": 1
+  },
+  {
+   "text": "within",
+   "src": 16.48,
+   "start": 26.836,
+   "end": 27.2,
+   "seg": 1
+  },
+  {
+   "text": "the",
+   "src": 16.88,
+   "start": 27.2,
+   "end": 27.418,
+   "seg": 1
+  },
+  {
+   "text": "fitness",
+   "src": 17.12,
+   "start": 27.418,
+   "end": 27.818,
+   "seg": 1
+  },
+  {
+   "text": "and",
+   "src": 17.56,
+   "start": 27.818,
+   "end": 28.109,
+   "seg": 1
+  },
+  {
+   "text": "sports",
+   "src": 17.88,
+   "start": 28.109,
+   "end": 28.382,
+   "seg": 1
+  },
+  {
+   "text": "domains.",
+   "src": 18.18,
+   "start": 28.382,
+   "end": 28.818,
+   "seg": 1
+  }
+ ]
+}

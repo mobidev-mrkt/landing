@@ -1,0 +1,177 @@
+{
+ "cam": null,
+ "sub": [
+  1250,
+  1430
+ ],
+ "margin": 60,
+ "frame": [
+  0,
+  560,
+  1080,
+  960
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 5.248,
+   "face": [
+    1016,
+    819,
+    23,
+    29
+   ],
+   "ceiling": [
+    560,
+    759
+   ],
+   "chest": [
+    908,
+    1230
+   ],
+   "left": 956,
+   "right": 0,
+   "sub_ok": true,
+   "cut_top": false
+  },
+  {
+   "id": "s02",
+   "start": 5.248,
+   "end": 9.558,
+   "face": [
+    1016,
+    818,
+    23,
+    30
+   ],
+   "ceiling": [
+    560,
+    758
+   ],
+   "chest": [
+    908,
+    1230
+   ],
+   "left": 956,
+   "right": 0,
+   "sub_ok": true,
+   "cut_top": false
+  },
+  {
+   "id": "s03",
+   "start": 9.558,
+   "end": 11.867,
+   "face": [
+    1016,
+    818,
+    23,
+    30
+   ],
+   "ceiling": [
+    560,
+    758
+   ],
+   "chest": [
+    908,
+    1230
+   ],
+   "left": 956,
+   "right": 0,
+   "sub_ok": true,
+   "cut_top": false
+  },
+  {
+   "id": "s04",
+   "start": 11.867,
+   "end": 16.103,
+   "face": [
+    1016,
+    819,
+    23,
+    29
+   ],
+   "ceiling": [
+    560,
+    759
+   ],
+   "chest": [
+    908,
+    1230
+   ],
+   "left": 956,
+   "right": 0,
+   "sub_ok": true,
+   "cut_top": false
+  },
+  {
+   "id": "s05",
+   "start": 16.103,
+   "end": 19.067,
+   "face": [
+    1016,
+    819,
+    23,
+    29
+   ],
+   "ceiling": [
+    560,
+    759
+   ],
+   "chest": [
+    908,
+    1230
+   ],
+   "left": 956,
+   "right": 0,
+   "sub_ok": true,
+   "cut_top": false
+  },
+  {
+   "id": "s06",
+   "start": 19.067,
+   "end": 23.436,
+   "face": [
+    1016,
+    819,
+    23,
+    29
+   ],
+   "ceiling": [
+    560,
+    759
+   ],
+   "chest": [
+    908,
+    1230
+   ],
+   "left": 956,
+   "right": 0,
+   "sub_ok": true,
+   "cut_top": false
+  },
+  {
+   "id": "s07",
+   "start": 23.436,
+   "end": 29.033,
+   "face": [
+    1016,
+    819,
+    23,
+    29
+   ],
+   "ceiling": [
+    560,
+    759
+   ],
+   "chest": [
+    908,
+    1230
+   ],
+   "left": 956,
+   "right": 0,
+   "sub_ok": true,
+   "cut_top": false
+  }
+ ]
+}

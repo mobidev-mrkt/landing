@@ -1,0 +1,537 @@
+{
+ "duration": 29.233,
+ "segments": [
+  {
+   "i": 0,
+   "source": "main",
+   "src_start": 61.1,
+   "src_end": 66.033,
+   "out_start": 0.0,
+   "out_dur": 4.5,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 1,
+   "source": "main",
+   "src_start": 75.067,
+   "src_end": 82.067,
+   "out_start": 4.5,
+   "out_dur": 6.367,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 2,
+   "source": "main",
+   "src_start": 5.0,
+   "src_end": 11.033,
+   "out_start": 10.867,
+   "out_dur": 5.5,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 3,
+   "source": "main",
+   "src_start": 11.267,
+   "src_end": 25.433,
+   "out_start": 16.367,
+   "out_dur": 12.867,
+   "speed": 1.1,
+   "beat": ""
+  }
+ ],
+ "words": [
+  {
+   "text": "for",
+   "src": 61.3,
+   "start": 0.182,
+   "end": 0.255,
+   "seg": 0
+  },
+  {
+   "text": "instance,",
+   "src": 61.3,
+   "start": 0.182,
+   "end": 0.491,
+   "seg": 0
+  },
+  {
+   "text": "23%",
+   "src": 61.74,
+   "start": 0.582,
+   "end": 1.109,
+   "seg": 0
+  },
+  {
+   "text": "fewer",
+   "src": 62.88,
+   "start": 1.618,
+   "end": 2.309,
+   "seg": 0
+  },
+  {
+   "text": "injury-related",
+   "src": 63.64,
+   "start": 2.309,
+   "end": 3.473,
+   "seg": 0
+  },
+  {
+   "text": "clinic",
+   "src": 64.92,
+   "start": 3.473,
+   "end": 4.055,
+   "seg": 0
+  },
+  {
+   "text": "visits,",
+   "src": 65.56,
+   "start": 4.055,
+   "end": 4.382,
+   "seg": 0
+  },
+  {
+   "text": "you",
+   "src": 75.12,
+   "start": 4.548,
+   "end": 4.621,
+   "seg": 1
+  },
+  {
+   "text": "can",
+   "src": 75.16,
+   "start": 4.585,
+   "end": 4.821,
+   "seg": 1
+  },
+  {
+   "text": "expect",
+   "src": 75.42,
+   "start": 4.821,
+   "end": 5.548,
+   "seg": 1
+  },
+  {
+   "text": "plus",
+   "src": 76.22,
+   "start": 5.548,
+   "end": 6.094,
+   "seg": 1
+  },
+  {
+   "text": "30%",
+   "src": 76.82,
+   "start": 6.094,
+   "end": 6.439,
+   "seg": 1
+  },
+  {
+   "text": "of",
+   "src": 78.24,
+   "start": 7.385,
+   "end": 7.694,
+   "seg": 1
+  },
+  {
+   "text": "revenue",
+   "src": 78.58,
+   "start": 7.694,
+   "end": 8.039,
+   "seg": 1
+  },
+  {
+   "text": "per",
+   "src": 78.96,
+   "start": 8.039,
+   "end": 8.367,
+   "seg": 1
+  },
+  {
+   "text": "user",
+   "src": 79.32,
+   "start": 8.367,
+   "end": 8.748,
+   "seg": 1
+  },
+  {
+   "text": "when",
+   "src": 79.74,
+   "start": 8.748,
+   "end": 8.985,
+   "seg": 1
+  },
+  {
+   "text": "you",
+   "src": 80.0,
+   "start": 8.985,
+   "end": 9.239,
+   "seg": 1
+  },
+  {
+   "text": "implement",
+   "src": 80.28,
+   "start": 9.239,
+   "end": 9.585,
+   "seg": 1
+  },
+  {
+   "text": "the",
+   "src": 80.66,
+   "start": 9.585,
+   "end": 9.821,
+   "seg": 1
+  },
+  {
+   "text": "human",
+   "src": 80.92,
+   "start": 9.821,
+   "end": 10.003,
+   "seg": 1
+  },
+  {
+   "text": "pose",
+   "src": 81.12,
+   "start": 10.003,
+   "end": 10.258,
+   "seg": 1
+  },
+  {
+   "text": "estimation.",
+   "src": 81.4,
+   "start": 10.258,
+   "end": 10.73,
+   "seg": 1
+  },
+  {
+   "text": "actually",
+   "src": 5.3,
+   "start": 11.139,
+   "end": 11.412,
+   "seg": 2
+  },
+  {
+   "text": "safety",
+   "src": 5.6,
+   "start": 11.412,
+   "end": 11.758,
+   "seg": 2
+  },
+  {
+   "text": "isn't",
+   "src": 5.98,
+   "start": 11.758,
+   "end": 12.303,
+   "seg": 2
+  },
+  {
+   "text": "just",
+   "src": 6.58,
+   "start": 12.303,
+   "end": 12.812,
+   "seg": 2
+  },
+  {
+   "text": "a",
+   "src": 7.14,
+   "start": 12.812,
+   "end": 12.994,
+   "seg": 2
+  },
+  {
+   "text": "moral",
+   "src": 7.34,
+   "start": 12.994,
+   "end": 13.212,
+   "seg": 2
+  },
+  {
+   "text": "obligation.",
+   "src": 7.58,
+   "start": 13.212,
+   "end": 13.848,
+   "seg": 2
+  },
+  {
+   "text": "So",
+   "src": 8.5,
+   "start": 14.048,
+   "end": 14.121,
+   "seg": 2
+  },
+  {
+   "text": "to",
+   "src": 8.54,
+   "start": 14.085,
+   "end": 14.194,
+   "seg": 2
+  },
+  {
+   "text": "say,",
+   "src": 8.66,
+   "start": 14.194,
+   "end": 14.394,
+   "seg": 2
+  },
+  {
+   "text": "yeah,",
+   "src": 9.04,
+   "start": 14.539,
+   "end": 14.63,
+   "seg": 2
+  },
+  {
+   "text": "it's",
+   "src": 9.14,
+   "start": 14.63,
+   "end": 15.012,
+   "seg": 2
+  },
+  {
+   "text": "a",
+   "src": 9.56,
+   "start": 15.012,
+   "end": 15.212,
+   "seg": 2
+  },
+  {
+   "text": "core",
+   "src": 9.78,
+   "start": 15.212,
+   "end": 15.376,
+   "seg": 2
+  },
+  {
+   "text": "business",
+   "src": 9.96,
+   "start": 15.376,
+   "end": 15.794,
+   "seg": 2
+  },
+  {
+   "text": "strategy,",
+   "src": 10.42,
+   "start": 15.794,
+   "end": 16.352,
+   "seg": 2
+  },
+  {
+   "text": "but",
+   "src": 11.56,
+   "start": 16.633,
+   "end": 16.779,
+   "seg": 3
+  },
+  {
+   "text": "using",
+   "src": 11.72,
+   "start": 16.779,
+   "end": 17.124,
+   "seg": 3
+  },
+  {
+   "text": "human",
+   "src": 12.1,
+   "start": 17.124,
+   "end": 17.397,
+   "seg": 3
+  },
+  {
+   "text": "pose",
+   "src": 12.4,
+   "start": 17.397,
+   "end": 17.652,
+   "seg": 3
+  },
+  {
+   "text": "estimation",
+   "src": 12.68,
+   "start": 17.652,
+   "end": 18.324,
+   "seg": 3
+  },
+  {
+   "text": "to",
+   "src": 13.42,
+   "start": 18.324,
+   "end": 19.07,
+   "seg": 3
+  },
+  {
+   "text": "safely",
+   "src": 14.24,
+   "start": 19.07,
+   "end": 19.433,
+   "seg": 3
+  },
+  {
+   "text": "onboard",
+   "src": 14.64,
+   "start": 19.433,
+   "end": 20.015,
+   "seg": 3
+  },
+  {
+   "text": "beginners",
+   "src": 15.28,
+   "start": 20.015,
+   "end": 20.579,
+   "seg": 3
+  },
+  {
+   "text": "at",
+   "src": 15.9,
+   "start": 20.579,
+   "end": 20.942,
+   "seg": 3
+  },
+  {
+   "text": "scale,",
+   "src": 16.3,
+   "start": 20.942,
+   "end": 21.252,
+   "seg": 3
+  },
+  {
+   "text": "we",
+   "src": 17.08,
+   "start": 21.652,
+   "end": 21.742,
+   "seg": 3
+  },
+  {
+   "text": "build",
+   "src": 17.18,
+   "start": 21.742,
+   "end": 21.942,
+   "seg": 3
+  },
+  {
+   "text": "the",
+   "src": 17.4,
+   "start": 21.942,
+   "end": 22.252,
+   "seg": 3
+  },
+  {
+   "text": "trust,",
+   "src": 17.74,
+   "start": 22.252,
+   "end": 22.597,
+   "seg": 3
+  },
+  {
+   "text": "which",
+   "src": 18.28,
+   "start": 22.742,
+   "end": 22.924,
+   "seg": 3
+  },
+  {
+   "text": "is",
+   "src": 18.48,
+   "start": 22.924,
+   "end": 23.161,
+   "seg": 3
+  },
+  {
+   "text": "necessary",
+   "src": 18.74,
+   "start": 23.161,
+   "end": 23.524,
+   "seg": 3
+  },
+  {
+   "text": "to",
+   "src": 19.14,
+   "start": 23.524,
+   "end": 23.833,
+   "seg": 3
+  },
+  {
+   "text": "keep",
+   "src": 19.48,
+   "start": 23.833,
+   "end": 24.052,
+   "seg": 3
+  },
+  {
+   "text": "users",
+   "src": 19.72,
+   "start": 24.052,
+   "end": 24.47,
+   "seg": 3
+  },
+  {
+   "text": "coming",
+   "src": 20.18,
+   "start": 24.47,
+   "end": 24.888,
+   "seg": 3
+  },
+  {
+   "text": "back,",
+   "src": 20.64,
+   "start": 24.888,
+   "end": 25.342,
+   "seg": 3
+  },
+  {
+   "text": "which",
+   "src": 21.42,
+   "start": 25.597,
+   "end": 25.942,
+   "seg": 3
+  },
+  {
+   "text": "directly",
+   "src": 21.8,
+   "start": 25.942,
+   "end": 26.452,
+   "seg": 3
+  },
+  {
+   "text": "drives",
+   "src": 22.36,
+   "start": 26.452,
+   "end": 26.997,
+   "seg": 3
+  },
+  {
+   "text": "them",
+   "src": 22.96,
+   "start": 26.997,
+   "end": 27.415,
+   "seg": 3
+  },
+  {
+   "text": "long-term",
+   "src": 23.42,
+   "start": 27.415,
+   "end": 27.852,
+   "seg": 3
+  },
+  {
+   "text": "retention",
+   "src": 23.9,
+   "start": 27.852,
+   "end": 28.397,
+   "seg": 3
+  },
+  {
+   "text": "and",
+   "src": 24.5,
+   "start": 28.397,
+   "end": 28.815,
+   "seg": 3
+  },
+  {
+   "text": "revenue.",
+   "src": 24.96,
+   "start": 28.815,
+   "end": 29.197,
+   "seg": 3
+  }
+ ]
+}

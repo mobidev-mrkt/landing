@@ -1,0 +1,56 @@
+{
+ "version": 1,
+ "sources": {
+  "main": "/home/user/landing/reels/source/w10-10.mp4"
+ },
+ "speed": 1.1,
+ "speeds": {
+  "main": 1.1
+ },
+ "grade": "colorchannelmixer=rr=1.12:bb=0.94",
+ "ranges": [
+  {
+   "source": "main",
+   "start": 32.6,
+   "end": 39.967,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "source": "main",
+   "start": 40.633,
+   "end": 48.667,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "source": "main",
+   "start": 49.133,
+   "end": 53.8,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "source": "main",
+   "start": 6.267,
+   "end": 8.167,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "source": "main",
+   "start": 9.2,
+   "end": 22.467,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "source": "main",
+   "start": 55.767,
+   "end": 63.633,
+   "speed": 1.1,
+   "beat": ""
+  }
+ ],
+ "total_duration_s": 39.2
+}

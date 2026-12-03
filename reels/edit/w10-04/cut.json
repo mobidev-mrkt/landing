@@ -1,0 +1,43 @@
+{
+ "fps": 30,
+ "speed": 1.1,
+ "scale": "auto",
+ "sources": {
+  "main": {
+   "file": "source/w10-04.mp4",
+   "transcript": "edit/w10-04/transcripts/w10-04.json"
+  }
+ },
+ "ranges": [
+  {
+   "start": 4.233,
+   "end": 11.767
+  },
+  {
+   "start": 12.3,
+   "end": 35.867
+  }
+ ],
+ "fix": {
+  "pottings.": "tokens.",
+  "multi-modal": "multimodal",
+  "GPT,": "ChatGPT,"
+ },
+ "fix_at": [
+  {
+   "text": "just",
+   "at": 23.14,
+   "to": ""
+  },
+  {
+   "text": "If",
+   "at": 29.22,
+   "to": ""
+  },
+  {
+   "text": "you",
+   "at": 29.34,
+   "to": "You"
+  }
+ ]
+}

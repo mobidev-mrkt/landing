@@ -1,0 +1,614 @@
+{
+ "duration": 28.633,
+ "segments": [
+  {
+   "i": 0,
+   "source": "main",
+   "src_start": 9.6,
+   "src_end": 15.667,
+   "out_start": 0.0,
+   "out_dur": 5.5,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 1,
+   "source": "main",
+   "src_start": 15.9,
+   "src_end": 20.833,
+   "out_start": 5.5,
+   "out_dur": 4.5,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 2,
+   "source": "main",
+   "src_start": 197.6,
+   "src_end": 212.033,
+   "out_start": 10.0,
+   "out_dur": 13.133,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 3,
+   "source": "main",
+   "src_start": 212.3,
+   "src_end": 218.333,
+   "out_start": 23.133,
+   "out_dur": 5.5,
+   "speed": 1.1,
+   "beat": ""
+  }
+ ],
+ "words": [
+  {
+   "text": "Okay,",
+   "src": 9.82,
+   "start": 0.2,
+   "end": 0.709,
+   "seg": 0
+  },
+  {
+   "text": "somebody's",
+   "src": 10.38,
+   "start": 0.709,
+   "end": 1.218,
+   "seg": 0
+  },
+  {
+   "text": "cheating.",
+   "src": 10.94,
+   "start": 1.218,
+   "end": 1.491,
+   "seg": 0
+  },
+  {
+   "text": "Yeah,",
+   "src": 12.14,
+   "start": 2.309,
+   "end": 2.727,
+   "seg": 0
+  },
+  {
+   "text": "I",
+   "src": 12.68,
+   "start": 2.8,
+   "end": 3.091,
+   "seg": 0
+  },
+  {
+   "text": "used",
+   "src": 13.0,
+   "start": 3.091,
+   "end": 3.291,
+   "seg": 0
+  },
+  {
+   "text": "the",
+   "src": 13.22,
+   "start": 3.291,
+   "end": 3.509,
+   "seg": 0
+  },
+  {
+   "text": "same",
+   "src": 13.46,
+   "start": 3.509,
+   "end": 3.655,
+   "seg": 0
+  },
+  {
+   "text": "algorithm,",
+   "src": 13.62,
+   "start": 3.655,
+   "end": 4.182,
+   "seg": 0
+  },
+  {
+   "text": "but",
+   "src": 14.48,
+   "start": 4.436,
+   "end": 5.182,
+   "seg": 0
+  },
+  {
+   "text": "I",
+   "src": 15.3,
+   "start": 5.5,
+   "end": 6.064,
+   "seg": 1
+  },
+  {
+   "text": "actually",
+   "src": 16.52,
+   "start": 6.064,
+   "end": 6.464,
+   "seg": 1
+  },
+  {
+   "text": "just",
+   "src": 16.96,
+   "start": 6.464,
+   "end": 7.027,
+   "seg": 1
+  },
+  {
+   "text": "moved",
+   "src": 17.58,
+   "start": 7.027,
+   "end": 7.191,
+   "seg": 1
+  },
+  {
+   "text": "my",
+   "src": 17.76,
+   "start": 7.191,
+   "end": 7.409,
+   "seg": 1
+  },
+  {
+   "text": "hands",
+   "src": 18.0,
+   "start": 7.409,
+   "end": 7.536,
+   "seg": 1
+  },
+  {
+   "text": "like",
+   "src": 18.14,
+   "start": 7.536,
+   "end": 7.791,
+   "seg": 1
+  },
+  {
+   "text": "that",
+   "src": 18.42,
+   "start": 7.791,
+   "end": 7.936,
+   "seg": 1
+  },
+  {
+   "text": "and",
+   "src": 18.58,
+   "start": 7.936,
+   "end": 8.082,
+   "seg": 1
+  },
+  {
+   "text": "it",
+   "src": 18.74,
+   "start": 8.082,
+   "end": 8.282,
+   "seg": 1
+  },
+  {
+   "text": "still",
+   "src": 18.96,
+   "start": 8.282,
+   "end": 8.5,
+   "seg": 1
+  },
+  {
+   "text": "counted",
+   "src": 19.2,
+   "start": 8.5,
+   "end": 8.755,
+   "seg": 1
+  },
+  {
+   "text": "as",
+   "src": 19.48,
+   "start": 8.755,
+   "end": 9.082,
+   "seg": 1
+  },
+  {
+   "text": "a",
+   "src": 19.84,
+   "start": 9.082,
+   "end": 9.173,
+   "seg": 1
+  },
+  {
+   "text": "squat.",
+   "src": 19.94,
+   "start": 9.173,
+   "end": 9.427,
+   "seg": 1
+  },
+  {
+   "text": "and",
+   "src": 197.68,
+   "start": 10.073,
+   "end": 10.182,
+   "seg": 2
+  },
+  {
+   "text": "here",
+   "src": 197.8,
+   "start": 10.182,
+   "end": 10.382,
+   "seg": 2
+  },
+  {
+   "text": "is",
+   "src": 198.02,
+   "start": 10.382,
+   "end": 10.564,
+   "seg": 2
+  },
+  {
+   "text": "how",
+   "src": 198.22,
+   "start": 10.564,
+   "end": 10.909,
+   "seg": 2
+  },
+  {
+   "text": "this",
+   "src": 198.6,
+   "start": 10.909,
+   "end": 11.327,
+   "seg": 2
+  },
+  {
+   "text": "classification",
+   "src": 199.06,
+   "start": 11.327,
+   "end": 12.055,
+   "seg": 2
+  },
+  {
+   "text": "model",
+   "src": 199.86,
+   "start": 12.055,
+   "end": 12.345,
+   "seg": 2
+  },
+  {
+   "text": "works",
+   "src": 200.18,
+   "start": 12.345,
+   "end": 12.6,
+   "seg": 2
+  },
+  {
+   "text": "on",
+   "src": 200.46,
+   "start": 12.6,
+   "end": 12.891,
+   "seg": 2
+  },
+  {
+   "text": "the",
+   "src": 200.78,
+   "start": 12.891,
+   "end": 13.109,
+   "seg": 2
+  },
+  {
+   "text": "cheating,",
+   "src": 201.02,
+   "start": 13.109,
+   "end": 13.327,
+   "seg": 2
+  },
+  {
+   "text": "so",
+   "src": 201.38,
+   "start": 13.436,
+   "end": 13.673,
+   "seg": 2
+  },
+  {
+   "text": "to",
+   "src": 201.64,
+   "start": 13.673,
+   "end": 13.764,
+   "seg": 2
+  },
+  {
+   "text": "say,",
+   "src": 201.74,
+   "start": 13.764,
+   "end": 14.018,
+   "seg": 2
+  },
+  {
+   "text": "training",
+   "src": 202.14,
+   "start": 14.127,
+   "end": 14.364,
+   "seg": 2
+  },
+  {
+   "text": "videos,",
+   "src": 202.4,
+   "start": 14.364,
+   "end": 14.709,
+   "seg": 2
+  },
+  {
+   "text": "right?",
+   "src": 202.78,
+   "start": 14.709,
+   "end": 15.018,
+   "seg": 2
+  },
+  {
+   "text": "Yeah,",
+   "src": 203.5,
+   "start": 15.364,
+   "end": 15.527,
+   "seg": 2
+  },
+  {
+   "text": "so",
+   "src": 203.68,
+   "start": 15.527,
+   "end": 15.727,
+   "seg": 2
+  },
+  {
+   "text": "then",
+   "src": 203.9,
+   "start": 15.727,
+   "end": 15.855,
+   "seg": 2
+  },
+  {
+   "text": "I",
+   "src": 204.04,
+   "start": 15.855,
+   "end": 16.055,
+   "seg": 2
+  },
+  {
+   "text": "trained",
+   "src": 204.26,
+   "start": 16.055,
+   "end": 16.418,
+   "seg": 2
+  },
+  {
+   "text": "a",
+   "src": 204.66,
+   "start": 16.418,
+   "end": 16.691,
+   "seg": 2
+  },
+  {
+   "text": "classification",
+   "src": 204.96,
+   "start": 16.691,
+   "end": 17.109,
+   "seg": 2
+  },
+  {
+   "text": "model",
+   "src": 205.42,
+   "start": 17.109,
+   "end": 17.491,
+   "seg": 2
+  },
+  {
+   "text": "and",
+   "src": 205.84,
+   "start": 17.491,
+   "end": 18.182,
+   "seg": 2
+  },
+  {
+   "text": "all",
+   "src": 206.6,
+   "start": 18.182,
+   "end": 18.4,
+   "seg": 2
+  },
+  {
+   "text": "these",
+   "src": 206.84,
+   "start": 18.4,
+   "end": 18.618,
+   "seg": 2
+  },
+  {
+   "text": "poses",
+   "src": 207.08,
+   "start": 18.618,
+   "end": 18.964,
+   "seg": 2
+  },
+  {
+   "text": "on",
+   "src": 207.46,
+   "start": 18.964,
+   "end": 19.8,
+   "seg": 2
+  },
+  {
+   "text": "the",
+   "src": 208.38,
+   "start": 19.8,
+   "end": 20.0,
+   "seg": 2
+  },
+  {
+   "text": "videos",
+   "src": 208.6,
+   "start": 20.0,
+   "end": 20.291,
+   "seg": 2
+  },
+  {
+   "text": "with",
+   "src": 208.92,
+   "start": 20.291,
+   "end": 20.545,
+   "seg": 2
+  },
+  {
+   "text": "cheating",
+   "src": 209.2,
+   "start": 20.545,
+   "end": 20.945,
+   "seg": 2
+  },
+  {
+   "text": "were",
+   "src": 209.64,
+   "start": 20.945,
+   "end": 21.436,
+   "seg": 2
+  },
+  {
+   "text": "identified",
+   "src": 210.18,
+   "start": 21.436,
+   "end": 21.745,
+   "seg": 2
+  },
+  {
+   "text": "as",
+   "src": 210.52,
+   "start": 21.745,
+   "end": 22.055,
+   "seg": 2
+  },
+  {
+   "text": "other.",
+   "src": 210.86,
+   "start": 22.055,
+   "end": 22.236,
+   "seg": 2
+  },
+  {
+   "text": "So",
+   "src": 211.1,
+   "start": 22.273,
+   "end": 22.436,
+   "seg": 2
+  },
+  {
+   "text": "I",
+   "src": 211.28,
+   "start": 22.436,
+   "end": 22.673,
+   "seg": 2
+  },
+  {
+   "text": "had",
+   "src": 211.54,
+   "start": 22.673,
+   "end": 22.745,
+   "seg": 2
+  },
+  {
+   "text": "these",
+   "src": 211.6,
+   "start": 22.727,
+   "end": 23.121,
+   "seg": 2
+  },
+  {
+   "text": "classes,",
+   "src": 212.46,
+   "start": 23.279,
+   "end": 23.915,
+   "seg": 3
+  },
+  {
+   "text": "pushup",
+   "src": 214.42,
+   "start": 25.061,
+   "end": 25.424,
+   "seg": 3
+  },
+  {
+   "text": "pose",
+   "src": 214.82,
+   "start": 25.424,
+   "end": 25.642,
+   "seg": 3
+  },
+  {
+   "text": "and",
+   "src": 215.06,
+   "start": 25.642,
+   "end": 25.988,
+   "seg": 3
+  },
+  {
+   "text": "other",
+   "src": 215.44,
+   "start": 25.988,
+   "end": 26.206,
+   "seg": 3
+  },
+  {
+   "text": "pose.",
+   "src": 215.68,
+   "start": 26.206,
+   "end": 26.461,
+   "seg": 3
+  },
+  {
+   "text": "And",
+   "src": 216.32,
+   "start": 26.788,
+   "end": 26.97,
+   "seg": 3
+  },
+  {
+   "text": "these,",
+   "src": 216.52,
+   "start": 26.97,
+   "end": 27.315,
+   "seg": 3
+  },
+  {
+   "text": "the",
+   "src": 217.02,
+   "start": 27.424,
+   "end": 27.497,
+   "seg": 3
+  },
+  {
+   "text": "ones",
+   "src": 217.06,
+   "start": 27.461,
+   "end": 27.661,
+   "seg": 3
+  },
+  {
+   "text": "are",
+   "src": 217.28,
+   "start": 27.661,
+   "end": 27.897,
+   "seg": 3
+  },
+  {
+   "text": "identified",
+   "src": 217.54,
+   "start": 27.897,
+   "end": 28.224,
+   "seg": 3
+  },
+  {
+   "text": "as",
+   "src": 217.9,
+   "start": 28.224,
+   "end": 28.515,
+   "seg": 3
+  },
+  {
+   "text": "other.",
+   "src": 218.22,
+   "start": 28.515,
+   "end": 28.618,
+   "seg": 3
+  }
+ ]
+}

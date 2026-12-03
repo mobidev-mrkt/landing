@@ -1,0 +1,576 @@
+{
+ "duration": 27.133,
+ "segments": [
+  {
+   "i": 0,
+   "source": "main",
+   "src_start": 7.267,
+   "src_end": 27.6,
+   "out_start": 0.0,
+   "out_dur": 18.5,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 1,
+   "source": "main",
+   "src_start": 27.967,
+   "src_end": 28.833,
+   "out_start": 18.5,
+   "out_dur": 0.8,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 2,
+   "source": "main",
+   "src_start": 55.633,
+   "src_end": 64.267,
+   "out_start": 19.3,
+   "out_dur": 7.833,
+   "speed": 1.1,
+   "beat": ""
+  }
+ ],
+ "words": [
+  {
+   "text": "nobody",
+   "src": 7.0,
+   "start": 0.0,
+   "end": 0.794,
+   "seg": 0
+  },
+  {
+   "text": "out",
+   "src": 8.14,
+   "start": 0.794,
+   "end": 1.667,
+   "seg": 0
+  },
+  {
+   "text": "of",
+   "src": 9.1,
+   "start": 1.667,
+   "end": 1.83,
+   "seg": 0
+  },
+  {
+   "text": "box",
+   "src": 9.28,
+   "start": 1.83,
+   "end": 2.139,
+   "seg": 0
+  },
+  {
+   "text": "in",
+   "src": 9.62,
+   "start": 2.139,
+   "end": 2.685,
+   "seg": 0
+  },
+  {
+   "text": "a",
+   "src": 10.22,
+   "start": 2.685,
+   "end": 2.958,
+   "seg": 0
+  },
+  {
+   "text": "human",
+   "src": 10.52,
+   "start": 2.958,
+   "end": 3.121,
+   "seg": 0
+  },
+  {
+   "text": "pose",
+   "src": 10.7,
+   "start": 3.121,
+   "end": 3.321,
+   "seg": 0
+  },
+  {
+   "text": "estimation",
+   "src": 10.92,
+   "start": 3.321,
+   "end": 3.667,
+   "seg": 0
+  },
+  {
+   "text": "model",
+   "src": 11.3,
+   "start": 3.667,
+   "end": 4.03,
+   "seg": 0
+  },
+  {
+   "text": "will",
+   "src": 11.7,
+   "start": 4.03,
+   "end": 4.339,
+   "seg": 0
+  },
+  {
+   "text": "give",
+   "src": 12.04,
+   "start": 4.339,
+   "end": 4.521,
+   "seg": 0
+  },
+  {
+   "text": "us",
+   "src": 12.24,
+   "start": 4.521,
+   "end": 5.103,
+   "seg": 0
+  },
+  {
+   "text": "a",
+   "src": 12.88,
+   "start": 5.103,
+   "end": 5.285,
+   "seg": 0
+  },
+  {
+   "text": "recommendation",
+   "src": 13.08,
+   "start": 5.285,
+   "end": 5.721,
+   "seg": 0
+  },
+  {
+   "text": "if",
+   "src": 13.56,
+   "start": 5.721,
+   "end": 5.921,
+   "seg": 0
+  },
+  {
+   "text": "you",
+   "src": 13.78,
+   "start": 5.921,
+   "end": 6.048,
+   "seg": 0
+  },
+  {
+   "text": "need",
+   "src": 13.92,
+   "start": 6.048,
+   "end": 6.158,
+   "seg": 0
+  },
+  {
+   "text": "to",
+   "src": 14.04,
+   "start": 6.158,
+   "end": 6.358,
+   "seg": 0
+  },
+  {
+   "text": "like",
+   "src": 14.26,
+   "start": 6.358,
+   "end": 6.63,
+   "seg": 0
+  },
+  {
+   "text": "go",
+   "src": 14.56,
+   "start": 6.63,
+   "end": 6.958,
+   "seg": 0
+  },
+  {
+   "text": "deeper",
+   "src": 14.92,
+   "start": 6.958,
+   "end": 7.285,
+   "seg": 0
+  },
+  {
+   "text": "in",
+   "src": 15.28,
+   "start": 7.285,
+   "end": 7.63,
+   "seg": 0
+  },
+  {
+   "text": "the",
+   "src": 15.66,
+   "start": 7.63,
+   "end": 7.758,
+   "seg": 0
+  },
+  {
+   "text": "squat",
+   "src": 15.8,
+   "start": 7.758,
+   "end": 7.958,
+   "seg": 0
+  },
+  {
+   "text": "have",
+   "src": 16.02,
+   "start": 7.958,
+   "end": 8.23,
+   "seg": 0
+  },
+  {
+   "text": "your",
+   "src": 16.32,
+   "start": 8.23,
+   "end": 8.467,
+   "seg": 0
+  },
+  {
+   "text": "hands",
+   "src": 16.58,
+   "start": 8.467,
+   "end": 8.703,
+   "seg": 0
+  },
+  {
+   "text": "wider",
+   "src": 16.84,
+   "start": 8.703,
+   "end": 9.067,
+   "seg": 0
+  },
+  {
+   "text": "or",
+   "src": 17.24,
+   "start": 9.067,
+   "end": 9.43,
+   "seg": 0
+  },
+  {
+   "text": "something",
+   "src": 17.64,
+   "start": 9.43,
+   "end": 9.594,
+   "seg": 0
+  },
+  {
+   "text": "like",
+   "src": 17.82,
+   "start": 9.594,
+   "end": 9.794,
+   "seg": 0
+  },
+  {
+   "text": "that",
+   "src": 18.04,
+   "start": 9.794,
+   "end": 10.103,
+   "seg": 0
+  },
+  {
+   "text": "so",
+   "src": 18.38,
+   "start": 10.103,
+   "end": 11.43,
+   "seg": 0
+  },
+  {
+   "text": "anything",
+   "src": 20.64,
+   "start": 12.158,
+   "end": 12.448,
+   "seg": 0
+  },
+  {
+   "text": "about",
+   "src": 20.96,
+   "start": 12.448,
+   "end": 12.794,
+   "seg": 0
+  },
+  {
+   "text": "safety",
+   "src": 21.34,
+   "start": 12.794,
+   "end": 13.158,
+   "seg": 0
+  },
+  {
+   "text": "issues",
+   "src": 21.74,
+   "start": 13.158,
+   "end": 13.539,
+   "seg": 0
+  },
+  {
+   "text": "would",
+   "src": 22.16,
+   "start": 13.539,
+   "end": 13.848,
+   "seg": 0
+  },
+  {
+   "text": "be",
+   "src": 22.5,
+   "start": 13.848,
+   "end": 14.158,
+   "seg": 0
+  },
+  {
+   "text": "provided",
+   "src": 22.84,
+   "start": 14.158,
+   "end": 14.43,
+   "seg": 0
+  },
+  {
+   "text": "by",
+   "src": 23.14,
+   "start": 14.43,
+   "end": 14.703,
+   "seg": 0
+  },
+  {
+   "text": "human",
+   "src": 23.44,
+   "start": 14.703,
+   "end": 14.921,
+   "seg": 0
+  },
+  {
+   "text": "pose",
+   "src": 23.68,
+   "start": 14.921,
+   "end": 15.158,
+   "seg": 0
+  },
+  {
+   "text": "estimation",
+   "src": 23.94,
+   "start": 15.158,
+   "end": 15.685,
+   "seg": 0
+  },
+  {
+   "text": "either",
+   "src": 24.52,
+   "start": 15.685,
+   "end": 16.121,
+   "seg": 0
+  },
+  {
+   "text": "so",
+   "src": 25.0,
+   "start": 16.121,
+   "end": 16.648,
+   "seg": 0
+  },
+  {
+   "text": "we",
+   "src": 25.58,
+   "start": 16.648,
+   "end": 16.83,
+   "seg": 0
+  },
+  {
+   "text": "need",
+   "src": 25.78,
+   "start": 16.83,
+   "end": 16.994,
+   "seg": 0
+  },
+  {
+   "text": "to",
+   "src": 25.96,
+   "start": 16.994,
+   "end": 17.867,
+   "seg": 0
+  },
+  {
+   "text": "solve",
+   "src": 26.92,
+   "start": 17.867,
+   "end": 18.212,
+   "seg": 0
+  },
+  {
+   "text": "these",
+   "src": 27.3,
+   "start": 18.212,
+   "end": 18.485,
+   "seg": 0
+  },
+  {
+   "text": "questions",
+   "src": 27.98,
+   "start": 18.512,
+   "end": 18.912,
+   "seg": 1
+  },
+  {
+   "text": "all",
+   "src": 55.72,
+   "start": 19.379,
+   "end": 19.524,
+   "seg": 2
+  },
+  {
+   "text": "we",
+   "src": 55.88,
+   "start": 19.524,
+   "end": 19.706,
+   "seg": 2
+  },
+  {
+   "text": "get",
+   "src": 56.08,
+   "start": 19.706,
+   "end": 19.924,
+   "seg": 2
+  },
+  {
+   "text": "is",
+   "src": 56.32,
+   "start": 19.924,
+   "end": 20.379,
+   "seg": 2
+  },
+  {
+   "text": "coordinates",
+   "src": 57.34,
+   "start": 20.852,
+   "end": 21.106,
+   "seg": 2
+  },
+  {
+   "text": "for",
+   "src": 57.62,
+   "start": 21.106,
+   "end": 21.761,
+   "seg": 2
+  },
+  {
+   "text": "every",
+   "src": 58.34,
+   "start": 21.761,
+   "end": 21.924,
+   "seg": 2
+  },
+  {
+   "text": "frame",
+   "src": 58.52,
+   "start": 21.924,
+   "end": 22.179,
+   "seg": 2
+  },
+  {
+   "text": "but",
+   "src": 58.8,
+   "start": 22.179,
+   "end": 22.615,
+   "seg": 2
+  },
+  {
+   "text": "to",
+   "src": 59.28,
+   "start": 22.615,
+   "end": 22.87,
+   "seg": 2
+  },
+  {
+   "text": "provide",
+   "src": 59.56,
+   "start": 22.87,
+   "end": 23.179,
+   "seg": 2
+  },
+  {
+   "text": "feedback",
+   "src": 59.9,
+   "start": 23.179,
+   "end": 23.724,
+   "seg": 2
+  },
+  {
+   "text": "to",
+   "src": 60.5,
+   "start": 23.724,
+   "end": 23.997,
+   "seg": 2
+  },
+  {
+   "text": "the",
+   "src": 60.8,
+   "start": 23.997,
+   "end": 24.142,
+   "seg": 2
+  },
+  {
+   "text": "user",
+   "src": 60.96,
+   "start": 24.142,
+   "end": 24.415,
+   "seg": 2
+  },
+  {
+   "text": "we",
+   "src": 61.26,
+   "start": 24.415,
+   "end": 24.67,
+   "seg": 2
+  },
+  {
+   "text": "need",
+   "src": 61.54,
+   "start": 24.67,
+   "end": 24.833,
+   "seg": 2
+  },
+  {
+   "text": "to",
+   "src": 61.72,
+   "start": 24.833,
+   "end": 24.979,
+   "seg": 2
+  },
+  {
+   "text": "interpret",
+   "src": 61.88,
+   "start": 24.979,
+   "end": 25.47,
+   "seg": 2
+  },
+  {
+   "text": "movements",
+   "src": 62.42,
+   "start": 25.47,
+   "end": 25.997,
+   "seg": 2
+  },
+  {
+   "text": "make",
+   "src": 63.0,
+   "start": 25.997,
+   "end": 26.288,
+   "seg": 2
+  },
+  {
+   "text": "sense",
+   "src": 63.32,
+   "start": 26.288,
+   "end": 26.506,
+   "seg": 2
+  },
+  {
+   "text": "of",
+   "src": 63.56,
+   "start": 26.506,
+   "end": 26.706,
+   "seg": 2
+  },
+  {
+   "text": "poses",
+   "src": 63.78,
+   "start": 26.706,
+   "end": 27.015,
+   "seg": 2
+  }
+ ]
+}

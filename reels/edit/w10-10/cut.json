@@ -1,0 +1,76 @@
+{
+ "fps": 30,
+ "speed": 1.1,
+ "scale": "auto",
+ "sources": {
+  "main": {
+   "file": "source/w10-10.mp4",
+   "transcript": "edit/w10-10/transcripts/w10-10.json"
+  }
+ },
+ "ranges": [
+  {
+   "start": 32.6,
+   "end": 39.967
+  },
+  {
+   "start": 40.633,
+   "end": 48.667
+  },
+  {
+   "start": 49.133,
+   "end": 53.8
+  },
+  {
+   "start": 6.267,
+   "end": 8.167
+  },
+  {
+   "start": 9.2,
+   "end": 22.467
+  },
+  {
+   "start": 55.767,
+   "end": 63.633
+  }
+ ],
+ "fix": {
+  "heavy": "happy",
+  "pose-in-dimension": "pose estimation"
+ },
+ "fix_at": [
+  {
+   "text": "heavy",
+   "at": 11.76,
+   "to": "heavy"
+  },
+  {
+   "text": "your",
+   "at": 51.7,
+   "to": ""
+  },
+  {
+   "text": "eyes",
+   "at": 51.82,
+   "to": "UIs,"
+  },
+  {
+   "text": "usually",
+   "at": 52.0,
+   "to": "you usually"
+  },
+  {
+   "text": "doing",
+   "at": 52.4,
+   "to": "do in"
+  },
+  {
+   "text": "fast,",
+   "at": 7.84,
+   "to": "fast."
+  }
+ ],
+ "look": {
+  "correct": "colorchannelmixer=rr=1.12:bb=0.94"
+ }
+}

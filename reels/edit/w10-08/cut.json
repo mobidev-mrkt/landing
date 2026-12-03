@@ -1,0 +1,42 @@
+{
+ "fps": 30,
+ "speed": 1.1,
+ "scale": "auto",
+ "sources": {
+  "main": {
+   "file": "source/w10-08.mp4",
+   "transcript": "edit/w10-08/transcripts/w10-08.json"
+  }
+ },
+ "ranges": [
+  {
+   "start": 9.6,
+   "end": 15.667
+  },
+  {
+   "start": 15.9,
+   "end": 20.833
+  },
+  {
+   "start": 197.6,
+   "end": 212.033
+  },
+  {
+   "start": 212.3,
+   "end": 218.333
+  }
+ ],
+ "fix": {
+  "squash.": "squat."
+ },
+ "fix_at": [
+  {
+   "text": "this",
+   "at": 211.6,
+   "to": "these"
+  }
+ ],
+ "look": {
+  "correct": "colorchannelmixer=rr=1.07:bb=0.97"
+ }
+}

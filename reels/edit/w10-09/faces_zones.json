@@ -1,0 +1,184 @@
+{
+ "cam": null,
+ "sub": [
+  1250,
+  1430
+ ],
+ "margin": 60,
+ "frame": [
+  0,
+  560,
+  1080,
+  960
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 3.873,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  },
+  {
+   "id": "s02",
+   "start": 3.873,
+   "end": 9.336,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  },
+  {
+   "id": "s03",
+   "start": 9.336,
+   "end": 11.173,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  },
+  {
+   "id": "s04",
+   "start": 11.173,
+   "end": 13.518,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  },
+  {
+   "id": "s05",
+   "start": 13.518,
+   "end": 14.9,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  },
+  {
+   "id": "s06",
+   "start": 14.9,
+   "end": 19.145,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  },
+  {
+   "id": "s07",
+   "start": 19.145,
+   "end": 22.473,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  },
+  {
+   "id": "s08",
+   "start": 22.473,
+   "end": 26.345,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  },
+  {
+   "id": "s09",
+   "start": 26.345,
+   "end": 30.545,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  },
+  {
+   "id": "s10",
+   "start": 30.545,
+   "end": 32.564,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  },
+  {
+   "id": "s11",
+   "start": 32.564,
+   "end": 34.836,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  },
+  {
+   "id": "s12",
+   "start": 34.836,
+   "end": 36.433,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "version": 1,
+ "sources": {
+  "main": "/home/user/landing/reels/source/w10-03.mp4"
+ },
+ "speed": 1.1,
+ "speeds": {
+  "main": 1.1
+ },
+ "grade": "colorchannelmixer=rr=1.12:bb=0.95",
+ "ranges": [
+  {
+   "source": "main",
+   "start": 7.267,
+   "end": 27.6,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "source": "main",
+   "start": 27.967,
+   "end": 28.833,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "source": "main",
+   "start": 55.633,
+   "end": 64.267,
+   "speed": 1.1,
+   "beat": ""
+  }
+ ],
+ "total_duration_s": 27.133
+}

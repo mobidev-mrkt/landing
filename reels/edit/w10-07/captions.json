@@ -1,0 +1,712 @@
+{
+ "duration": 36.067,
+ "segments": [
+  {
+   "i": 0,
+   "source": "main",
+   "src_start": 3.967,
+   "src_end": 4.867,
+   "out_start": 0.0,
+   "out_dur": 0.833,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 1,
+   "source": "main",
+   "src_start": 5.067,
+   "src_end": 11.933,
+   "out_start": 0.833,
+   "out_dur": 6.233,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 2,
+   "source": "main",
+   "src_start": 12.233,
+   "src_end": 15.867,
+   "out_start": 7.067,
+   "out_dur": 3.3,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 3,
+   "source": "main",
+   "src_start": 16.1,
+   "src_end": 44.367,
+   "out_start": 10.367,
+   "out_dur": 25.7,
+   "speed": 1.1,
+   "beat": ""
+  }
+ ],
+ "words": [
+  {
+   "text": "so",
+   "src": 4.14,
+   "start": 0.158,
+   "end": 0.43,
+   "seg": 0
+  },
+  {
+   "text": "just",
+   "src": 4.44,
+   "start": 0.833,
+   "end": 1.264,
+   "seg": 1
+  },
+  {
+   "text": "looking",
+   "src": 5.54,
+   "start": 1.264,
+   "end": 1.809,
+   "seg": 1
+  },
+  {
+   "text": "at",
+   "src": 6.14,
+   "start": 1.809,
+   "end": 2.536,
+   "seg": 1
+  },
+  {
+   "text": "these",
+   "src": 6.94,
+   "start": 2.536,
+   "end": 3.336,
+   "seg": 1
+  },
+  {
+   "text": "pose",
+   "src": 7.82,
+   "start": 3.336,
+   "end": 3.664,
+   "seg": 1
+  },
+  {
+   "text": "representations,",
+   "src": 8.18,
+   "start": 3.664,
+   "end": 4.427,
+   "seg": 1
+  },
+  {
+   "text": "Helen,",
+   "src": 9.28,
+   "start": 4.664,
+   "end": 4.755,
+   "seg": 1
+  },
+  {
+   "text": "can",
+   "src": 9.38,
+   "start": 4.755,
+   "end": 4.973,
+   "seg": 1
+  },
+  {
+   "text": "you",
+   "src": 9.62,
+   "start": 4.973,
+   "end": 5.1,
+   "seg": 1
+  },
+  {
+   "text": "tell",
+   "src": 9.76,
+   "start": 5.1,
+   "end": 5.391,
+   "seg": 1
+  },
+  {
+   "text": "where",
+   "src": 10.08,
+   "start": 5.391,
+   "end": 5.809,
+   "seg": 1
+  },
+  {
+   "text": "is",
+   "src": 10.54,
+   "start": 5.809,
+   "end": 6.264,
+   "seg": 1
+  },
+  {
+   "text": "Alex",
+   "src": 11.04,
+   "start": 6.264,
+   "end": 6.391,
+   "seg": 1
+  },
+  {
+   "text": "and",
+   "src": 11.18,
+   "start": 6.391,
+   "end": 6.5,
+   "seg": 1
+  },
+  {
+   "text": "where",
+   "src": 11.3,
+   "start": 6.5,
+   "end": 6.682,
+   "seg": 1
+  },
+  {
+   "text": "is",
+   "src": 11.5,
+   "start": 6.682,
+   "end": 6.809,
+   "seg": 1
+  },
+  {
+   "text": "Lyubov?",
+   "src": 11.64,
+   "start": 6.809,
+   "end": 7.076,
+   "seg": 1
+  },
+  {
+   "text": "Absolutely",
+   "src": 12.38,
+   "start": 7.2,
+   "end": 7.727,
+   "seg": 2
+  },
+  {
+   "text": "not.",
+   "src": 12.96,
+   "start": 7.727,
+   "end": 8.091,
+   "seg": 2
+  },
+  {
+   "text": "Yeah,",
+   "src": 13.54,
+   "start": 8.255,
+   "end": 8.4,
+   "seg": 2
+  },
+  {
+   "text": "so",
+   "src": 13.7,
+   "start": 8.4,
+   "end": 8.545,
+   "seg": 2
+  },
+  {
+   "text": "they",
+   "src": 13.86,
+   "start": 8.545,
+   "end": 8.727,
+   "seg": 2
+  },
+  {
+   "text": "look",
+   "src": 14.06,
+   "start": 8.727,
+   "end": 9.0,
+   "seg": 2
+  },
+  {
+   "text": "almost",
+   "src": 14.36,
+   "start": 9.0,
+   "end": 9.782,
+   "seg": 2
+  },
+  {
+   "text": "the",
+   "src": 15.22,
+   "start": 9.782,
+   "end": 10.0,
+   "seg": 2
+  },
+  {
+   "text": "same",
+   "src": 15.46,
+   "start": 10.0,
+   "end": 10.073,
+   "seg": 2
+  },
+  {
+   "text": "to",
+   "src": 15.54,
+   "start": 10.073,
+   "end": 10.218,
+   "seg": 2
+  },
+  {
+   "text": "me.",
+   "src": 15.7,
+   "start": 10.218,
+   "end": 10.37,
+   "seg": 2
+  },
+  {
+   "text": "Exactly.",
+   "src": 16.64,
+   "start": 10.858,
+   "end": 11.258,
+   "seg": 3
+  },
+  {
+   "text": "So",
+   "src": 17.32,
+   "start": 11.476,
+   "end": 11.748,
+   "seg": 3
+  },
+  {
+   "text": "when",
+   "src": 17.62,
+   "start": 11.748,
+   "end": 11.948,
+   "seg": 3
+  },
+  {
+   "text": "you",
+   "src": 17.84,
+   "start": 11.948,
+   "end": 12.076,
+   "seg": 3
+  },
+  {
+   "text": "don't",
+   "src": 17.98,
+   "start": 12.076,
+   "end": 12.294,
+   "seg": 3
+  },
+  {
+   "text": "have",
+   "src": 18.22,
+   "start": 12.294,
+   "end": 12.476,
+   "seg": 3
+  },
+  {
+   "text": "body",
+   "src": 18.42,
+   "start": 12.476,
+   "end": 12.658,
+   "seg": 3
+  },
+  {
+   "text": "segmentation",
+   "src": 18.62,
+   "start": 12.658,
+   "end": 13.185,
+   "seg": 3
+  },
+  {
+   "text": "but",
+   "src": 19.2,
+   "start": 13.185,
+   "end": 13.33,
+   "seg": 3
+  },
+  {
+   "text": "you",
+   "src": 19.36,
+   "start": 13.33,
+   "end": 13.494,
+   "seg": 3
+  },
+  {
+   "text": "just",
+   "src": 19.54,
+   "start": 13.494,
+   "end": 13.73,
+   "seg": 3
+  },
+  {
+   "text": "rely",
+   "src": 19.8,
+   "start": 13.73,
+   "end": 13.985,
+   "seg": 3
+  },
+  {
+   "text": "on",
+   "src": 20.08,
+   "start": 13.985,
+   "end": 14.221,
+   "seg": 3
+  },
+  {
+   "text": "landmarks,",
+   "src": 20.34,
+   "start": 14.221,
+   "end": 14.967,
+   "seg": 3
+  },
+  {
+   "text": "angles",
+   "src": 21.36,
+   "start": 15.148,
+   "end": 15.439,
+   "seg": 3
+  },
+  {
+   "text": "and",
+   "src": 21.68,
+   "start": 15.439,
+   "end": 15.694,
+   "seg": 3
+  },
+  {
+   "text": "perspectives",
+   "src": 21.96,
+   "start": 15.694,
+   "end": 16.148,
+   "seg": 3
+  },
+  {
+   "text": "are",
+   "src": 22.46,
+   "start": 16.148,
+   "end": 16.439,
+   "seg": 3
+  },
+  {
+   "text": "much",
+   "src": 22.78,
+   "start": 16.439,
+   "end": 16.639,
+   "seg": 3
+  },
+  {
+   "text": "more",
+   "src": 23.0,
+   "start": 16.639,
+   "end": 16.894,
+   "seg": 3
+  },
+  {
+   "text": "important",
+   "src": 23.28,
+   "start": 16.894,
+   "end": 17.258,
+   "seg": 3
+  },
+  {
+   "text": "than",
+   "src": 23.68,
+   "start": 17.258,
+   "end": 18.003,
+   "seg": 3
+  },
+  {
+   "text": "your",
+   "src": 24.5,
+   "start": 18.003,
+   "end": 18.421,
+   "seg": 3
+  },
+  {
+   "text": "body",
+   "src": 24.96,
+   "start": 18.421,
+   "end": 19.058,
+   "seg": 3
+  },
+  {
+   "text": "proportions.",
+   "src": 25.66,
+   "start": 19.058,
+   "end": 19.494,
+   "seg": 3
+  },
+  {
+   "text": "So",
+   "src": 26.14,
+   "start": 19.494,
+   "end": 20.112,
+   "seg": 3
+  },
+  {
+   "text": "actually,",
+   "src": 26.82,
+   "start": 20.112,
+   "end": 21.167,
+   "seg": 3
+  },
+  {
+   "text": "if",
+   "src": 28.46,
+   "start": 21.603,
+   "end": 21.748,
+   "seg": 3
+  },
+  {
+   "text": "you",
+   "src": 28.62,
+   "start": 21.748,
+   "end": 21.912,
+   "seg": 3
+  },
+  {
+   "text": "compare",
+   "src": 28.8,
+   "start": 21.912,
+   "end": 22.367,
+   "seg": 3
+  },
+  {
+   "text": "two",
+   "src": 29.3,
+   "start": 22.367,
+   "end": 22.767,
+   "seg": 3
+  },
+  {
+   "text": "poses",
+   "src": 29.74,
+   "start": 22.767,
+   "end": 23.203,
+   "seg": 3
+  },
+  {
+   "text": "just",
+   "src": 30.22,
+   "start": 23.203,
+   "end": 24.294,
+   "seg": 3
+  },
+  {
+   "text": "as",
+   "src": 31.42,
+   "start": 24.294,
+   "end": 24.476,
+   "seg": 3
+  },
+  {
+   "text": "landmarks,",
+   "src": 31.62,
+   "start": 24.476,
+   "end": 25.058,
+   "seg": 3
+  },
+  {
+   "text": "it's",
+   "src": 32.34,
+   "start": 25.13,
+   "end": 25.276,
+   "seg": 3
+  },
+  {
+   "text": "more",
+   "src": 32.5,
+   "start": 25.276,
+   "end": 25.458,
+   "seg": 3
+  },
+  {
+   "text": "important",
+   "src": 32.7,
+   "start": 25.458,
+   "end": 25.785,
+   "seg": 3
+  },
+  {
+   "text": "if",
+   "src": 33.06,
+   "start": 25.785,
+   "end": 26.058,
+   "seg": 3
+  },
+  {
+   "text": "your",
+   "src": 33.36,
+   "start": 26.058,
+   "end": 26.203,
+   "seg": 3
+  },
+  {
+   "text": "camera",
+   "src": 33.52,
+   "start": 26.203,
+   "end": 26.548,
+   "seg": 3
+  },
+  {
+   "text": "is",
+   "src": 33.9,
+   "start": 26.548,
+   "end": 26.785,
+   "seg": 3
+  },
+  {
+   "text": "low",
+   "src": 34.16,
+   "start": 26.785,
+   "end": 27.021,
+   "seg": 3
+  },
+  {
+   "text": "and",
+   "src": 34.42,
+   "start": 27.021,
+   "end": 27.421,
+   "seg": 3
+  },
+  {
+   "text": "pointed",
+   "src": 34.86,
+   "start": 27.421,
+   "end": 27.985,
+   "seg": 3
+  },
+  {
+   "text": "upwards.",
+   "src": 35.48,
+   "start": 27.985,
+   "end": 29.003,
+   "seg": 3
+  },
+  {
+   "text": "So",
+   "src": 36.96,
+   "start": 29.33,
+   "end": 29.676,
+   "seg": 3
+  },
+  {
+   "text": "in",
+   "src": 37.34,
+   "start": 29.676,
+   "end": 29.748,
+   "seg": 3
+  },
+  {
+   "text": "this",
+   "src": 37.42,
+   "start": 29.748,
+   "end": 29.948,
+   "seg": 3
+  },
+  {
+   "text": "case,",
+   "src": 37.64,
+   "start": 29.948,
+   "end": 30.148,
+   "seg": 3
+  },
+  {
+   "text": "your",
+   "src": 37.96,
+   "start": 30.239,
+   "end": 30.385,
+   "seg": 3
+  },
+  {
+   "text": "legs",
+   "src": 38.12,
+   "start": 30.385,
+   "end": 30.585,
+   "seg": 3
+  },
+  {
+   "text": "would",
+   "src": 38.34,
+   "start": 30.585,
+   "end": 30.821,
+   "seg": 3
+  },
+  {
+   "text": "look",
+   "src": 38.6,
+   "start": 30.821,
+   "end": 31.167,
+   "seg": 3
+  },
+  {
+   "text": "bigger.",
+   "src": 38.98,
+   "start": 31.167,
+   "end": 31.548,
+   "seg": 3
+  },
+  {
+   "text": "And",
+   "src": 40.12,
+   "start": 32.203,
+   "end": 32.476,
+   "seg": 3
+  },
+  {
+   "text": "this",
+   "src": 40.42,
+   "start": 32.476,
+   "end": 32.676,
+   "seg": 3
+  },
+  {
+   "text": "distorts",
+   "src": 40.64,
+   "start": 32.676,
+   "end": 33.058,
+   "seg": 3
+  },
+  {
+   "text": "things",
+   "src": 41.06,
+   "start": 33.058,
+   "end": 33.33,
+   "seg": 3
+  },
+  {
+   "text": "much",
+   "src": 41.36,
+   "start": 33.33,
+   "end": 33.603,
+   "seg": 3
+  },
+  {
+   "text": "more",
+   "src": 41.66,
+   "start": 33.603,
+   "end": 33.803,
+   "seg": 3
+  },
+  {
+   "text": "than",
+   "src": 41.88,
+   "start": 33.803,
+   "end": 34.076,
+   "seg": 3
+  },
+  {
+   "text": "the",
+   "src": 42.18,
+   "start": 34.076,
+   "end": 34.476,
+   "seg": 3
+  },
+  {
+   "text": "body",
+   "src": 42.62,
+   "start": 34.476,
+   "end": 34.712,
+   "seg": 3
+  },
+  {
+   "text": "proportions,",
+   "src": 42.88,
+   "start": 34.712,
+   "end": 35.185,
+   "seg": 3
+  },
+  {
+   "text": "actually.",
+   "src": 43.66,
+   "start": 35.421,
+   "end": 35.658,
+   "seg": 3
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "cam": null,
+ "sub": [
+  1250,
+  1430
+ ],
+ "margin": 60,
+ "frame": [
+  0,
+  560,
+  1080,
+  960
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 4.339,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  },
+  {
+   "id": "s02",
+   "start": 4.339,
+   "end": 8.703,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  },
+  {
+   "id": "s03",
+   "start": 8.703,
+   "end": 12.158,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  },
+  {
+   "id": "s04",
+   "start": 12.158,
+   "end": 16.648,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  },
+  {
+   "id": "s05",
+   "start": 16.648,
+   "end": 20.852,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  },
+  {
+   "id": "s06",
+   "start": 20.852,
+   "end": 24.979,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  },
+  {
+   "id": "s07",
+   "start": 24.979,
+   "end": 27.133,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true
+  }
+ ]
+}

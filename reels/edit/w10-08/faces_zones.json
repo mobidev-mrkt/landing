@@ -1,0 +1,160 @@
+{
+ "cam": null,
+ "sub": [
+  1250,
+  1430
+ ],
+ "margin": 60,
+ "frame": [
+  0,
+  560,
+  1080,
+  960
+ ],
+ "segments": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.309,
+   "face": [
+    284,
+    841,
+    70,
+    86
+   ],
+   "ceiling": [
+    560,
+    781
+   ],
+   "chest": [
+    987,
+    1230
+   ],
+   "left": 224,
+   "right": 546,
+   "sub_ok": true,
+   "cut_top": false
+  },
+  {
+   "id": "s02",
+   "start": 2.309,
+   "end": 5.5,
+   "face": [
+    282,
+    842,
+    72,
+    90
+   ],
+   "ceiling": [
+    560,
+    782
+   ],
+   "chest": [
+    992,
+    1230
+   ],
+   "left": 222,
+   "right": 546,
+   "sub_ok": true,
+   "cut_top": false
+  },
+  {
+   "id": "s03",
+   "start": 5.5,
+   "end": 10.073,
+   "face": [
+    280,
+    815,
+    147,
+    201
+   ],
+   "ceiling": [
+    560,
+    755
+   ],
+   "chest": [
+    1076,
+    1230
+   ],
+   "left": 220,
+   "right": 473,
+   "sub_ok": true,
+   "cut_top": false
+  },
+  {
+   "id": "s04",
+   "start": 10.073,
+   "end": 15.364,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true,
+   "no_face": true
+  },
+  {
+   "id": "s05",
+   "start": 15.364,
+   "end": 19.8,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true,
+   "no_face": true
+  },
+  {
+   "id": "s06",
+   "start": 19.8,
+   "end": 25.061,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true,
+   "no_face": true
+  },
+  {
+   "id": "s07",
+   "start": 25.061,
+   "end": 26.788,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true,
+   "no_face": true
+  },
+  {
+   "id": "s08",
+   "start": 26.788,
+   "end": 28.633,
+   "face": null,
+   "ceiling": [
+    560,
+    1210
+   ],
+   "chest": null,
+   "left": 960,
+   "right": 960,
+   "sub_ok": true,
+   "no_face": true
+  }
+ ]
+}

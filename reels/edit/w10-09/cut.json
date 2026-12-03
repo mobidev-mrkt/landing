@@ -1,0 +1,36 @@
+{
+ "fps": 30,
+ "speed": 1.1,
+ "scale": "auto",
+ "sources": {
+  "main": {
+   "file": "source/w10-09.mp4",
+   "transcript": "edit/w10-09/transcripts/w10-09.json"
+  }
+ },
+ "ranges": [
+  {
+   "start": 39.7,
+   "end": 49.867
+  },
+  {
+   "start": 50.067,
+   "end": 52.033
+  },
+  {
+   "start": 25.967,
+   "end": 34.033
+  },
+  {
+   "start": 34.467,
+   "end": 35.1
+  },
+  {
+   "start": 3.667,
+   "end": 22.9
+  }
+ ],
+ "look": {
+  "correct": "colorchannelmixer=rr=1.07:bb=0.94"
+ }
+}

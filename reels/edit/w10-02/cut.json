@@ -1,0 +1,31 @@
+{
+ "fps": 30,
+ "speed": 1.1,
+ "scale": "auto",
+ "sources": {
+  "main": {
+   "file": "source/w10-02.mp4",
+   "transcript": "edit/w10-02/transcripts/w10-02.json"
+  }
+ },
+ "ranges": [
+  {
+   "start": 20.167,
+   "end": 41.133
+  },
+  {
+   "start": 7.933,
+   "end": 18.9
+  }
+ ],
+ "fix_at": [
+  {
+   "text": "safety",
+   "at": 25.08,
+   "to": "safety concerns."
+  }
+ ],
+ "look": {
+  "correct": "colorchannelmixer=rr=1.08:bb=0.95"
+ }
+}

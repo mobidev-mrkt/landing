@@ -1,0 +1,911 @@
+{
+ "duration": 42.0,
+ "segments": [
+  {
+   "i": 0,
+   "source": "main",
+   "src_start": 14.7,
+   "src_end": 25.133,
+   "out_start": 0.0,
+   "out_dur": 9.5,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 1,
+   "source": "main",
+   "src_start": 73.933,
+   "src_end": 83.2,
+   "out_start": 9.5,
+   "out_dur": 8.433,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 2,
+   "source": "main",
+   "src_start": 83.5,
+   "src_end": 91.933,
+   "out_start": 17.933,
+   "out_dur": 7.667,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 3,
+   "source": "main",
+   "src_start": 95.2,
+   "src_end": 113.067,
+   "out_start": 25.6,
+   "out_dur": 16.233,
+   "speed": 1.1,
+   "beat": ""
+  },
+  {
+   "i": 4,
+   "source": "main",
+   "src_start": 113.467,
+   "src_end": 113.633,
+   "out_start": 41.833,
+   "out_dur": 0.167,
+   "speed": 1.1,
+   "beat": ""
+  }
+ ],
+ "words": [
+  {
+   "text": "So",
+   "src": 14.78,
+   "start": 0.073,
+   "end": 0.4,
+   "seg": 0
+  },
+  {
+   "text": "do",
+   "src": 15.14,
+   "start": 0.4,
+   "end": 0.727,
+   "seg": 0
+  },
+  {
+   "text": "you",
+   "src": 15.5,
+   "start": 0.727,
+   "end": 0.8,
+   "seg": 0
+  },
+  {
+   "text": "see",
+   "src": 15.54,
+   "start": 0.764,
+   "end": 0.891,
+   "seg": 0
+  },
+  {
+   "text": "the",
+   "src": 15.68,
+   "start": 0.891,
+   "end": 1.127,
+   "seg": 0
+  },
+  {
+   "text": "small",
+   "src": 15.94,
+   "start": 1.127,
+   "end": 1.782,
+   "seg": 0
+  },
+  {
+   "text": "green",
+   "src": 16.66,
+   "start": 1.782,
+   "end": 2.655,
+   "seg": 0
+  },
+  {
+   "text": "and",
+   "src": 17.62,
+   "start": 2.655,
+   "end": 2.873,
+   "seg": 0
+  },
+  {
+   "text": "red",
+   "src": 17.86,
+   "start": 2.873,
+   "end": 3.018,
+   "seg": 0
+  },
+  {
+   "text": "points",
+   "src": 18.02,
+   "start": 3.018,
+   "end": 3.382,
+   "seg": 0
+  },
+  {
+   "text": "on",
+   "src": 18.42,
+   "start": 3.382,
+   "end": 3.927,
+   "seg": 0
+  },
+  {
+   "text": "his",
+   "src": 19.02,
+   "start": 3.927,
+   "end": 4.327,
+   "seg": 0
+  },
+  {
+   "text": "shirt",
+   "src": 19.46,
+   "start": 4.327,
+   "end": 4.545,
+   "seg": 0
+  },
+  {
+   "text": "here?",
+   "src": 19.7,
+   "start": 4.545,
+   "end": 4.927,
+   "seg": 0
+  },
+  {
+   "text": "Yeah.",
+   "src": 20.46,
+   "start": 5.236,
+   "end": 5.509,
+   "seg": 0
+  },
+  {
+   "text": "It's",
+   "src": 20.76,
+   "start": 5.509,
+   "end": 5.782,
+   "seg": 0
+  },
+  {
+   "text": "supposed",
+   "src": 21.06,
+   "start": 5.782,
+   "end": 5.945,
+   "seg": 0
+  },
+  {
+   "text": "to",
+   "src": 21.24,
+   "start": 5.945,
+   "end": 6.145,
+   "seg": 0
+  },
+  {
+   "text": "be",
+   "src": 21.46,
+   "start": 6.145,
+   "end": 6.273,
+   "seg": 0
+  },
+  {
+   "text": "his",
+   "src": 21.6,
+   "start": 6.273,
+   "end": 6.582,
+   "seg": 0
+  },
+  {
+   "text": "face",
+   "src": 21.94,
+   "start": 6.582,
+   "end": 6.818,
+   "seg": 0
+  },
+  {
+   "text": "landmarks,",
+   "src": 22.2,
+   "start": 6.818,
+   "end": 7.491,
+   "seg": 0
+  },
+  {
+   "text": "but",
+   "src": 22.94,
+   "start": 7.491,
+   "end": 7.618,
+   "seg": 0
+  },
+  {
+   "text": "they",
+   "src": 23.08,
+   "start": 7.618,
+   "end": 8.055,
+   "seg": 0
+  },
+  {
+   "text": "are",
+   "src": 23.56,
+   "start": 8.055,
+   "end": 8.236,
+   "seg": 0
+  },
+  {
+   "text": "completely",
+   "src": 23.76,
+   "start": 8.236,
+   "end": 8.691,
+   "seg": 0
+  },
+  {
+   "text": "in",
+   "src": 24.26,
+   "start": 8.691,
+   "end": 8.891,
+   "seg": 0
+  },
+  {
+   "text": "the",
+   "src": 24.48,
+   "start": 8.891,
+   "end": 8.964,
+   "seg": 0
+  },
+  {
+   "text": "wrong",
+   "src": 24.54,
+   "start": 8.945,
+   "end": 9.055,
+   "seg": 0
+  },
+  {
+   "text": "place",
+   "src": 24.66,
+   "start": 9.055,
+   "end": 9.273,
+   "seg": 0
+  },
+  {
+   "text": "here.",
+   "src": 24.9,
+   "start": 9.273,
+   "end": 9.485,
+   "seg": 0
+  },
+  {
+   "text": "The",
+   "src": 74.08,
+   "start": 9.633,
+   "end": 9.815,
+   "seg": 1
+  },
+  {
+   "text": "good",
+   "src": 74.28,
+   "start": 9.815,
+   "end": 9.997,
+   "seg": 1
+  },
+  {
+   "text": "side",
+   "src": 74.48,
+   "start": 9.997,
+   "end": 10.197,
+   "seg": 1
+  },
+  {
+   "text": "here",
+   "src": 74.7,
+   "start": 10.197,
+   "end": 10.47,
+   "seg": 1
+  },
+  {
+   "text": "is",
+   "src": 75.0,
+   "start": 10.47,
+   "end": 10.688,
+   "seg": 1
+  },
+  {
+   "text": "that",
+   "src": 75.24,
+   "start": 10.688,
+   "end": 11.415,
+   "seg": 1
+  },
+  {
+   "text": "this",
+   "src": 76.04,
+   "start": 11.415,
+   "end": 11.633,
+   "seg": 1
+  },
+  {
+   "text": "jittering",
+   "src": 76.28,
+   "start": 11.633,
+   "end": 12.033,
+   "seg": 1
+  },
+  {
+   "text": "can",
+   "src": 76.72,
+   "start": 12.033,
+   "end": 12.215,
+   "seg": 1
+  },
+  {
+   "text": "be",
+   "src": 76.92,
+   "start": 12.215,
+   "end": 12.452,
+   "seg": 1
+  },
+  {
+   "text": "measured",
+   "src": 77.18,
+   "start": 12.452,
+   "end": 12.761,
+   "seg": 1
+  },
+  {
+   "text": "and",
+   "src": 77.52,
+   "start": 12.761,
+   "end": 13.07,
+   "seg": 1
+  },
+  {
+   "text": "we",
+   "src": 77.86,
+   "start": 13.07,
+   "end": 13.215,
+   "seg": 1
+  },
+  {
+   "text": "can",
+   "src": 78.02,
+   "start": 13.215,
+   "end": 13.415,
+   "seg": 1
+  },
+  {
+   "text": "actually",
+   "src": 78.24,
+   "start": 13.415,
+   "end": 13.706,
+   "seg": 1
+  },
+  {
+   "text": "filter",
+   "src": 78.56,
+   "start": 13.706,
+   "end": 13.942,
+   "seg": 1
+  },
+  {
+   "text": "out",
+   "src": 78.82,
+   "start": 13.942,
+   "end": 14.215,
+   "seg": 1
+  },
+  {
+   "text": "bad",
+   "src": 79.12,
+   "start": 14.215,
+   "end": 14.979,
+   "seg": 1
+  },
+  {
+   "text": "situations,",
+   "src": 79.96,
+   "start": 14.979,
+   "end": 15.906,
+   "seg": 1
+  },
+  {
+   "text": "some",
+   "src": 81.2,
+   "start": 16.106,
+   "end": 16.27,
+   "seg": 1
+  },
+  {
+   "text": "segments",
+   "src": 81.38,
+   "start": 16.27,
+   "end": 16.67,
+   "seg": 1
+  },
+  {
+   "text": "with",
+   "src": 81.82,
+   "start": 16.67,
+   "end": 17.088,
+   "seg": 1
+  },
+  {
+   "text": "unstable",
+   "src": 82.28,
+   "start": 17.088,
+   "end": 17.433,
+   "seg": 1
+  },
+  {
+   "text": "detection.",
+   "src": 82.66,
+   "start": 17.433,
+   "end": 17.833,
+   "seg": 1
+  },
+  {
+   "text": "And",
+   "src": 83.74,
+   "start": 18.152,
+   "end": 18.406,
+   "seg": 2
+  },
+  {
+   "text": "in",
+   "src": 84.02,
+   "start": 18.406,
+   "end": 18.57,
+   "seg": 2
+  },
+  {
+   "text": "the",
+   "src": 84.2,
+   "start": 18.57,
+   "end": 18.733,
+   "seg": 2
+  },
+  {
+   "text": "actual",
+   "src": 84.38,
+   "start": 18.733,
+   "end": 18.933,
+   "seg": 2
+  },
+  {
+   "text": "application,",
+   "src": 84.6,
+   "start": 18.933,
+   "end": 19.424,
+   "seg": 2
+  },
+  {
+   "text": "we",
+   "src": 85.32,
+   "start": 19.588,
+   "end": 19.661,
+   "seg": 2
+  },
+  {
+   "text": "need",
+   "src": 85.32,
+   "start": 19.588,
+   "end": 19.842,
+   "seg": 2
+  },
+  {
+   "text": "to",
+   "src": 85.6,
+   "start": 19.842,
+   "end": 20.57,
+   "seg": 2
+  },
+  {
+   "text": "warn",
+   "src": 86.4,
+   "start": 20.57,
+   "end": 20.788,
+   "seg": 2
+  },
+  {
+   "text": "users",
+   "src": 86.64,
+   "start": 20.788,
+   "end": 21.006,
+   "seg": 2
+  },
+  {
+   "text": "that,",
+   "src": 86.88,
+   "start": 21.006,
+   "end": 21.297,
+   "seg": 2
+  },
+  {
+   "text": "hey,",
+   "src": 87.46,
+   "start": 21.533,
+   "end": 21.606,
+   "seg": 2
+  },
+  {
+   "text": "something",
+   "src": 87.46,
+   "start": 21.533,
+   "end": 21.788,
+   "seg": 2
+  },
+  {
+   "text": "goes",
+   "src": 87.74,
+   "start": 21.788,
+   "end": 22.006,
+   "seg": 2
+  },
+  {
+   "text": "wrong,",
+   "src": 87.98,
+   "start": 22.006,
+   "end": 22.333,
+   "seg": 2
+  },
+  {
+   "text": "please",
+   "src": 88.68,
+   "start": 22.642,
+   "end": 22.788,
+   "seg": 2
+  },
+  {
+   "text": "change",
+   "src": 88.84,
+   "start": 22.788,
+   "end": 23.042,
+   "seg": 2
+  },
+  {
+   "text": "your",
+   "src": 89.12,
+   "start": 23.042,
+   "end": 23.261,
+   "seg": 2
+  },
+  {
+   "text": "spot",
+   "src": 89.36,
+   "start": 23.261,
+   "end": 23.424,
+   "seg": 2
+  },
+  {
+   "text": "or",
+   "src": 89.54,
+   "start": 23.424,
+   "end": 23.915,
+   "seg": 2
+  },
+  {
+   "text": "whatever",
+   "src": 90.08,
+   "start": 23.915,
+   "end": 24.279,
+   "seg": 2
+  },
+  {
+   "text": "feedback",
+   "src": 90.48,
+   "start": 24.279,
+   "end": 24.606,
+   "seg": 2
+  },
+  {
+   "text": "you",
+   "src": 90.84,
+   "start": 24.606,
+   "end": 24.733,
+   "seg": 2
+  },
+  {
+   "text": "come",
+   "src": 90.98,
+   "start": 24.733,
+   "end": 24.915,
+   "seg": 2
+  },
+  {
+   "text": "up",
+   "src": 91.18,
+   "start": 24.915,
+   "end": 25.079,
+   "seg": 2
+  },
+  {
+   "text": "with.",
+   "src": 91.36,
+   "start": 25.079,
+   "end": 25.242,
+   "seg": 2
+  },
+  {
+   "text": "Okay,",
+   "src": 95.68,
+   "start": 26.036,
+   "end": 26.6,
+   "seg": 3
+  },
+  {
+   "text": "this",
+   "src": 96.66,
+   "start": 26.927,
+   "end": 27.436,
+   "seg": 3
+  },
+  {
+   "text": "image,",
+   "src": 97.22,
+   "start": 27.436,
+   "end": 27.764,
+   "seg": 3
+  },
+  {
+   "text": "this",
+   "src": 97.76,
+   "start": 27.927,
+   "end": 28.091,
+   "seg": 3
+  },
+  {
+   "text": "video",
+   "src": 97.94,
+   "start": 28.091,
+   "end": 28.364,
+   "seg": 3
+  },
+  {
+   "text": "looks",
+   "src": 98.24,
+   "start": 28.364,
+   "end": 28.655,
+   "seg": 3
+  },
+  {
+   "text": "quite",
+   "src": 98.56,
+   "start": 28.655,
+   "end": 28.964,
+   "seg": 3
+  },
+  {
+   "text": "disturbing,",
+   "src": 98.9,
+   "start": 28.964,
+   "end": 29.6,
+   "seg": 3
+  },
+  {
+   "text": "Alex.",
+   "src": 99.9,
+   "start": 29.873,
+   "end": 30.073,
+   "seg": 3
+  },
+  {
+   "text": "Yeah,",
+   "src": 100.76,
+   "start": 30.655,
+   "end": 31.0,
+   "seg": 3
+  },
+  {
+   "text": "it's",
+   "src": 101.16,
+   "start": 31.018,
+   "end": 31.709,
+   "seg": 3
+  },
+  {
+   "text": "one",
+   "src": 101.92,
+   "start": 31.709,
+   "end": 31.927,
+   "seg": 3
+  },
+  {
+   "text": "of",
+   "src": 102.16,
+   "start": 31.927,
+   "end": 32.073,
+   "seg": 3
+  },
+  {
+   "text": "these",
+   "src": 102.32,
+   "start": 32.073,
+   "end": 32.255,
+   "seg": 3
+  },
+  {
+   "text": "cases",
+   "src": 102.52,
+   "start": 32.255,
+   "end": 32.764,
+   "seg": 3
+  },
+  {
+   "text": "when",
+   "src": 103.08,
+   "start": 32.764,
+   "end": 33.436,
+   "seg": 3
+  },
+  {
+   "text": "model",
+   "src": 103.82,
+   "start": 33.436,
+   "end": 33.782,
+   "seg": 3
+  },
+  {
+   "text": "was",
+   "src": 104.2,
+   "start": 33.782,
+   "end": 34.182,
+   "seg": 3
+  },
+  {
+   "text": "unstable.",
+   "src": 104.64,
+   "start": 34.182,
+   "end": 34.709,
+   "seg": 3
+  },
+  {
+   "text": "So",
+   "src": 105.22,
+   "start": 34.709,
+   "end": 35.4,
+   "seg": 3
+  },
+  {
+   "text": "we",
+   "src": 105.98,
+   "start": 35.4,
+   "end": 35.945,
+   "seg": 3
+  },
+  {
+   "text": "either",
+   "src": 106.58,
+   "start": 35.945,
+   "end": 36.236,
+   "seg": 3
+  },
+  {
+   "text": "need",
+   "src": 106.9,
+   "start": 36.236,
+   "end": 36.545,
+   "seg": 3
+  },
+  {
+   "text": "to",
+   "src": 107.24,
+   "start": 36.545,
+   "end": 37.073,
+   "seg": 3
+  },
+  {
+   "text": "cover",
+   "src": 107.82,
+   "start": 37.073,
+   "end": 37.273,
+   "seg": 3
+  },
+  {
+   "text": "it",
+   "src": 108.04,
+   "start": 37.273,
+   "end": 37.491,
+   "seg": 3
+  },
+  {
+   "text": "properly",
+   "src": 108.28,
+   "start": 37.491,
+   "end": 37.836,
+   "seg": 3
+  },
+  {
+   "text": "with",
+   "src": 108.66,
+   "start": 37.836,
+   "end": 38.345,
+   "seg": 3
+  },
+  {
+   "text": "voice",
+   "src": 109.22,
+   "start": 38.345,
+   "end": 38.691,
+   "seg": 3
+  },
+  {
+   "text": "feedback",
+   "src": 109.6,
+   "start": 38.691,
+   "end": 39.073,
+   "seg": 3
+  },
+  {
+   "text": "or",
+   "src": 110.02,
+   "start": 39.073,
+   "end": 39.636,
+   "seg": 3
+  },
+  {
+   "text": "we",
+   "src": 110.64,
+   "start": 39.636,
+   "end": 39.709,
+   "seg": 3
+  },
+  {
+   "text": "need",
+   "src": 110.72,
+   "start": 39.709,
+   "end": 39.891,
+   "seg": 3
+  },
+  {
+   "text": "to",
+   "src": 110.92,
+   "start": 39.891,
+   "end": 40.0,
+   "seg": 3
+  },
+  {
+   "text": "call",
+   "src": 111.04,
+   "start": 40.0,
+   "end": 40.145,
+   "seg": 3
+  },
+  {
+   "text": "the",
+   "src": 111.2,
+   "start": 40.145,
+   "end": 40.364,
+   "seg": 3
+  },
+  {
+   "text": "exorcist.",
+   "src": 111.44,
+   "start": 40.364,
+   "end": 40.873,
+   "seg": 3
+  },
+  {
+   "text": "It's",
+   "src": 112.5,
+   "start": 41.327,
+   "end": 41.418,
+   "seg": 3
+  },
+  {
+   "text": "up",
+   "src": 112.6,
+   "start": 41.418,
+   "end": 41.564,
+   "seg": 3
+  },
+  {
+   "text": "to",
+   "src": 112.76,
+   "start": 41.564,
+   "end": 41.673,
+   "seg": 3
+  },
+  {
+   "text": "you.",
+   "src": 112.88,
+   "start": 41.673,
+   "end": 41.842,
+   "seg": 3
+  }
+ ]
+}
