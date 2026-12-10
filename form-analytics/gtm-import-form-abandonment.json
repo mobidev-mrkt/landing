@@ -1,0 +1,480 @@
+{
+  "exportFormatVersion": 2,
+  "exportTime": "2026-12-10 12:00:00",
+  "containerVersion": {
+    "path": "accounts/0/containers/0/versions/0",
+    "accountId": "0",
+    "containerId": "0",
+    "containerVersionId": "0",
+    "container": {
+      "path": "accounts/0/containers/0",
+      "accountId": "0",
+      "containerId": "0",
+      "name": "form-abandonment",
+      "publicId": "GTM-NRB3SR9",
+      "usageContext": [
+        "WEB"
+      ]
+    },
+    "tag": [
+      {
+        "accountId": "0",
+        "containerId": "0",
+        "tagId": "50",
+        "name": "Form tracking - HubSpot abandonment",
+        "type": "html",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "html",
+            "value": "<!--\n  mobidev.biz — Form Abandonment tracking for HubSpot forms.\n\n  WHERE: Google Tag Manager (container GTM-NRB3SR9)\n         Tags → New → Custom HTML → paste this whole file.\n         Trigger: \"All Pages\" (Page View / DOM Ready). Fire once per page.\n\n  WHAT IT DOES\n  Listens to every HubSpot form on the page (form.hs-form-private) and pushes\n  these events to dataLayer. GTM then forwards them to GA4 (see README).\n\n    form_view            the form was 50% visible for the first time\n    form_start           first focus / input in any field\n    form_field_complete  a field was left with a value (one event per field, once)\n    form_error           HubSpot showed a validation error (field names only)\n    form_submit_attempt  HubSpot onBeforeFormSubmit (passed client validation)\n    form_submit_success  HubSpot onFormSubmitted\n    form_blocked         the theme's reCAPTCHA check refused the submit\n                         (\"Please try again later\"): a lost lead, not the user's choice\n    form_abandon         the page was hidden/closed after form_start and before\n                         a submit. Sent once per form per page view. Carries the\n                         last field touched, fields filled, fields with errors.\n\n  PRIVACY: never sends field VALUES. Only field names, counts and timings.\n\n  Form Abandonment Rate (FAR), per form_name:\n      FAR = 1 - form_submit_success / form_start      (headline number)\n  form_abandon is the diagnostic event: WHERE people stopped.\n-->\n<script>\n(function () {\n  if (window.__mdFormTracking) { return; }\n  window.__mdFormTracking = true;\n  window.dataLayer = window.dataLayer || [];\n\n  // HubSpot form GUID → readable name. Unknown forms are still tracked as \"hs_<guid8>\".\n  var FORM_NAMES = {\n    '438b123e-a5ad-4c74-a2b8-12188857179e': { name: 'contact_us_page',  lead: true  },\n    'e6c8e54b-f4b9-4909-b748-1108962b459f': { name: 'contact_bottom',   lead: true  }, // home, blog\n    '625045a8-6496-49a0-aa1c-42ce7d17437c': { name: 'contact_service',  lead: true  }, // service pages\n    '622ef348-ff05-4202-897c-58877b2b04a7': { name: 'webinar_access',   lead: true  },\n    'e4164679-e8c0-4aa2-bb04-a18d2985b732': { name: 'newsletter',       lead: false }\n  };\n\n  var states = {};   // guid#n → state object\n  var seq = 0;\n\n  function guidOf(form) {\n    var m = (form.id || '').match(/hsForm_([0-9a-f-]{36})/i);\n    return m ? m[1] : (form.getAttribute('data-form-id') || '');\n  }\n\n  function meta(guid) {\n    return FORM_NAMES[guid] || { name: 'hs_' + String(guid).slice(0, 8), lead: true };\n  }\n\n  function fieldName(el) {\n    return (el && (el.name || el.id) || 'unknown').replace(/^LEGAL_CONSENT\\..*/, 'legal_consent');\n  }\n\n  function isTrackable(el) {\n    if (!el || !el.matches) { return false; }\n    if (!el.matches('input, textarea, select')) { return false; }\n    var t = (el.type || '').toLowerCase();\n    return t !== 'hidden' && t !== 'submit' && t !== 'button';\n  }\n\n  function push(event, st, extra) {\n    var m = meta(st.guid);\n    var o = {\n      event: event,\n      form_id: st.guid,\n      form_name: m.name,\n      form_is_lead: m.lead,\n      form_page: location.pathname,\n      form_position: st.position\n    };\n    if (st.startedAt) { o.form_time_sec = Math.round((Date.now() - st.startedAt) / 1000); }\n    for (var k in extra) { if (Object.prototype.hasOwnProperty.call(extra, k)) { o[k] = extra[k]; } }\n    window.dataLayer.push(o);\n  }\n\n  function filledCount(st) {\n    var n = 0;\n    for (var k in st.filled) { if (st.filled[k]) { n++; } }\n    return n;\n  }\n\n  function attach(form) {\n    if (form.__mdTracked) { return; }\n    var guid = guidOf(form);\n    if (!guid) { return; }\n    form.__mdTracked = true;\n\n    var total = 0;\n    var inputs = form.querySelectorAll('input, textarea, select');\n    for (var i = 0; i < inputs.length; i++) { if (isTrackable(inputs[i])) { total++; } }\n\n    // Same form GUID can be on a page twice; keep them apart.\n    var key = guid + '#' + (++seq);\n    var st = states[key] = {\n      guid: guid, form: form, total: total,\n      position: form.closest('footer, .site-footer') ? 'footer' : 'content',\n      viewed: false, startedAt: 0, lastField: '', filled: {}, errors: {},\n      submitted: false, submitting: false, abandoned: false\n    };\n\n    // form_view\n    if ('IntersectionObserver' in window) {\n      var io = new IntersectionObserver(function (entries) {\n        for (var j = 0; j < entries.length; j++) {\n          if (entries[j].isIntersecting && !st.viewed) {\n            st.viewed = true; io.disconnect();\n            push('form_view', st, { form_fields_total: st.total });\n          }\n        }\n      }, { threshold: 0.5 });\n      io.observe(form);\n    }\n\n    function onInteract(e) {\n      if (!isTrackable(e.target)) { return; }\n      st.lastField = fieldName(e.target);\n      if (!st.startedAt) {\n        st.startedAt = Date.now();\n        push('form_start', st, { form_first_field: st.lastField });\n      }\n    }\n    form.addEventListener('focusin', onInteract);\n    form.addEventListener('input', onInteract);\n\n    // form_field_complete — once per field, when it is left with a value\n    form.addEventListener('focusout', function (e) {\n      var el = e.target;\n      if (!isTrackable(el)) { return; }\n      var f = fieldName(el);\n      var has = (el.type === 'checkbox' || el.type === 'radio') ? el.checked : !!String(el.value || '').trim();\n      if (has && !st.filled[f]) {\n        st.filled[f] = true;\n        push('form_field_complete', st, { form_field: f, form_fields_filled: filledCount(st) });\n      } else if (!has) {\n        st.filled[f] = false;\n      }\n    });\n    form.addEventListener('change', function (e) {\n      var el = e.target;\n      if (isTrackable(el) && (el.type === 'checkbox' || el.type === 'file' || el.tagName === 'SELECT')) {\n        st.filled[fieldName(el)] = el.type === 'checkbox' ? el.checked : !!el.value;\n      }\n    });\n\n    // form_error — HubSpot renders .hs-error-msgs under the field\n    var errTimer = null;\n    new MutationObserver(function () {\n      clearTimeout(errTimer);\n      errTimer = setTimeout(function () {\n        var boxes = form.querySelectorAll('.hs-error-msgs');\n        var names = [];\n        for (var b = 0; b < boxes.length; b++) {\n          var wrap = boxes[b].closest('.hs-form-field');\n          var input = wrap && wrap.querySelector('input, textarea, select');\n          if (!input) { continue; } // the \"Please complete all required fields\" summary\n          var n = fieldName(input);\n          if (names.indexOf(n) === -1) { names.push(n); }\n        }\n        var sig = names.sort().join(',');\n        if (names.length && st.errors.__last !== sig) {\n          st.errors.__last = sig;\n          for (var x = 0; x < names.length; x++) { st.errors[names[x]] = (st.errors[names[x]] || 0) + 1; }\n          push('form_error', st, { form_error_fields: sig, form_error_count: names.length });\n        }\n        if (!names.length) { st.errors.__last = ''; }\n\n        // The theme's own reCAPTCHA check (hubspot-recaptcha.js) blocks the\n        // submit with \"Please try again later\". The lead is lost silently.\n        if (form.querySelector('.recaptcha-error') && !st.blocked) {\n          st.blocked = true;\n          st.submitting = false;\n          push('form_blocked', st, { form_block_reason: 'recaptcha_low_score' });\n        }\n        if (!form.querySelector('.recaptcha-error')) { st.blocked = false; }\n      }, 300);\n    }).observe(form, { childList: true, subtree: true });\n  }\n\n  function scan() {\n    var forms = document.querySelectorAll('form.hs-form-private');\n    for (var i = 0; i < forms.length; i++) { attach(forms[i]); }\n  }\n\n  function byGuid(guid) {\n    var out = [];\n    for (var k in states) { if (states[k].guid === guid) { out.push(states[k]); } }\n    return out;\n  }\n\n  // HubSpot global form callbacks (work for every embed on the page)\n  window.addEventListener('message', function (e) {\n    var d = e.data;\n    if (!d || d.type !== 'hsFormCallback') { return; }\n    if (d.eventName === 'onFormReady') { setTimeout(scan, 0); return; }\n    var list = byGuid(d.id);\n    // pick the one the user actually worked with\n    var st = null;\n    for (var i = 0; i < list.length; i++) { if (list[i].startedAt) { st = list[i]; } }\n    st = st || list[0];\n    if (!st) { return; }\n    if (d.eventName === 'onBeforeFormSubmit') {\n      st.submitting = true;\n      push('form_submit_attempt', st, { form_fields_filled: filledCount(st), form_last_field: st.lastField });\n    } else if (d.eventName === 'onFormSubmitted') {\n      if (st.submitted) { return; }\n      st.submitted = true; st.submitting = false;\n      push('form_submit_success', st, { form_fields_filled: filledCount(st) });\n      try { sessionStorage.setItem('md_form_submitted', meta(st.guid).name); } catch (err) {}\n    }\n  });\n\n  // form_abandon — page hidden / closed / navigated away after form_start\n  function abandonAll(reason) {\n    for (var k in states) {\n      var st = states[k];\n      if (!st.startedAt || st.submitted || st.abandoned) { continue; }\n      // Redirect forms leave the page right after submit: not an abandon.\n      if (st.submitting) { continue; }\n      st.abandoned = true;\n      var errs = [];\n      for (var f in st.errors) { if (f !== '__last') { errs.push(f); } }\n      push('form_abandon', st, {\n        form_last_field: st.lastField,\n        form_fields_filled: filledCount(st),\n        form_fields_total: st.total,\n        form_had_errors: errs.length > 0,\n        form_error_fields: errs.join(','),\n        form_abandon_reason: reason\n      });\n    }\n  }\n  document.addEventListener('visibilitychange', function () {\n    if (document.visibilityState === 'hidden') { abandonAll('page_hidden'); }\n  });\n  window.addEventListener('pagehide', function () { abandonAll('page_exit'); });\n\n  // Forms are lazy-loaded (hubspot-defer.js) — watch the DOM for them.\n  scan();\n  var scanTimer = null;\n  new MutationObserver(function () {\n    if (scanTimer) { return; }\n    scanTimer = setTimeout(function () { scanTimer = null; scan(); }, 500);\n  }).observe(document.body || document.documentElement, { childList: true, subtree: true });\n})();\n</script>\n"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "supportDocumentWrite",
+            "value": "false"
+          }
+        ],
+        "firingTriggerId": [
+          "2147479553"
+        ],
+        "tagFiringOption": "ONCE_PER_LOAD"
+      },
+      {
+        "accountId": "0",
+        "containerId": "0",
+        "tagId": "51",
+        "name": "GA4 - form events",
+        "type": "gaawe",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "sendEcommerceData",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventName",
+            "value": "{{Event}}"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "measurementIdOverride",
+            "value": "{{FA - GA4 Measurement ID}}"
+          },
+          {
+            "type": "LIST",
+            "key": "eventSettingsTable",
+            "list": [
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "form_name"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - form_name}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "form_page"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - form_page}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "form_is_lead"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - form_is_lead}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "form_last_field"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - form_last_field}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "form_fields_filled"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - form_fields_filled}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "form_time_sec"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - form_time_sec}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "form_had_errors"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - form_had_errors}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "form_error_fields"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - form_error_fields}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "form_abandon_reason"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - form_abandon_reason}}"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "firingTriggerId": [
+          "40"
+        ],
+        "tagFiringOption": "ONCE_PER_EVENT"
+      }
+    ],
+    "trigger": [
+      {
+        "accountId": "0",
+        "containerId": "0",
+        "triggerId": "40",
+        "name": "CE - form events",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "MATCH_REGEX",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "^form_(view|start|error|submit_attempt|submit_success|blocked|abandon)$"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "variable": [
+      {
+        "accountId": "0",
+        "containerId": "0",
+        "variableId": "10",
+        "name": "DLV - form_name",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "form_name"
+          }
+        ]
+      },
+      {
+        "accountId": "0",
+        "containerId": "0",
+        "variableId": "11",
+        "name": "DLV - form_page",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "form_page"
+          }
+        ]
+      },
+      {
+        "accountId": "0",
+        "containerId": "0",
+        "variableId": "12",
+        "name": "DLV - form_is_lead",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "form_is_lead"
+          }
+        ]
+      },
+      {
+        "accountId": "0",
+        "containerId": "0",
+        "variableId": "13",
+        "name": "DLV - form_last_field",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "form_last_field"
+          }
+        ]
+      },
+      {
+        "accountId": "0",
+        "containerId": "0",
+        "variableId": "14",
+        "name": "DLV - form_fields_filled",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "form_fields_filled"
+          }
+        ]
+      },
+      {
+        "accountId": "0",
+        "containerId": "0",
+        "variableId": "15",
+        "name": "DLV - form_time_sec",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "form_time_sec"
+          }
+        ]
+      },
+      {
+        "accountId": "0",
+        "containerId": "0",
+        "variableId": "16",
+        "name": "DLV - form_had_errors",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "form_had_errors"
+          }
+        ]
+      },
+      {
+        "accountId": "0",
+        "containerId": "0",
+        "variableId": "17",
+        "name": "DLV - form_error_fields",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "form_error_fields"
+          }
+        ]
+      },
+      {
+        "accountId": "0",
+        "containerId": "0",
+        "variableId": "18",
+        "name": "DLV - form_abandon_reason",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "form_abandon_reason"
+          }
+        ]
+      },
+      {
+        "accountId": "0",
+        "containerId": "0",
+        "variableId": "30",
+        "name": "FA - GA4 Measurement ID",
+        "type": "c",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "value",
+            "value": "G-XXXXXXXXXX"
+          }
+        ]
+      }
+    ],
+    "builtInVariable": [
+      {
+        "accountId": "0",
+        "containerId": "0",
+        "type": "EVENT",
+        "name": "Event"
+      }
+    ]
+  }
+}
