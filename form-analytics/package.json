@@ -1,0 +1,11 @@
+{
+  "name": "mobidev-form-happy-path",
+  "private": true,
+  "description": "Happy-path checks for lead forms on mobidev.biz",
+  "scripts": {
+    "test": "node tests/happy-path.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
