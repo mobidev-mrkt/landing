@@ -24,6 +24,8 @@ header.band{background:radial-gradient(60% 120% at 100% 0%,rgba(74,213,123,.28),
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
 .fig{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .fig b{display:block;font:900 clamp(22px,5.5vw,30px)/1.05 Inter,sans-serif;color:var(--g);white-space:nowrap}
+.fig{min-width:0}
+.rit .fig b{white-space:normal;font-size:clamp(20px,2.2vw,26px);overflow-wrap:break-word}
 .fig span{font-size:14px;color:var(--mute)}
 .fig.warn b{color:var(--r)}
 nav.scroll{display:flex;gap:8px;margin-top:20px}
@@ -148,9 +150,9 @@ footer a{color:var(--g)}
 <section class="band" id="rituals">
 <div class="wrap">
 <h2>Ритуали продукту</h2>
-<div class="figs" style="margin-top:0">
+<div class="figs rit" style="margin-top:0">
 <div class="fig"><b>щотижня</b><span>Triage, 15–30 хв: нові запити й баги в один беклог</span></div>
-<div class="fig"><b>29 січ · 26 лют · 26 бер</b><span>Health review, 30–60 хв: метрики і прогрес по KR</span></div>
+<div class="fig"><b>29&nbsp;січ · 26&nbsp;лют · 26&nbsp;бер</b><span>Health review, 30–60 хв: метрики і прогрес по KR</span></div>
 <div class="fig"><b>кінець березня</b><span>Квартальний перегляд роадмапу і OKR на Q2</span></div>
 <div class="fig"><b>дата TBD</b><span>Бізнес-цілі з маркетингової стратегії H1: переглядаємо матрицю пріоритетів</span></div>
 </div>
