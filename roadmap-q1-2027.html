@@ -87,6 +87,28 @@ label.sel{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--mut
 .risk button{margin-top:10px;background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:8px 12px;font:13px "Open Sans",sans-serif;cursor:pointer;min-height:40px}
 .risk button:hover{border-color:var(--r)}
 footer{color:var(--mute);font-size:14px}
+.biz{background:var(--card);border:1px solid var(--g);border-radius:16px;padding:18px 20px;margin-bottom:22px}
+.biz h3{font-size:20px;color:var(--g);margin-bottom:8px}
+.biz ul{margin:8px 0 10px;padding-left:20px}
+.biz .chain{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;font-size:14px}
+.biz .chain span{background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:5px 11px}
+.biz .chain i{font-style:normal;color:var(--g)}
+.nnl{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:14px}
+@media(max-width:900px){.nnl{grid-template-columns:1fr}}
+.col{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.col>h3{font-size:22px;margin-bottom:2px}
+.col>p{color:var(--mute);font-size:14px;margin-bottom:10px}
+.col.cnow>h3{color:var(--g)}
+.row{border-top:1px solid var(--line);padding:10px 0}
+.row b{display:block;font:700 15px Inter,sans-serif}
+.row b em{font-style:normal;color:var(--g);margin-right:6px}
+.row div{font-size:14px;color:var(--mute);margin-top:3px}
+.row div strong{color:var(--ink);font-weight:600}
+.nots{margin-top:22px;background:var(--rdim);border:1px solid var(--r);border-radius:16px;padding:18px 20px}
+.nots h3{font-size:20px;color:var(--r);margin-bottom:6px}
+.nots ul{margin:8px 0 0;padding-left:20px}
+.nots li{margin:4px 0}
+
 footer a{color:var(--g)}
 @media(prefers-reduced-motion:reduce){#panel{transition:none}}
 </style>
@@ -105,10 +127,42 @@ footer a{color:var(--g)}
 <div class="fig"><b id="startIn">4 січня</b><span id="startLbl">старт кварталу</span></div>
 </div>
 <nav class="scroll" aria-label="Розділи">
-<a href="#plan">Діаграма</a><a href="#load">Навантаження</a><a href="#risks">Ризики</a><a href="#rituals">Ритуали</a>
+<a href="#nnl">Now / Next / Later</a><a href="#plan">Діаграма</a><a href="#load">Навантаження</a><a href="#risks">Ризики</a><a href="#rituals">Ритуали</a>
 </nav>
 </div>
 </header>
+
+<section class="band" id="nnl">
+<div class="wrap">
+<h2>Now / Next / Later</h2>
+<p class="lead" style="margin:-6px 0 18px">Огляд для керівництва: по одному рядку на ціль, очікуваний результат і метрика. Деталі по тижнях нижче, у діаграмі.</p>
+<div class="biz">
+<h3>Зв'язок з бізнесом: готовність money-сторінок до лідогенерації</h3>
+<p>Ліди й конверсії як цілі з'являться після стратегії H1. Проміжна метрика Q1 — частка money-сторінок (послуги, ключові кейси, Home, Contact Us), які одночасно:</p>
+<ul><li>в індексі Google і Bing (O2);</li><li>мають CWV у зоні Good за даними реальних користувачів (O1);</li><li>без помилок аудиту, з валідною schema, автором і датою оновлення (O2, O3);</li><li>згадуються або цитуються AI-асистентами за промптами ICP (O2).</li></ul>
+<p><strong>Ціль на кінець Q1:</strong> щонайменше 80% money-сторінок відповідають першим трьом умовам; для четвертої фіксуємо baseline. Baseline у січні, відповідальна Anastasiia Yarosh. Для внутрішньої команди: час публікації типової сторінки і частка контентних задач, які потребують розробника.</p>
+<div class="chain"><span>Готові money-сторінки</span><i>→</i><span>більше кліків з Google і цитувань в AI</span><i>→</i><span>більше відвідувань ICP</span><i>→</i><span>ліди, MQL, SQL (цілі H1)</span></div>
+</div>
+<div class="nnl">
+<div class="col cnow"><h3>Now</h3><p>Q1 2027, січень–березень</p><div class="row"><b><em>O1</em>Швидкий сайт на мобільних</b><div><strong>Результат:</strong> mobile CWV у зоні Good з 1 березня і без відкатів до кінця кварталу</div><div><strong>Метрика:</strong> LCP p75 ≤ 2.2 с, TTFB p75 ≤ 600 мс, mobile Good URLs 100%</div></div><div class="row"><b><em>O2</em>Сайт видно в Google, Bing і AI</b><div><strong>Результат:</strong> money-сторінки в індексі, без технічних блокерів, факти про компанію однакові всюди</div><div><strong>Метрика:</strong> 100% money-сторінок в індексі, canonical на редирект 0, baseline AI visibility</div></div><div class="row"><b><em>O3</em>Жодної неякісної сторінки</b><div><strong>Результат:</strong> кожна нова сторінка проходить чекліст, потреби внутрішніх користувачів зібрані</div><div><strong>Метрика:</strong> Ahrefs Health Score ≥ 80, 100% нових сторінок за чеклістом</div></div><div class="row"><b><em>O4</em>Редизайн за пріоритетами</b><div><strong>Результат:</strong> матриця пріоритетів, дизайн-система і перша сторінка з матриці в продакшені</div><div><strong>Метрика:</strong> M1–M3 закрито, CWV нової сторінки не гірший за стару</div></div><div class="row"><b><em>O5</em>Рішення щодо Astro</b><div><strong>Результат:</strong> виміряний PoC і рішення go/no-go, план нульового технічного боргу</div><div><strong>Метрика:</strong> рішення ухвалено до 26 лютого</div></div><div class="row"><b><em>O6</em>Безпечний WordPress</b><div><strong>Результат:</strong> актуальні оновлення, робочі бекапи, захищені адмінка і форми</div><div><strong>Метрика:</strong> 0 критичних вразливостей довше 48 год, тест відновлення пройдено</div></div><div class="row"><b><em>O7</em>AIDD</b><div><strong>Результат:</strong> AI-агент виконує типові задачі на сайті, кожен PR проходить AI review</div><div><strong>Метрика:</strong> ≥ 2 скіли в роботі, AI review на 100% PR</div></div><div class="row"><b><em>O8</em>Вимірювання</b><div><strong>Результат:</strong> baseline по всіх метриках, дашборд здоров'я сайту, технічна готовність до A/B</div><div><strong>Метрика:</strong> baseline до 29 січня, A/A-тест без розбіжностей</div></div></div>
+<div class="col"><h3>Next</h3><p>Q2 2027, після стратегії H1</p><div class="row"><b>Бізнес-цілі H1</b><div><strong>Результат:</strong> цілі по лідах, MQL, SQL і трафіку на money-сторінки</div><div><strong>Метрика:</strong> визначає маркетингова стратегія H1</div></div><div class="row"><b>Редизайн сторінок з матриці</b><div><strong>Результат:</strong> Contact Us, Our Team, Clients & Testimonials: одна сторінка на майлстоун</div><div><strong>Метрика:</strong> конверсія сторінки, CWV не гірший</div></div><div class="row"><b>Старт міграції на Astro, якщо «go»</b><div><strong>Результат:</strong> перші шаблони в Astro через AIDD</div><div><strong>Метрика:</strong> CWV і TTFB не гірші, 0 втрат індексації</div></div><div class="row"><b>Контент під пріоритетні ICP-сегменти</b><div><strong>Результат:</strong> money-сторінки й статті під сегменти з H1</div><div><strong>Метрика:</strong> кліки й AI-цитування money-сторінок</div></div><div class="row"><b>Перші A/B-тести</b><div><strong>Результат:</strong> якщо трафік дозволить набрати вибірку</div><div><strong>Метрика:</strong> значущий результат за 1 основною метрикою</div></div></div>
+<div class="col"><h3>Later</h3><p>H2 2027</p><div class="row"><b>Нульовий технічний борг</b><div><strong>Результат:</strong> повна міграція на Astro або завершений рефакторинг WordPress</div><div><strong>Метрика:</strong> 0 legacy-коду до кінця 2027</div></div><div class="row"><b>Регулярні експерименти</b><div><strong>Результат:</strong> A/B-тести на конверсію як щоденна практика</div><div><strong>Метрика:</strong> кількість тестів на квартал, приріст конверсії</div></div><div class="row"><b>Сайт як inbound-канал</b><div><strong>Результат:</strong> сайт масштабує ліди разом із бізнес-цілями</div><div><strong>Метрика:</strong> частка лідів із сайту, MQL і SQL</div></div></div>
+</div>
+<div class="nots">
+<h3>Чого свідомо не робимо в Q1</h3>
+<p>Запити з цього списку йдуть у беклог і розглядаються на квартальному перегляді.</p>
+<ul>
+<li><strong>Редизайн усього сайту.</strong> Лише M1–M3: матриця, дизайн-система і перша сторінка з матриці.</li>
+<li><strong>Саму міграцію на Astro.</strong> У Q1 лише PoC і рішення go/no-go до 26 лютого.</li>
+<li><strong>Великі нові функції на WordPress.</strong> До рішення щодо Astro лише точкові фікси з найбільшим впливом.</li>
+<li><strong>A/B-тести на конверсії.</strong> Готуємо технічне рішення і A/A-тест; для значущих тестів поки замало трафіку.</li>
+<li><strong>Нові контентні кластери і масове створення контенту.</strong> Пріоритетні ICP-сегменти визначить стратегія H1.</li>
+<li><strong>Нові сторінки й функції поза матрицею пріоритетів,</strong> які не пройшли triage.</li>
+<li><strong>Кількісні цілі по лідах і конверсіях.</strong> Вони з'являться після стратегії H1.</li>
+</ul>
+</div>
+</div>
+</section>
 
 <section class="band" id="plan">
 <div class="wrap">
@@ -189,7 +243,7 @@ const I=[
 {id:'a5',o:'O1',t:'Рефакторинг LCP, хвиля 1: Home, блог, Consulting',s:3,e:7,ow:['PS'],kr:'KR2, KR5',d:'Виправлення до середини лютого, щоб ефект встиг проявитися в 28-денному вікні GSC до кінця кварталу.',dep:['a4','a2']},
 {id:'a6',o:'O1',t:'Рефакторинг LCP, хвиля 2: Case studies, UI/UX Audit, React Native, Python',s:7,e:10,ow:['PS'],kr:'KR5',d:'Шаблони з лабораторним LCP 5.9–8.7 с, які не увійшли в першу хвилю.',dep:['a5']},
 {id:'a7',o:'O1',t:'Desktop CLS на 7 шаблонах + валідація в GSC',s:4,e:8,ow:['PS'],kr:'KR4',d:'Case Studies list, Knowledge hub, QA testing, нові case studies, Consulting, Use-cases single. Після виправлення запустити валідацію CLS у GSC (зараз Not started).'},
-{id:'a8',o:'O1',t:'Контроль: mobile Good 12 тижнів, p75 із запасом',s:1,e:13,ow:['PS'],kr:'KR1, KR2, KR4',on:1,d:'Щотижнева перевірка звіту Core Web Vitals у GSC і RUM. Ціль: 100% Good URLs на mobile (зараз 0 із 255), desktop ≥ 90% (зараз 61%).'},
+{id:'a8',o:'O1',t:'Контроль: mobile Good з 1 березня, p75 із запасом',s:1,e:13,ow:['PS'],kr:'KR1, KR2, KR4',on:1,d:'Щотижнева перевірка звіту Core Web Vitals у GSC і RUM. Ціль: mobile у статусі Good не пізніше 1 березня і без відкатів до кінця кварталу; 100% Good URLs на mobile (зараз 0 із 255), desktop ≥ 90% (зараз 61%). Раніше не вийде: GSC рахує дані за 28 днів, а виправлення плануються до середини лютого.'},
 // O2
 {id:'b1',o:'O2',t:'Розслідування падіння трафіку і canonical на редирект',s:0,e:3,ow:['PS','JR'],kr:'KR2',d:'З листопада трафік падає (587 → 205 кліків за пів грудня, позиція 25 → 34). Паралельно +96 нових сторінок з canonical на редирект (усього 114). Перевірити зв\'язок і довести до 0.'},
 {id:'b2',o:'O2',t:'Bing Webmaster Tools',s:1,e:1,ow:['JR'],kr:'KR5',d:'Імпорт з GSC на bing.com/webmasters, 5 хвилин без розробника. Індекс Bing використовують Copilot, ChatGPT search, DuckDuckGo і Yahoo.'},
