@@ -94,6 +94,7 @@ footer a{color:var(--g)}
 <header class="band">
 <div class="wrap">
 <h1>Роадмап сайту Q1 2027</h1>
+<p class="lead" style="margin-bottom:4px">Product Owner: Anastasiia Yarosh</p>
 <p class="lead">Перший квартал будує фундамент: стабільно зелений LCP на мобільних, сайт без блокерів для Google і AI-асистентів, захищений WordPress і рішення щодо Astro до кінця лютого. Роботи йдуть майлстоунами, P0 першими. Натисніть на задачу, щоб побачити KR, відповідального і залежності.</p>
 <div class="figs">
 <div class="fig warn"><b>0 із 255</b><span>мобільних URL у зоні Good (GSC, грудень)</span></div>
@@ -165,13 +166,13 @@ footer a{color:var(--g)}
 
 <script>
 {
-const P={PS:'Pavlo Stepaniuk',JR:'Julia Ramyalg',NP:'Nataliia Pysemska',AV:'Anastasia Voytehina',AZ:'Anna Zakharova',YF:'Yehor Fedosieiev',EK:'Женя Кузьмінов',QA:'QA'};
+const P={AY:'Anastasiia Yarosh (PO)',PS:'Pavlo Stepaniuk',JR:'Julia Ramyalg',NP:'Nataliia Pysemska',AV:'Anastasia Voytehina',AZ:'Anna Zakharova',YF:'Yehor Fedosieiev',EK:'Женя Кузьмінов',QA:'QA'};
 const O=[
 {id:'O1',t:'Стабільно зелена зона CWV на мобільних',p:'P0',ow:['PS']},
 {id:'O2',t:'Фундамент для SEO та AI visibility',p:'P0',ow:['PS','JR']},
 {id:'O6',t:'Безпечна й підтримувана платформа WordPress',p:'P0',ow:['PS']},
 {id:'O3',t:'Жодної неякісно зібраної сторінки',p:'P1',ow:['NP','AV','JR','QA']},
-{id:'O4',t:'Поетапний редизайн за пріоритетами',p:'P1',ow:['AZ','PS','QA']},
+{id:'O4',t:'Поетапний редизайн за пріоритетами',p:'P1',ow:['AY','AZ','PS','QA']},
 {id:'O5',t:'Astro і план позбавлення від технічного боргу',p:'P1',ow:['EK','PS']},
 {id:'O7',t:'Впровадження AIDD',p:'P1',ow:['PS','YF']},
 {id:'O8',t:'Вимірювання та готовність до експериментів',p:'P1',ow:['PS']}];
@@ -214,7 +215,7 @@ const I=[
 {id:'c5',o:'O3',t:'Доступність WCAG 2.2 AA на ключових шаблонах',s:6,e:11,ow:['QA','AV'],kr:'KR4',d:'Контраст, alt, підписи полів форм, фокус і клавіатура; Lighthouse Accessibility ≥ 90 на money-шаблонах.'},
 {id:'c6',o:'O3',t:'Щотижневий Ahrefs Site Audit, власники кластерів',s:1,e:13,ow:['JR'],kr:'KR5',on:1,d:'Автоматичний контроль щотижня; у кожного контентного кластера є власник.'},
 // O4
-{id:'d1',o:'O4',t:'M1. Матриця пріоритетів',s:1,e:4,ow:['AZ','PS'],kr:'M1',d:'Вплив на бізнес, трафік, стан CWV і зусилля. Кандидати: Menu, Contact Us, Author pages, Our Team, Clients & Testimonials, найгірші шаблони за лабораторними замірами.',dep:['c2']},
+{id:'d1',o:'O4',t:'M1. Матриця пріоритетів',s:1,e:4,ow:['AY'],kr:'M1',d:'Вплив на бізнес, трафік, стан CWV і зусилля. Кандидати: Menu, Contact Us, Author pages, Our Team, Clients & Testimonials, найгірші шаблони за лабораторними замірами.',dep:['c2']},
 {id:'d2',o:'O4',t:'M2. Дизайн-система',s:3,e:8,ow:['AZ'],kr:'M2',d:'Бібліотека компонентів, придатна і для WordPress, і для Astro.'},
 {id:'d3',o:'O4',t:'M3. Перший шаблон з матриці в продакшені',s:7,e:13,ow:['AZ','PS','QA'],kr:'M3',d:'CWV не гірший, ніж у старої версії, чекліст пройдено. Якщо Astro отримав «go», робимо одразу в Astro з AIDD.',dep:['d1','d2','e3']},
 // O5
