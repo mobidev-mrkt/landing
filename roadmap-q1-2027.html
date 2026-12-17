@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Роадмап сайту Q1 2027</title>
+<meta name="claude:search" content="Інтерактивна роадмапа робіт над сайтом на перший квартал 2027 року у вигляді діаграми Ганта по тижнях. Роботи згруповані за вісьмома цілями OKR, їх можна фільтрувати за ціллю, відповідальним і пріоритетом, а клік по задачі відкриває деталі й залежності. Нижче теплова карта навантаження людей по тижнях і ризики кварталу. Темний фірмовий стиль із зеленими акцентами.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#222222;--card:#2a2a2a;--card2:#313131;--line:#3b3b3b;--ink:#ffffff;--mute:#b4b4b4;--g:#4AD57B;--r:#DE7356;--gdim:rgba(74,213,123,.16);--rdim:rgba(222,115,86,.12)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Open Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Inter,system-ui,sans-serif;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,5vw,52px);font-weight:900}
+h2{font-size:clamp(24px,3vw,32px);font-weight:700;color:var(--g);margin-bottom:16px}
+p{margin:0}
+.band{padding:clamp(24px,4vw,56px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:radial-gradient(60% 120% at 100% 0%,rgba(74,213,123,.28),rgba(1,173,160,.12) 45%,transparent 70%),var(--bg);padding-bottom:24px}
+.lead{color:var(--mute);max-width:70ch;margin-top:12px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
+.fig{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.fig b{display:block;font:900 clamp(22px,5.5vw,30px)/1.05 Inter,sans-serif;color:var(--g);white-space:nowrap}
+.fig span{font-size:14px;color:var(--mute)}
+.fig.warn b{color:var(--r)}
+nav.scroll{display:flex;gap:8px;margin-top:20px}
+nav.scroll a{color:var(--ink);text-decoration:none;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:8px 14px;white-space:nowrap}
+nav.scroll a:hover{border-color:var(--g)}
+.scroll{overflow-x:auto}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.chip{font:600 14px "Open Sans",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 14px;min-height:40px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--g);color:#222;border-color:var(--g)}
+.chip:focus-visible,select:focus-visible,button:focus-visible,.bar:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+select{font:16px "Open Sans",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px;min-height:44px}
+label.sel{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--mute)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mute);margin:6px 0 14px}
+.legend i{display:inline-block;width:22px;height:12px;border-radius:4px;vertical-align:-1px;margin-right:6px}
+.gantt{display:grid;grid-template-columns:clamp(150px,24vw,260px) repeat(14,minmax(46px,1fr));min-width:900px;position:relative}
+.gantt>div{border-bottom:1px solid var(--line)}
+.hd{font:600 13px Inter,sans-serif;color:var(--mute);padding:6px 4px;text-align:center;background:var(--bg)}
+.hd.m{color:var(--ink);text-align:start;border-left:1px solid var(--line)}
+.lab{position:sticky;left:0;z-index:2;background:var(--bg);padding:8px 10px 8px 0;font-size:14px;line-height:1.3;border-right:1px solid var(--line)}
+.lane{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;padding:18px 0 8px;border-bottom:1px solid var(--line)!important}
+.lane h3{font-size:18px;font-weight:700}
+.lane .p{font:700 12px Inter,sans-serif;border-radius:6px;padding:2px 7px;background:var(--g);color:#222}
+.lane .p.p1{background:transparent;color:var(--g);border:1px solid var(--g)}
+.lane .who{font-size:14px;color:var(--mute)}
+.cell{position:relative}
+.cell.alt{background:rgba(255,255,255,.025)}
+.bar{margin:6px 3px;border-radius:8px;padding:6px 9px;font-size:13px;line-height:1.25;cursor:pointer;border:1px solid var(--g);background:var(--g);color:#222;font-weight:600;text-align:start;font-family:"Open Sans",sans-serif;align-self:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;z-index:1}
+.bar.p1{background:var(--gdim);color:var(--ink)}
+.bar.on{background:repeating-linear-gradient(135deg,rgba(74,213,123,.18) 0 8px,transparent 8px 16px);color:var(--ink);border-style:dashed}
+.bar.ms{background:#fff;color:#222;border-color:#fff}
+.bar.dim{opacity:.22}
+.bar.hl{box-shadow:0 0 0 3px var(--r)}
+.bar.sel{box-shadow:0 0 0 3px #fff}
+.now{position:absolute;top:0;bottom:0;width:2px;background:var(--r);z-index:4;pointer-events:none}
+.note{font-size:14px;color:var(--mute);margin-top:10px}
+#panel{position:fixed;inset:0 0 0 auto;width:min(460px,100%);background:#1b1b1b;border-left:1px solid var(--g);z-index:20;padding:24px 20px;overflow-y:auto;transform:translateX(100%);transition:transform .2s}
+#panel.open{transform:none;visibility:visible}#panel:not(.open){visibility:hidden}
+#panel h3{font-size:24px;margin:8px 0 12px}
+#panel .tag{display:inline-block;font:600 13px Inter,sans-serif;color:var(--g);border:1px solid var(--g);border-radius:999px;padding:3px 10px;margin:0 6px 6px 0}
+#panel dl{margin:16px 0 0;display:grid;grid-template-columns:8em minmax(0,1fr);gap:8px 10px;font-size:15px}
+#panel dt{color:var(--mute)}
+#panel dd{margin:0}
+#panel .links button{display:block;width:100%;text-align:start;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:6px;font:14px "Open Sans",sans-serif;cursor:pointer;min-height:44px}
+#panel .links button:hover{border-color:var(--g)}
+#close{float:right;background:none;border:1px solid var(--line);color:var(--ink);border-radius:10px;width:44px;height:44px;font-size:20px;cursor:pointer}
+#shade{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:19;display:none}
+#shade.open{display:block}
+.heat{border-collapse:collapse;min-width:760px;width:100%;font-size:14px}
+.heat th,.heat td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:center}
+.heat th:first-child,.heat td:first-child{text-align:start;white-space:nowrap;position:sticky;left:0;background:var(--bg)}
+.heat th{font:600 13px Inter,sans-serif;color:var(--mute)}
+.heat td.c{font:700 14px Inter,sans-serif;border-radius:6px}
+.l1{background:var(--gdim)}.l2{background:rgba(74,213,123,.38);color:#fff}.l3{background:var(--r);color:#222}
+.risks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
+.risk{border:1px solid var(--r);background:var(--rdim);border-radius:14px;padding:14px 16px}
+.risk b{color:var(--r);font-family:Inter,sans-serif}
+.risk p{font-size:15px;margin-top:6px}
+.risk .m{color:var(--mute);font-size:14px;margin-top:8px}
+.risk button{margin-top:10px;background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:8px 12px;font:13px "Open Sans",sans-serif;cursor:pointer;min-height:40px}
+.risk button:hover{border-color:var(--r)}
+footer{color:var(--mute);font-size:14px}
+footer a{color:var(--g)}
+@media(prefers-reduced-motion:reduce){#panel{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band">
+<div class="wrap">
+<h1>Роадмап сайту Q1 2027</h1>
+<p class="lead">Перший квартал будує фундамент: стабільно зелений LCP на мобільних, сайт без блокерів для Google і AI-асистентів, захищений WordPress і рішення щодо Astro до кінця лютого. Роботи йдуть майлстоунами, P0 першими. Натисніть на задачу, щоб побачити KR, відповідального і залежності.</p>
+<div class="figs">
+<div class="fig warn"><b>0 із 255</b><span>мобільних URL у зоні Good (GSC, грудень)</span></div>
+<div class="fig"><b>LCP ≤ 2.2 с</b><span>ціль p75 на mobile, поріг 2.5 с</span></div>
+<div class="fig"><b>26 лютого</b><span>go/no-go щодо міграції на Astro</span></div>
+<div class="fig"><b id="startIn">4 січня</b><span id="startLbl">старт кварталу</span></div>
+</div>
+<nav class="scroll" aria-label="Розділи">
+<a href="#plan">Діаграма</a><a href="#load">Навантаження</a><a href="#risks">Ризики</a><a href="#rituals">Ритуали</a>
+</nav>
+</div>
+</header>
+
+<section class="band" id="plan">
+<div class="wrap">
+<h2>План по тижнях</h2>
+<div class="ctl" id="objChips" role="group" aria-label="Фільтр за ціллю"></div>
+<div class="ctl">
+<label class="sel" for="owner">Відповідальний
+<select id="owner"></select></label>
+<label class="sel" for="prio">Пріоритет
+<select id="prio"><option value="">Усі</option><option value="P0">P0</option><option value="P1">P1</option></select></label>
+</div>
+<div class="legend">
+<span><i style="background:var(--g)"></i>P0</span>
+<span><i style="background:var(--gdim);border:1px solid var(--g)"></i>P1</span>
+<span><i style="background:repeating-linear-gradient(135deg,rgba(74,213,123,.35) 0 4px,transparent 4px 8px);border:1px dashed var(--g)"></i>Постійний процес</span>
+<span><i style="background:#fff"></i>Майлстоун</span>
+<span><i style="background:var(--r);width:3px"></i>Сьогодні</span>
+</div>
+<div class="scroll"><div class="gantt" id="gantt"></div></div>
+<p class="note">Тижні починаються з понеділка. Перша колонка: роботи, які в документі позначені «розбираємо першими», до старту кварталу.</p>
+</div>
+</section>
+
+<section class="band" id="load">
+<div class="wrap">
+<h2>Навантаження по тижнях</h2>
+<p class="lead" style="margin:0 0 16px">Скільки задач одночасно веде кожна людина (без постійних процесів). Червоне означає 5 і більше паралельних задач: тут план варто розвантажити або пересунути P1.</p>
+<div class="scroll"><table class="heat" id="heat"></table></div>
+</div>
+</section>
+
+<section class="band" id="risks">
+<div class="wrap">
+<h2>Ризики кварталу</h2>
+<div class="risks" id="riskList"></div>
+</div>
+</section>
+
+<section class="band" id="rituals">
+<div class="wrap">
+<h2>Ритуали продукту</h2>
+<div class="figs" style="margin-top:0">
+<div class="fig"><b>щотижня</b><span>Triage, 15–30 хв: нові запити й баги в один беклог</span></div>
+<div class="fig"><b>29 січ · 26 лют · 26 бер</b><span>Health review, 30–60 хв: метрики і прогрес по KR</span></div>
+<div class="fig"><b>кінець березня</b><span>Квартальний перегляд роадмапу і OKR на Q2</span></div>
+<div class="fig"><b>дата TBD</b><span>Бізнес-цілі з маркетингової стратегії H1: переглядаємо матрицю пріоритетів</span></div>
+</div>
+</div>
+</section>
+
+<footer class="band">
+<div class="wrap">Джерело: <a href="https://docs.google.com/document/d/1syIWsmHmscFQd3PFyLhMK6wR3A9H2_wbJBLYtmGF0D0/edit">Website Strategy 2027: фокус року і цілі Q1</a>. Терміни задач усередині кварталу запропоновані як план і уточнюються на triage.</div>
+</footer>
+
+<div id="shade"></div>
+<aside id="panel" aria-hidden="true" aria-label="Деталі задачі"><button id="close" aria-label="Закрити">×</button><div id="pbody"></div></aside>
+
+<script>
+{
+const P={PS:'Pavlo Stepaniuk',JR:'Julia Ramyalg',NP:'Nataliia Pysemska',AV:'Anastasia Voytehina',AZ:'Anna Zakharova',YF:'Yehor Fedosieiev',EK:'Женя Кузьмінов',QA:'QA'};
+const O=[
+{id:'O1',t:'Стабільно зелена зона CWV на мобільних',p:'P0',ow:['PS']},
+{id:'O2',t:'Фундамент для SEO та AI visibility',p:'P0',ow:['PS','JR']},
+{id:'O6',t:'Безпечна й підтримувана платформа WordPress',p:'P0',ow:['PS']},
+{id:'O3',t:'Жодної неякісно зібраної сторінки',p:'P1',ow:['NP','AV','JR','QA']},
+{id:'O4',t:'Поетапний редизайн за пріоритетами',p:'P1',ow:['AZ','PS','QA']},
+{id:'O5',t:'Astro і план позбавлення від технічного боргу',p:'P1',ow:['EK','PS']},
+{id:'O7',t:'Впровадження AIDD',p:'P1',ow:['PS','YF']},
+{id:'O8',t:'Вимірювання та готовність до експериментів',p:'P1',ow:['PS']}];
+// week 0 = до 31 грудня; 1..13 = тижні з 4 січня
+const WS=[null,'2027-01-04','2027-01-11','2027-01-18','2027-01-25','2027-02-01','2027-02-08','2027-02-15','2027-02-22','2027-03-01','2027-03-08','2027-03-15','2027-03-22','2027-03-29'];
+const I=[
+// O1
+{id:'a1',o:'O1',t:'Розбір LCP нової Home і шаблонів блогу',s:0,e:2,ow:['PS'],kr:'KR5',d:'Нова Home page має лабораторний LCP 5.8 с (погіршення після редизайну), Blog list 7.0 с, нові статті до 4.5 с. Знайти LCP-елемент і причину на кожному шаблоні.'},
+{id:'a2',o:'O1',t:'Кешування HTML на edge Cloudflare',s:1,e:3,ow:['PS'],kr:'KR3',d:'Зараз HTML не кешується (cf-cache-status: DYNAMIC, no-store), кожен запит іде до WordPress. Ціль TTFB p75 на mobile ≤ 600 мс. Ймовірно, найшвидший виграш для LCP.'},
+{id:'a3',o:'O1',t:'RUM: Cloudflare Web Analytics, далі web-vitals → GA4 → BigQuery',s:1,e:5,ow:['PS'],kr:'KR6',d:'Тиждень 1: увімкнути Cloudflare Web Analytics для швидких польових даних. Далі web-vitals (attribution) у GA4, експорт у BigQuery, запит p75 по сторінках. Скрипт додати у винятки Delay JS у WP Rocket.'},
+{id:'a4',o:'O1',t:'Список пріоритетних шаблонів (GSC + лаб)',s:1,e:2,ow:['PS'],kr:'KR5',d:'Групи з найгіршими польовими показниками і найбільшим трафіком плюс лабораторні заміри. Для кожної групи фіксуємо проблемну метрику.',dep:['a1']},
+{id:'a5',o:'O1',t:'Рефакторинг LCP, хвиля 1: Home, блог, Consulting',s:3,e:7,ow:['PS'],kr:'KR2, KR5',d:'Виправлення до середини лютого, щоб ефект встиг проявитися в 28-денному вікні GSC до кінця кварталу.',dep:['a4','a2']},
+{id:'a6',o:'O1',t:'Рефакторинг LCP, хвиля 2: Case studies, UI/UX Audit, React Native, Python',s:7,e:10,ow:['PS'],kr:'KR5',d:'Шаблони з лабораторним LCP 5.9–8.7 с, які не увійшли в першу хвилю.',dep:['a5']},
+{id:'a7',o:'O1',t:'Desktop CLS на 7 шаблонах + валідація в GSC',s:4,e:8,ow:['PS'],kr:'KR4',d:'Case Studies list, Knowledge hub, QA testing, нові case studies, Consulting, Use-cases single. Після виправлення запустити валідацію CLS у GSC (зараз Not started).'},
+{id:'a8',o:'O1',t:'Контроль: mobile Good 12 тижнів, p75 із запасом',s:1,e:13,ow:['PS'],kr:'KR1, KR2, KR4',on:1,d:'Щотижнева перевірка звіту Core Web Vitals у GSC і RUM. Ціль: 100% Good URLs на mobile (зараз 0 із 255), desktop ≥ 90% (зараз 61%).'},
+// O2
+{id:'b1',o:'O2',t:'Розслідування падіння трафіку і canonical на редирект',s:0,e:3,ow:['PS','JR'],kr:'KR2',d:'З листопада трафік падає (587 → 205 кліків за пів грудня, позиція 25 → 34). Паралельно +96 нових сторінок з canonical на редирект (усього 114). Перевірити зв\'язок і довести до 0.'},
+{id:'b2',o:'O2',t:'Bing Webmaster Tools',s:1,e:1,ow:['JR'],kr:'KR5',d:'Імпорт з GSC на bing.com/webmasters, 5 хвилин без розробника. Індекс Bing використовують Copilot, ChatGPT search, DuckDuckGo і Yahoo.'},
+{id:'b3',o:'O2',t:'IndexNow',s:1,e:2,ow:['PS'],kr:'KR5',d:'Плагін IndexNow від Microsoft або функція SEO-плагіна; додатково Cloudflare Crawler Hints. Зараз 638 змінених сторінок не відправлено.',dep:['b2']},
+{id:'b4',o:'O2',t:'Логи Cloudflare → Ahrefs Bot Analytics',s:2,e:3,ow:['PS'],kr:'KR4',d:'Зараз 0 подій: невідомо, як часто Googlebot і AI-боти сканують сайт і які відповіді отримують.'},
+{id:'b5',o:'O2',t:'Uptime, 5xx і алерти',s:2,e:3,ow:['PS'],kr:'KR3',d:'Uptime ≥ 99.9%, частка 5xx у Crawl Stats близька до 0, алерти відповідальним.'},
+{id:'b6',o:'O2',t:'Індексація money-сторінок і рішення по 156 сторінках команди',s:3,e:6,ow:['JR'],kr:'KR1, KR2',d:'100% пріоритетних сторінок в індексі; рішення для кожної важливої сторінки у статусі not indexed; sitemap лише з canonical 200 URL.',dep:['b1']},
+{id:'b7',o:'O2',t:'Schema і dateModified',s:4,e:9,ow:['PS'],kr:'KR6, KR7',d:'Organization, Service, Article + Person, FAQ, BreadcrumbList на money-сторінках; Article schema на 292 статтях; 0 помилок schema.org (зараз 42); коректний dateModified (зараз 358 сторінок).'},
+{id:'b8',o:'O2',t:'Однакові факти про компанію всюди',s:3,e:6,ow:['JR'],kr:'KR8',d:'Кількість людей, роки, локації, послуги, кейси збігаються на сайті, Clutch, інших директоріях і LinkedIn.'},
+{id:'b9',o:'O2',t:'Оновлення money-сторінок і топ-статей',s:5,e:12,ow:['JR'],kr:'KR9',d:'Автор, дата оновлення, актуальні дані, фрагменти для цитування; рішення по 29 сторінках без оновлення понад 12 місяців.',dep:['b8']},
+{id:'b10',o:'O2',t:'Baseline AI visibility',s:2,e:4,ow:['JR','PS'],kr:'KR10',d:'Набір промптів за темами ICP у HubSpot AEO або Ahrefs Brand Radar, частка згадок і цитувань, сегмент AI-referral у GA4.'},
+// O6
+{id:'f1',o:'O6',t:'2FA і ревізія доступів',s:1,e:1,ow:['PS'],kr:'KR5',d:'2FA для всіх адміністраторів, ревізія облікових записів з доступом.'},
+{id:'f2',o:'O6',t:'Бекапи поза сервером',s:1,e:2,ow:['PS'],kr:'KR3',d:'Щоденні бекапи файлів і бази даних поза основним сервером.'},
+{id:'f3',o:'O6',t:'Сканування вразливостей, моніторинг, PHP',s:2,e:3,ow:['PS'],kr:'KR5, KR6',d:'Patchstack або Wordfence з алертами; моніторинг помилок сервера; підтримувана версія PHP.'},
+{id:'f4',o:'O6',t:'Аудит плагінів',s:2,e:4,ow:['PS'],kr:'KR2',d:'Невикористані й неактуальні видалити; для кожного залишеного відомо, навіщо він і хто відповідає.'},
+{id:'f5',o:'O6',t:'WAF і правила Cloudflare',s:3,e:4,ow:['PS'],kr:'KR4',d:'Захист адмінки і форм, rate limiting. Пошукові та AI-боти не блокуються: перевірити по логах ботів.',dep:['b4']},
+{id:'f6',o:'O6',t:'Тест відновлення з бекапу',s:6,e:6,ow:['PS'],kr:'KR3',ms:1,d:'Щонайменше один тест відновлення за квартал.',dep:['f2']},
+{id:'f7',o:'O6',t:'Оновлення через staging раз на 2 тижні',s:3,e:13,ow:['PS'],kr:'KR1',on:1,d:'Ядро, тема і плагіни за графіком; критичні патчі безпеки протягом 48 годин.'},
+// O3
+{id:'c1',o:'O3',t:'Чекліст публікації на 100% нових сторінок',s:1,e:13,ow:['NP','AV','JR','QA'],kr:'KR1',on:1,d:'Чекліст (Page DoD) уже затверджено в Confluence. Застосовується до кожної нової сторінки.'},
+{id:'c2',o:'O3',t:'Інтерв\'ю внутрішніх користувачів',s:2,e:4,ow:['NP'],kr:'KR6',d:'Контент-команда, маркетинг, sales, SDR, HR, AM: незручності в роботі з сайтом і функціонал, якого бракує. Baseline часу публікації типової сторінки.'},
+{id:'c3',o:'O3',t:'Базові контентні помилки → Health Score ≥ 80',s:2,e:8,ow:['AV','JR'],kr:'KR2',d:'Meta description (198), порожній H1 (14), задовгий title (40), alt-тексти (9). Зараз Health Score 52.'},
+{id:'c4',o:'O3',t:'Рішення по legacy-сторінках',s:3,e:9,ow:['JR','NP'],kr:'KR3',d:'Для 100% сторінок у межах scope: refresh, new template, merge, 301 або 410.'},
+{id:'c5',o:'O3',t:'Доступність WCAG 2.2 AA на ключових шаблонах',s:6,e:11,ow:['QA','AV'],kr:'KR4',d:'Контраст, alt, підписи полів форм, фокус і клавіатура; Lighthouse Accessibility ≥ 90 на money-шаблонах.'},
+{id:'c6',o:'O3',t:'Щотижневий Ahrefs Site Audit, власники кластерів',s:1,e:13,ow:['JR'],kr:'KR5',on:1,d:'Автоматичний контроль щотижня; у кожного контентного кластера є власник.'},
+// O4
+{id:'d1',o:'O4',t:'M1. Матриця пріоритетів',s:1,e:4,ow:['AZ','PS'],kr:'M1',d:'Вплив на бізнес, трафік, стан CWV і зусилля. Кандидати: Menu, Contact Us, Author pages, Our Team, Clients & Testimonials, найгірші шаблони за лабораторними замірами.',dep:['c2']},
+{id:'d2',o:'O4',t:'M2. Дизайн-система',s:3,e:8,ow:['AZ'],kr:'M2',d:'Бібліотека компонентів, придатна і для WordPress, і для Astro.'},
+{id:'d3',o:'O4',t:'M3. Перший шаблон з матриці в продакшені',s:7,e:13,ow:['AZ','PS','QA'],kr:'M3',d:'CWV не гірший, ніж у старої версії, чекліст пройдено. Якщо Astro отримав «go», робимо одразу в Astro з AIDD.',dep:['d1','d2','e3']},
+// O5
+{id:'e1',o:'O5',t:'PoC Astro на 1–2 шаблонах',s:1,e:5,ow:['EK','PS'],kr:'KR1',d:'Наприклад, blog single і service page; порівняння CWV і TTFB з поточним WordPress.'},
+{id:'e2',o:'O5',t:'Workflow редакторів і SEO-ризики міграції',s:3,e:7,ow:['EK','PS'],kr:'KR2',d:'Headless WordPress чи інша CMS; URL, редиректи, schema, внутрішні посилання. Враховуємо потреби контент-команди з інтерв\'ю.',dep:['c2']},
+{id:'e3',o:'O5',t:'Go/no-go щодо Astro',s:8,e:8,ow:['EK','PS'],kr:'KR3',ms:1,d:'До кінця лютого: документ з оцінкою зусиль і поетапним планом міграції, безпечним для SEO.',dep:['e1','e2']},
+{id:'e4',o:'O5',t:'План нульового технічного боргу до кінця 2027',s:9,e:11,ow:['EK','PS'],kr:'KR4',d:'Квартальні майлстоуни, прив\'язані до рішення щодо Astro; фіксована частка ресурсу спринту на борг.',dep:['e3']},
+// O7
+{id:'g1',o:'O7',t:'Контекст для AI в репозиторіях',s:1,e:3,ow:['YF','PS'],kr:'KR1',d:'CLAUDE.md, правила, кодстайл, DoD.'},
+{id:'g2',o:'O7',t:'AI code review на кожному PR',s:2,e:3,ow:['YF'],kr:'KR4',d:'Автоматичний AI-review у процесі pull request.'},
+{id:'g3',o:'O7',t:'Скіли й агенти для повторюваних задач',s:3,e:8,ow:['YF','PS'],kr:'KR2',d:'Список задач для автоматизації ще уточнюється в документі.',dep:['g1']},
+{id:'g4',o:'O7',t:'Частка задач через AIDD, lead time vs baseline',s:1,e:13,ow:['YF'],kr:'KR3',on:1,d:'Не менше [X]% задач Q1 через AIDD; порівнюємо lead time і кількість багів з baseline.'},
+// O8
+{id:'h1',o:'O8',t:'Baseline по всіх метриках',s:1,e:4,ow:['PS'],kr:'KR1',d:'Щоб у стратегії H1 одразу підставити цільові цифри.'},
+{id:'h2',o:'O8',t:'Дашборд здоров\'я сайту',s:4,e:8,ow:['PS'],kr:'KR1',d:'CWV, TTFB, індексація, uptime, безпека, AI visibility, конверсії в одному місці.',dep:['a3','h1']},
+{id:'h3',o:'O8',t:'Вибір інструменту A/B',s:5,e:7,ow:['PS'],kr:'KR2',d:'Критерії: вплив на CWV, ціна, інтеграція з GA4 і HubSpot, підтримка Astro. GrowthBook, PostHog, VWO, Convert або кастомне рішення.'},
+{id:'h4',o:'O8',t:'Розподіл трафіку на edge (Cloudflare Workers)',s:8,e:11,ow:['PS'],kr:'KR3',d:'Без мерехтіння і втрат CWV.',dep:['h3']},
+{id:'h5',o:'O8',t:'A/A-тест і процес експериментів',s:11,e:13,ow:['PS'],kr:'KR4',d:'Перевірка розподілу і метрик; правила: мінімальна вибірка, тривалість, одна основна метрика.',dep:['h4']}];
+const R=[
+{t:'Перевантаження dev-команди',i:'Високий',p:'Висока',m:'P0 спершу (O1, O2, O6), майлстоуни, обмеження задач у роботі, AIDD.',ids:['a5','a7','e1','f4','b7']},
+{t:'Трафік падає далі з нетехнічної причини',i:'Високий',p:'Середня',m:'Розбір зв\'язку з canonical і оновленнями Google; фокус на контентних блокерах O2.',ids:['b1','b9']},
+{t:'Подвійні інвестиції у WordPress перед міграцією',i:'Середній',p:'Висока',m:'До go/no-go лише точкові фікси з найбільшим впливом.',ids:['e3','d3']},
+{t:'Регресії CWV після релізів',i:'Високий',p:'Середня',m:'RUM і CWV у чеклісті публікації.',ids:['a3','c1']},
+{t:'Ефект виправлень видно в GSC через 28 днів',i:'Середній',p:'Висока',m:'RUM для щоденного контролю; перша хвиля виправлень до середини лютого.',ids:['a3','a5']},
+{t:'Інцидент безпеки або падіння сервера',i:'Критичний',p:'Середня',m:'Регламент оновлень, WAF, бекапи з тестом відновлення, моніторинг.',ids:['f2','f5','f6','f7']},
+{t:'Втрата позицій під час міграції',i:'Високий',p:'Середня',m:'Карта редиректів, поетапний перехід, моніторинг індексації.',ids:['e2','e4']},
+{t:'Дизайнер стає вузьким місцем',i:'Середній',p:'Висока',m:'Дизайн-система, один шаблон за раз.',ids:['d2','d3']},
+{t:'Знання зосереджені в окремих людей',i:'Середній',p:'Середня',m:'Документація і контекст для AI в репозиторіях.',ids:['g1']},
+{t:'Бізнес-цілі H1 змінюють пріоритети посеред кварталу',i:'Середній',p:'Висока',m:'Документ живий; матриця пріоритетів переглядається.',ids:['d1']}];
+
+const $=s=>document.querySelector(s);
+const ob=id=>O.find(o=>o.id===id);
+const it=id=>I.find(x=>x.id===id);
+const fmt=d=>new Date(d+'T00:00:00').toLocaleDateString('uk-UA',{day:'numeric',month:'short'});
+const span=x=>x.s===x.e?(x.s?'тиждень з '+fmt(WS[x.s]):'до 31 грудня'):((x.s?'з '+fmt(WS[x.s]):'з грудня')+' до '+(x.e===13?'2 квітня':(x.e?fmt(shift(WS[x.e],4)):'31 грудня')));
+function shift(d,n){const t=new Date(d+'T00:00:00');t.setDate(t.getDate()+n);return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')}
+let st={o:'',w:'',p:'',sel:'',hl:[]};
+
+// days to start
+{const now=new Date();now.setHours(0,0,0,0);const st0=new Date('2027-01-04T00:00:00');const d=Math.round((st0-now)/864e5);if(d>0){$('#startIn').textContent=d+' '+(d%10===1&&d%100!==11?'день':(d%10>=2&&d%10<=4&&(d%100<10||d%100>=20)?'дні':'днів'));$('#startLbl').textContent='до старту кварталу 4 січня'}}
+
+// controls
+$('#objChips').innerHTML=['<button class="chip" data-o="" aria-pressed="true">Усі цілі</button>'].concat(O.map(o=>`<button class="chip" data-o="${o.id}" aria-pressed="false" title="${o.t}">${o.id}</button>`)).join('');
+$('#owner').innerHTML='<option value="">Усі</option>'+Object.entries(P).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
+
+function visible(x){const o=ob(x.o);return(!st.o||x.o===st.o)&&(!st.w||x.ow.includes(st.w))&&(!st.p||o.p===st.p)}
+
+function draw(){
+  const g=$('#gantt');let h='<div class="hd m" style="grid-column:1">Задача</div><div class="hd m" style="grid-column:2">Гру</div><div class="hd m" style="grid-column:3/span 4">Січень</div><div class="hd m" style="grid-column:7/span 4">Лютий</div><div class="hd m" style="grid-column:11/span 5">Березень</div>';
+  h+='<div class="hd" style="grid-column:1"></div>'+WS.map((w,i)=>`<div class="hd" style="grid-column:${i+2}">${w?new Date(w+'T00:00:00').getDate():'до 31'}</div>`).join('');
+  O.forEach(o=>{
+    const xs=I.filter(x=>x.o===o.id&&visible(x));
+    if(!xs.length)return;
+    h+=`<div class="lane"><h3>${o.id}. ${o.t}</h3><span class="p ${o.p==='P1'?'p1':''}">${o.p}</span><span class="who">${o.ow.map(k=>P[k]).join(', ')}</span></div>`;
+    xs.forEach(x=>{
+      const cls=['bar',o.p==='P1'?'p1':'',x.on?'on':'',x.ms?'ms':'',st.sel===x.id?'sel':'',st.hl.includes(x.id)?'hl':'',st.hl.length&&!st.hl.includes(x.id)&&st.sel!==x.id?'dim':''].join(' ');
+      h+=`<div class="lab" style="grid-column:1">${x.t}</div>`;
+      for(let c=0;c<14;c++)h+=`<div class="cell ${c%2?'alt':''}" style="grid-column:${c+2};grid-row:span 1"></div>`;
+      h+=`<button class="${cls}" style="grid-column:${x.s+2}/${x.e+3};grid-row:-1;margin-top:-1px" data-id="${x.id}" title="${x.t}">${x.ms?'◆ ':''}${x.t}</button>`;
+    });
+  });
+  g.innerHTML=h;
+  // place bars on same row as their label: use explicit rows
+  let r=2;[...g.children].forEach(el=>{
+    if(el.classList.contains('lane')){r++;el.style.gridRow=r;}
+    else if(el.classList.contains('lab')){r++;el.style.gridRow=r;}
+    else if(el.classList.contains('cell')||el.classList.contains('bar')){el.style.gridRow=r;}
+  });
+  [...g.querySelectorAll('.hd')].forEach((el,i)=>el.style.gridRow=i<5?1:2);
+  // today marker
+  const now=new Date();now.setHours(0,0,0,0);let col=-1,frac=0;
+  for(let i=1;i<WS.length;i++){const a=new Date(WS[i]+'T00:00:00'),b=new Date(a);b.setDate(b.getDate()+7);if(now>=a&&now<b){col=i;frac=(now-a)/(b-a)}}
+  if(col<0&&now<new Date('2027-01-04T00:00:00')&&now>=new Date('2026-12-14T00:00:00')){col=0;frac=Math.min(1,Math.max(0,(now-new Date('2026-12-14T00:00:00'))/(21*864e5)))}
+  if(col>=0){const lab=g.querySelector('.lab, .hd');const cells=g.querySelectorAll('.hd');const head=cells[6+col];if(head){const m=document.createElement('div');m.className='now';m.style.left=(head.offsetLeft+head.offsetWidth*frac)+'px';g.appendChild(m)}}
+  heat();
+}
+
+function heat(){
+  const ks=Object.keys(P);
+  let h='<thead><tr><th>Людина</th>'+WS.map(w=>`<th>${w?fmt(w):'гру'}</th>`).join('')+'</tr></thead><tbody>';
+  ks.forEach(k=>{
+    const row=WS.map((_,c)=>I.filter(x=>!x.on&&x.ow.includes(k)&&x.s<=c&&x.e>=c).length);
+    h+=`<tr><td>${P[k]}</td>`+row.map(n=>`<td class="c ${n>=5?'l3':n>=3?'l2':n>=1?'l1':''}">${n||''}</td>`).join('')+'</tr>';
+  });
+  $('#heat').innerHTML=h+'</tbody>';
+}
+
+function risks(){
+  $('#riskList').innerHTML=R.map((r,i)=>`<div class="risk"><b>${r.t}</b><p>Вплив: ${r.i}. Ймовірність: ${r.p}.</p><p class="m">${r.m}</p><button data-r="${i}">Показати задачі на діаграмі</button></div>`).join('');
+}
+
+function open(id){
+  const x=it(id),o=ob(x.o);st.sel=id;
+  const deps=(x.dep||[]).map(it);const blocks=I.filter(y=>(y.dep||[]).includes(id));
+  const rs=R.filter(r=>r.ids.includes(id));
+  $('#pbody').innerHTML=`<span class="tag">${o.id} · ${o.p}</span><span class="tag">${x.kr}</span>${x.ms?'<span class="tag">Майлстоун</span>':''}${x.on?'<span class="tag">Постійний процес</span>':''}
+  <h3>${x.t}</h3><p>${x.d}</p>
+  <dl><dt>Ціль</dt><dd>${o.t}</dd><dt>Відповідальні</dt><dd>${x.ow.map(k=>P[k]).join(', ')}</dd><dt>Терміни</dt><dd>${span(x)}</dd>
+  ${rs.length?`<dt>Ризики</dt><dd style="color:var(--r)">${rs.map(r=>r.t).join('; ')}</dd>`:''}</dl>
+  ${deps.length?'<h3 style="font-size:16px;margin-top:20px">Залежить від</h3><div class="links">'+deps.map(d=>`<button data-go="${d.id}">${d.t}</button>`).join('')+'</div>':''}
+  ${blocks.length?'<h3 style="font-size:16px;margin-top:20px">Від цього залежить</h3><div class="links">'+blocks.map(d=>`<button data-go="${d.id}">${d.t}</button>`).join('')+'</div>':''}`;
+  st.hl=[...(x.dep||[]),...blocks.map(b=>b.id)];
+  $('#panel').classList.add('open');$('#panel').setAttribute('aria-hidden','false');$('#shade').classList.add('open');
+  draw();$('#close').focus();
+}
+function close(){$('#panel').classList.remove('open');$('#panel').setAttribute('aria-hidden','true');$('#shade').classList.remove('open');const id=st.sel;st.sel='';st.hl=[];draw();const b=document.querySelector(`.bar[data-id="${id}"]`);b&&b.focus()}
+
+document.addEventListener('click',e=>{
+  const c=e.target.closest('.chip');if(c){st.o=c.dataset.o;document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b===c));draw();return}
+  const b=e.target.closest('.bar');if(b){open(b.dataset.id);return}
+  const g=e.target.closest('[data-go]');if(g){open(g.dataset.go);return}
+  const r=e.target.closest('[data-r]');if(r){st.hl=R[+r.dataset.r].ids;st.sel='';st.o='';st.w='';st.p='';$('#owner').value='';$('#prio').value='';document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.o===''));draw();$('#plan').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return}
+  if(e.target.id==='close'||e.target.id==='shade')close();
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&st.sel)close()});
+$('#owner').addEventListener('change',e=>{st.w=e.target.value;draw()});
+$('#prio').addEventListener('change',e=>{st.p=e.target.value;draw()});
+addEventListener('claude:export',e=>e.detail.setRows('#gantt',I.map(x=>({'Ціль':x.o+'. '+ob(x.o).t,'Пріоритет':ob(x.o).p,'Задача':x.t,'KR':x.kr,'Відповідальні':x.ow.map(k=>P[k]).join(', '),'Терміни':span(x),'Опис':x.d}))));
+let lw=0;const ro=new ResizeObserver(en=>{const w=Math.round(en[0].contentRect.width);if(w!==lw){lw=w;draw()}});ro.observe($('#gantt'));
+risks();draw();
+}
+</script>
+</body>
+</html>
